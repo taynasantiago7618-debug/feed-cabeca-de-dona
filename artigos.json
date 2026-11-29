@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-28T10:46:39.916799+00:00",
+ "atualizado_em": "2026-11-29T10:48:38.418936+00:00",
  "titulo": "Feed Científico Cabeça de Dona",
  "subtitulo": "Ciência nova, todo dia, sobre o que move a sua saúde",
  "temas": [
@@ -30,6 +30,24 @@
   }
  ],
  "artigos": [
+  {
+   "id": "rss-https-www-sciencedaily-com-releases-2026-11-261128010416-htm",
+   "fonte": "ScienceDaily",
+   "tipo_fonte": "noticia",
+   "titulo": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
+   "revista": "",
+   "autores": "",
+   "tipo_estudo": "",
+   "destaque": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation, apparently independently of weight loss. Blocking this protein could potentially mimic some of the benefits of eating less and help people stay healthier for longer.",
+   "resumo": [],
+   "link": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
+   "doi": "",
+   "data": "2026-11-28T08:44:12-05:00",
+   "temas": [
+    "obesidade"
+   ],
+   "visto_em": "2026-11-29T10:48:38.418936+00:00"
+  },
   {
    "id": "pmid-43104794",
    "fonte": "PubMed",
@@ -202,6 +220,490 @@
     "cognicao"
    ],
    "visto_em": "2026-11-28T10:46:39.916799+00:00"
+  },
+  {
+   "id": "pmid-43104279",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Developing a Conceptual Core Competency Framework for Weight Management Nurses Using a Straussian Grounded Theory Approach",
+   "revista": "Nurs Open",
+   "autores": "Wang L, Zhang S, Yang H et al.",
+   "tipo_estudo": "",
+   "destaque": "The proposed conceptual competency framework provides an empirically grounded basis for understanding competencies in weight-management nursing. Further expert content validation, specification of observable behavioural indicators, psychometric evaluation, and testing across clinical settings are required before it can be considered for formal use in training, certification, or performance assessment.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Over half of Chinese adults are overweight or obese, creating a major public health challenge. As multidisciplinary weight management services expand, nurses have an important role in intervention delivery and care coordination, yet a context-specific competency framework for weight management nurses in China remains limited."
+    },
+    {
+     "rotulo": "Objective",
+     "texto": "To develop a contextually grounded conceptual core competency framework for weight management nurses using a Straussian grounded theory approach."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "Initial purposive sampling was followed by theoretical sampling, resulting in 20 participants (14 nurses and 6 multidisciplinary team members) from central and western China. Data collection and analysis proceeded concurrently and iteratively. Constant comparison, analytic memo writing, and open, axial, and selective coding were used to develop and integrate categories. Theoretical saturation was assessed progressively, and member checking was conducted after the preliminary conceptual competency framework was developed."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "The proposed conceptual competency framework comprised five interrelated dimensions: knowledge integration, intervention delivery, multidisciplinary coordination, professional development, and career motivation. These comprised 14 categories, including disease cognition, exercise and nutrition guidance, precision assessment, individualized plan implementation, health education, nurse-patient relationship, team communication, multidisciplinary resource integration, knowledge updating, reflective practice, research exploration, value identification, intrinsic motivation, and work resilience."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "The proposed conceptual competency framework provides an empirically grounded basis for understanding competencies in weight-management nursing. Further expert content validation, specification of observable behavioural indicators, psychometric evaluation, and testing across clinical settings are required before it can be considered for formal use in training, certification, or performance assessment."
+    },
+    {
+     "rotulo": "Reporting Method",
+     "texto": "This study was reported in accordance with the Consolidated Criteria for Reporting Qualitative Research (COREQ)."
+    },
+    {
+     "rotulo": "No Patient Or Public Contribution",
+     "texto": "Patients or members of the public were not involved in the design, conduct, analysis, interpretation, or reporting of this study."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43104279/",
+   "doi": "https://doi.org/10.1002/nop2.71064",
+   "data": "2026-11-28T00:00:00+00:00",
+   "temas": [
+    "obesidade"
+   ],
+   "visto_em": "2026-11-28T10:46:39.916799+00:00"
+  },
+  {
+   "id": "pmid-43104186",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "HR-LCMS Assisted Phytochemical Profiling and Anti-Obesity effect of Alkanna tinctoria (L.) Root Powder in Diet-Induced Obese Model of Zebrafish",
+   "revista": "Appl Biochem Biotechnol",
+   "autores": "Sharma S, Kaur A, Chadha P",
+   "tipo_estudo": "",
+   "destaque": "In contrast, high-density lipoprotein (HDL) and aspartate aminotransferase (AST) levels were significantly increased compared with those in the diet-induced obese (DIO) zebrafish group. Our findings indicate that A. tinctoria root powder can effectively reduce body weight, BMI, blood glucose levels, lipid profiles, and liver enzyme levels, suggesting its potential as a natural anti-obesity agent.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Obesity is a chronic disorder that has become a global epidemic over the last few decades. Different anti-obesity drugs that are available in the market cause adverse effects. Alkanna tinctoria root powder is known for its potent antioxidant and anti-inflammatory properties, but its anti-obesity potential is obscure. In the present study, we evaluated the anti-obesity potential of A. tinctoria root powder through in vitro and in vivo studies. High-resolution liquid chromatography-mass spectrometry (HR-LCMS) was employed to identify different metabolites present in the aqueous, methanolic, acetone, and n-hexane fractions of A. tinctoria root powder, followed by the determination of their anti-lipase potential. Obesity was induced in zebrafish through brine shrimp overfeeding. Alkanna tinctoria root powder was given 30 min before normal feeding, and various morphological and biochemical parameters were analyzed. HR-LCMS analysis revealed the presence of shikonin, naringenin, caffeic acid, D-(-)-quinic acid, etc. The acetone, methanolic, and n-hexane fractions exhibited excellent anti-lipase activity (IC50 values: 87.52 ± 0.66, 177.06 ± 1.58, and 126.86 ± 0.24 µg/mL, respectively). Alkanna tinctoria root powder significantly reduced body weight, body mass index (BMI), blood glucose levels, total cholesterol, triglyceride (TG), low-density lipoprotein (LDL), very-low density lipoprotein (VLDL), alkaline phosphatase (ALP), and alanine amino transferase (ALT). In contrast, high-density lipoprotein (HDL) and aspartate aminotransferase (AST) levels were significantly increased compared with those in the diet-induced obese (DIO) zebrafish group. Our findings indicate that A. tinctoria root powder can effectively reduce body weight, BMI, blood glucose levels, lipid profiles, and liver enzyme levels, suggesting its potential as a natural anti-obesity agent."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43104186/",
+   "doi": "https://doi.org/10.1007/s12010-026-05951-z",
+   "data": "2026-11-28T00:00:00+00:00",
+   "temas": [
+    "obesidade"
+   ],
+   "visto_em": "2026-11-28T10:46:39.916799+00:00"
+  },
+  {
+   "id": "pmid-43104273",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Radiologic Sarcopenia Associated With Reduced Bladder Contractility in Middle-Aged Women",
+   "revista": "Low Urin Tract Symptoms",
+   "autores": "Wroclawski ML, Santos HOD, Cavichione AF et al.",
+   "tipo_estudo": "",
+   "destaque": "Radiologic sarcopenia was associated with reduced bladder contractility in women aged 50-69 years. In older women, reduced contractility appeared to be primarily age-related.",
+   "resumo": [
+    {
+     "rotulo": "Objective",
+     "texto": "To evaluate the association between radiologic sarcopenia, assessed by psoas muscle index (PMI), and bladder contractility in women undergoing urodynamic evaluation."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "This retrospective study included women aged 18-99 years who underwent urodynamic testing between 2015 and 2021 and had cross-sectional imaging including the psoas muscles at L3 within 180 days of urodynamic assessment. PMI was calculated using bilateral psoas muscle areas normalized to height. Radiologic sarcopenia was defined as PMI < 385 mm2/m2. Bladder contractility was assessed using the bladder contractility index (BCI). Regression models evaluated the association between sarcopenia, age, and BCI."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Among 223 women, 52 (23.3%) had radiologic sarcopenia. In women aged 50-69 years, sarcopenia was associated with lower BCI values (adjusted mean difference, -35.7; p = 0.001). No significant association was observed in women aged ≤ 50 years, and in women aged ≥ 70 years, BCI was reduced regardless of sarcopenia status. The sarcopenia-age association remained significant after adjustment for clinical variables (p < 0.001)."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "Radiologic sarcopenia was associated with reduced bladder contractility in women aged 50-69 years. In older women, reduced contractility appeared to be primarily age-related."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43104273/",
+   "doi": "https://doi.org/10.1111/luts.70112",
+   "data": "2026-11-28T00:00:00+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-11-28T10:46:39.916799+00:00"
+  },
+  {
+   "id": "pmid-43103674",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Healthy lifestyle attenuates sarcopenia risk associated with early-life developmental adversity: a life-course analysis",
+   "revista": "Exp Gerontol",
+   "autores": "Liu W, Li X, Sun Y et al.",
+   "tipo_estudo": "",
+   "destaque": "Early-life mal-development and an unfavorable adult lifestyle were independently associated with higher sarcopenia risk, with the highest risk observed among individuals exposed to both adversities. A favorable lifestyle was associated with lower risk regardless of developmental status, supporting a life-course approach to sarcopenia prevention and highlighting modifiable behavioural targets in adulthood.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Early-life developmental adversity and adult lifestyle factors are both associated with sarcopenia, but their separate and joint contributions across the life course remain uncertain. We examined the independent and combined associations of early-life developmental status and healthy lifestyle with incident sarcopenia in a large population-based cohort. Using data from 254,381 UK Biobank participants, early-life developmental status was derived using latent class analysis of birth weight, childhood body size and childhood height, and classified as good-, typical- or mal-development. A healthy lifestyle score based on body mass index, smoking, physical activity, diet and sleep was categorized as favorable, intermediate or unfavorable. Sarcopenia was defined according to the EWGSOP2 criteria. Logistic regression was used to examine independent associations, and additive and multiplicative interactions were assessed. Compared with good-development, individuals with mal-development exhibited a markedly elevated risk of confirmed sarcopenia (OR 4.32, 95% CI 3.72-5.01). A favorable lifestyle was associated with substantially reduced risk relative to an unfavorable lifestyle (OR 0.25, 95% CI 0.21-0.31), with a monotonic dose-response relationship observed across all developmental subgroups (all P for trend <0.001). In joint analyses, co-occurrence of mal-development and unfavorable lifestyle produced significant additive interaction (RERI = 9.39, 95% CI 4.60-14.18), indicating synergistic excess risk beyond simple summation. Early-life mal-development and an unfavorable adult lifestyle were independently associated with higher sarcopenia risk, with the highest risk observed among individuals exposed to both adversities. A favorable lifestyle was associated with lower risk regardless of developmental status, supporting a life-course approach to sarcopenia prevention and highlighting modifiable behavioural targets in adulthood."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43103674/",
+   "doi": "https://doi.org/10.1016/j.exger.2026.113394",
+   "data": "2026-11-28T00:00:00+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-11-28T10:46:39.916799+00:00"
+  },
+  {
+   "id": "pmid-43104291",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Single-Cell Sequencing and Transcriptomics Integrated With the CellPhenoX Algorithm Uncover the Molecular Mechanisms Underlying Alcohol-Induced Brain Dysfunction",
+   "revista": "FASEB J",
+   "autores": "Wang Y, Wang Z, Wang Y et al.",
+   "tipo_estudo": "",
+   "destaque": "The highest-ranked motif (NES: 6.05) was the BRACHYURY-binding motif, which was enriched in three of the five hub genes (Dlgap1, Eml5, and Nrxn3). This integrative study identifies Inhib_A as a key neuronal subpopulation in ABD and identifies five hub genes as potential biomarkers and therapeutic targets, among which GABRB3 may serve as an important intervention target, providing new insights into the molecular mechanisms and treatment of ABD.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Alcohol use disorder is recognized as an important risk factor for cognitive and brain dysfunction. However, the cellular and molecular mechanisms underlying alcohol-induced brain dysfunction (ABD) remain incompletely understood, particularly regarding specific neuronal subpopulations and their regulatory networks. This study aimed to investigate the association between drinking behaviors and cognitive function using NHANES data, and to elucidate the key cellular subpopulations, hub genes, and molecular mechanisms involved in ABD through integrative single-cell transcriptomic and bioinformatic analyses. We analyzed NHANES 2011-2014 follow-up data to assess the relationship between drinking behaviors and cognitive scores. Single-nucleus RNA sequencing data from mouse medial prefrontal cortex (mPFC) were subjected to quality control, cell annotation, and differential expression analysis. CellPhenoX scoring, CytoTRACE pseudotime analysis, and hdWGCNA were performed to identify key cellular subpopulations and module genes. Machine learning algorithms (LASSO, random forest, and support vector machine) were used to screen for hub genes, followed by immune infiltration analysis, GSEA/GSVA. Subsequently, the expression of these five hub genes was validated in the brain tissue of an ABD mouse model. Finally, transcription factor regulatory network analysis, drug prediction, molecular docking, and molecular dynamics simulations were performed to explore potential intervention and treatment strategies. NHANES analysis revealed significant associations between drinking patterns and cognitive scores (p < 0.001). Single-cell analysis identified Inhib_A as the most disease-relevant cellular subpopulation. Five hub genes-Nrxn3, Gabrb3, Cadps, Eml5, and Dlgap1, were identified and validated. These genes were enriched in signaling pathways such as PI3K/AKT/mTOR and AMPK. All five hub genes were significantly upregulated in the brain tissue of ABD mice (p < 0.05), consistent with the bioinformatic findings. Drug prediction identified 82 potential drugs targeting GABRB3, with CHEMBL1077391 showing a binding affinity (-5.8 kcal/mol) in molecular docking. The highest-ranked motif (NES: 6.05) was the BRACHYURY-binding motif, which was enriched in three of the five hub genes (Dlgap1, Eml5, and Nrxn3). This integrative study identifies Inhib_A as a key neuronal subpopulation in ABD and identifies five hub genes as potential biomarkers and therapeutic targets, among which GABRB3 may serve as an important intervention target, providing new insights into the molecular mechanisms and treatment of ABD."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43104291/",
+   "doi": "https://doi.org/10.1096/fj.202602540RRR",
+   "data": "2026-11-28T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-11-28T10:46:39.916799+00:00"
+  },
+  {
+   "id": "pmid-43103747",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Effects of Bimodal Divided Attention on Cortical Representations of Linguistic Context During Continuous Speech Perception in Noise",
+   "revista": "Eur J Neurosci",
+   "autores": "Xie Z",
+   "tipo_estudo": "",
+   "destaque": "These findings indicate that bimodal divided attention selectively disrupts cortical representations of sentence-level linguistic context, while largely preserving lower-level linguistic and acoustic processing. Such disruptions to higher-level linguistic processing may contribute to reduced speech comprehension during multitasking in noisy environments.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Speech perception often takes place in environments with competing sensory inputs, both within the auditory modality and across modalities, for example, following a conversation in a noisy cafe while simultaneously reading a menu. This study examined the extent to which dividing attention between auditory and visual modalities (bimodal divided attention) influences linguistic context processing across hierarchical levels during continuous speech perception in noise. Electroencephalographic (EEG) responses were recorded while participants listened to audiobook stories in multitalker babble as a secondary task, concurrently performing a demanding primary visual task that imposed either low or high cognitive load. Behaviorally, speech comprehension accuracy was significantly lower under high-load than low-load dual-task conditions. Multivariate temporal response function (mTRF) encoding models were used to predict EEG responses from information-theoretic measures (entropy and surprisal) indexing linguistic context at the sublexical, word-form, and sentence levels. Significant neutral tracking was observed at all three linguistic levels. Critically, neutral tracking of sentence-level linguistic representations was significantly reduced under high compared to low load, with effects emerging between 160 and 350 ms. In contrast, neutral tracking of sublexical- and word-form-level representations remained largely unaffected by dual-task load. mTRF analyses further revealed that neutral tracking of acoustic features was not significantly modulated by dual-task load. These findings indicate that bimodal divided attention selectively disrupts cortical representations of sentence-level linguistic context, while largely preserving lower-level linguistic and acoustic processing. Such disruptions to higher-level linguistic processing may contribute to reduced speech comprehension during multitasking in noisy environments."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43103747/",
+   "doi": "https://doi.org/10.1111/ejn.70764",
+   "data": "2026-11-28T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-11-28T10:46:39.916799+00:00"
+  },
+  {
+   "id": "pmid-43106176",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "A critical narrative synthesis of four construct families of distress in healthcare workers",
+   "revista": "Nurs Ethics",
+   "autores": "Bornemann-Cimenti H, Lang J, Danninger T et al.",
+   "tipo_estudo": "",
+   "destaque": "The criterion can be tested prospectively with existing instruments. Each family assigns responsibility for change differently, with implications for nursing ethics across cultural contexts.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "BackgroundBurnout, moral distress, moral injury, and compassion fatigue are often used interchangeably in workforce reports and intervention studies, although they come from different disciplines and locate the source of distress in different places.AimTo sort these constructs into families, to propose a criterion separating constraint-shaped from perpetration-shaped events, and to set out the ethical implications of each family.Research designCritical narrative synthesis informed by evolutionary concept analysis and integrative review methodology.Search and quality appraisalConstructs were taken from 13 anchor reviews and checked by a supplementary PubMed search, a leave-one-out analysis, and three critical counter-anchors. Studies were not formally appraised; intervention evidence favoured systematic reviews and randomised trials.FindingsThe constructs sort into four families by disciplinary origin, source of distress, symptom profile, and time course. Intervention evidence is strongest for burnout, where organisation-directed change outperforms individual approaches. For the vicarious-traumatisation family, randomised evidence does not separate its members; for moral distress it is of low certainty, and for moral injury it comes from veterans only. An event is constraint-shaped if adequate conditions would have led the clinician to act otherwise and the clinician does not regard the act as their own wrong; it is perpetration-shaped if both answers are reversed.ConclusionsMany pandemic experiences labelled moral injury in the sense of Litz are probably closer to moral distress. The criterion can be tested prospectively with existing instruments. Each family assigns responsibility for change differently, with implications for nursing ethics across cultural contexts."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43106176/",
+   "doi": "https://doi.org/10.1177/09697330261511158",
+   "data": "2026-11-28T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-11-29T10:48:38.418936+00:00"
+  },
+  {
+   "id": "pmid-43106093",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Advanced Practice Nursing Role Implementation in Cancer Care in Switzerland: A Mixed-Methods Evaluation",
+   "revista": "J Clin Nurs",
+   "autores": "Geese F, Hahn S, Bryant-Lukosius D et al.",
+   "tipo_estudo": "",
+   "destaque": "Sustainable role implementation in Swiss cancer care depends on system-, organisational-, and individual-level factors. Evidence-informed strategies, supportive structures, and clear governance are essential to optimise role integration, retention, and cancer care impact.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "In Switzerland, the cancer care workforce faces provider shortages and high workloads, contributing to burnout and attrition. Advanced practice nurses can help address these challenges, but their effective utilisation and sustainability within health systems require a systematic approach to role planning and evaluation. While international evidence links successful role implementation to job satisfaction and retention, data on the advanced practice nurse workforce in Swiss cancer care remain limited."
+    },
+    {
+     "rotulo": "Aims",
+     "texto": "To evaluate the advanced practice nursing role implementation in Swiss cancer care by (a) describing nurses' characteristics, roles, practice patterns, workplace resources, and workforce outcomes and (b) exploring perceived barriers and enablers to role implementation."
+    },
+    {
+     "rotulo": "Design",
+     "texto": "Explanatory mixed-methods design integrating quantitative and qualitative findings. GRAMMS checklist was used."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "Guided by a participatory, evidence-based, patient-centred process, Phase 1 used a national online survey assessing role characteristics, practice patterns, job satisfaction (Misener Nurse Practitioner Job Satisfaction Scale), and psychosocial well-being (Copenhagen Psychosocial Questionnaire III) with multi-method sampling. Phase 2 comprised three focus groups exploring role implementation experiences analysed thematically. Findings were integrated into a joint display to identify convergent and complementary insights."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "There were 53 survey and 16 focus group participants. Advanced practice nurses spent most of their work time in clinical practice, delivering holistic, patient-centred care through comprehensive assessments, symptom management, and care coordination while promoting evidence-based practice. Role facilitators included organisational support, clear role definitions, and professional development. Barriers included limited autonomy, high workload, and insufficient administrative support. System-level gaps, including a lack of national regulation and funding, hindered role implementation. Emotional demands and role ambiguity contributed to burnout and turnover intentions."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "Sustainable role implementation in Swiss cancer care depends on system-, organisational-, and individual-level factors. Evidence-informed strategies, supportive structures, and clear governance are essential to optimise role integration, retention, and cancer care impact."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43106093/",
+   "doi": "https://doi.org/10.1111/jocn.70672",
+   "data": "2026-11-28T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-11-29T10:48:38.418936+00:00"
+  },
+  {
+   "id": "pmid-43106072",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Music exposure for lowering distress-related anxiety during arteriovenous fistula creation (MELODY)",
+   "revista": "J Vasc Access",
+   "autores": "Balachandran Nair M, Gan CC, Naidu T et al.",
+   "tipo_estudo": "",
+   "destaque": "Overall, intraoperative music was a safe, feasible, and effective non-pharmacological intervention that reduced biochemical stress, psychological distress, and postoperative pain during AVF creation. These findings support its potential routine use in awake day-case surgery to enhance patient comfort and experience.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Patients undergoing arteriovenous fistula (AVF) creation under local anesthesia may experience significant psychological distress from the clinical environment and procedural noise. The MELODY trial intent to evaluate whether intraoperative music could reduce physiological (difference in serum cortisol, blood pressure, and heart rate) and psychological stress (difference in the anxiety and depression scale) and pain during awake surgery (difference in the visual analog scale) compare to the control group without intraoperative music."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "This prospective randomized controlled trial was conducted at a university hospital between July and September 2020 and included 76 adults aged 18 to 80 years undergoing AVF creation. Participants were randomized 1:1 to a music group that listened to preferred non-lyrical music through noise-canceling headphones or a control group exposed to standard operating room noise. The primary outcome was serum cortisol, while secondary outcomes included mean arterial pressure (MAP), heart rate (HR), Hospital Anxiety and Depression Scale (HADS) scores, and Visual Analog Scale (VAS) pain scores. Normality was assessed using the Kolmogorov-Smirnov and Shapiro-Wilk tests. Parametric data were analyzed using independent- and paired-samples t-tests, while non-parametric data were analyzed using the Mann-Whitney U test. A two-sided p < 0.05 was considered statistically significant."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Baseline characteristics were generally comparable between groups, although more procedures in the music group were performed by consultant surgeons. There were 9 Brachio-basilic, 36 Brachio-cephalic, and 31 Radio-cephalic AVFs created in total. Serum cortisol significantly decreased in the music group, from 438 ± 118 to 331 ± 110 nmol/L (p < 0.001), whereas it increased in the control group from 416 ± 143 to 522 ± 177 nmol/L (p < 0.001). HADS scores similarly improved with music, decreasing from 8 ± 4 to 4 ± 3, while scores increased in controls from 7 ± 4 to 10 ± 4 (p < 0.001). Postoperative pain was also significantly lower in the music group than in controls (median VAS 2.00 vs 4.00; p < 0.001). Although MAP and HR showed significant within-group stabilization with music, between-group differences were not statistically significant."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "Overall, intraoperative music was a safe, feasible, and effective non-pharmacological intervention that reduced biochemical stress, psychological distress, and postoperative pain during AVF creation. These findings support its potential routine use in awake day-case surgery to enhance patient comfort and experience."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43106072/",
+   "doi": "https://doi.org/10.1177/11297298261505926",
+   "data": "2026-11-28T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-11-29T10:48:38.418936+00:00"
+  },
+  {
+   "id": "pmid-43103916",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Ambient digital scribes in health care: a scoping review and evaluation checklist",
+   "revista": "Lancet Digit Health",
+   "autores": "Ke Y, Liew JCK, Yap C et al.",
+   "tipo_estudo": "Revisão",
+   "destaque": "Tier 1 (Simulation or Bench) prioritises technical validation and error taxonomy; Tier 2 (Clinical and Health System Deployment) adds requirements for workflow integration, patient consent, safety governance, equity, economics, and longitudinal monitoring. Prospective validation across diverse ADS use cases, followed by multistakeholder Delphi refinement, is the next step in the development of REDI-ADS.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Clinical documentation is essential to quality care, although the shift to electronic health records has increased documentation burden, contributing to clinician burnout and workforce attrition. Ambient digital scribes (ADSs), artificial intelligence (AI)-enabled systems that passively capture clinician-patient encounters and automatically generate draft clinical notes, have been rapidly adopted across health systems as a potential solution. However, adoption has outpaced rigorous evaluation and existing guidance does not provide reporting standards that enable consistent assessment of ADSs across technical performance, clinical safety, equity, governance, and implementation domains. We conducted a scoping review to evaluate how ADS implementations are reported across technical performance, human oversight, sociotechnical implementation, and clinical outcomes and to identify reporting gaps to inform development of an evaluation framework. We included peer-reviewed, English-language empirical studies evaluating AI-enabled ambient documentation or scribing tools used by clinicians in simulated, hybrid, or real-world clinical settings and reporting quantitative, qualitative, or mixed-methods outcomes relevant to documentation or workflow. We searched PubMed, Scopus, Web of Science, and Embase from database inception to Feb 10, 2026. We identified 52 studies published between 2023 and 2026. Most studies were observational or pilot implementations; only four randomised controlled trials were identified. Clinician satisfaction with ADSs was generally high, although evidence on durability and patient-level outcomes remained limited. Formal accuracy audits were uncommon, and when undertaken, reported substantial error rates, with omissions prominent in several evaluations. Structured error taxonomies and harm grading were rarely implemented in real-world studies. Acoustic capture conditions, including microphone placement and environmental noise, were under-reported despite their potential influence on downstream documentation safety. Governance reporting was inconsistent, and patient perspectives were largely absent. Most current ADS evaluations focus on reducing documentation burden and clinician burnout, whereas safety, equity, patient perspectives, and long-term monitoring remain underexamined. In response to the identified reporting gaps, we developed the Readiness of Deployment and Implementation for ADS (REDI-ADS), a two-tier reporting and evaluation checklist spanning nine domains across four layers: technical architecture, operational infrastructure, clinical implementation, and institutional considerations. Tier 1 (Simulation or Bench) prioritises technical validation and error taxonomy; Tier 2 (Clinical and Health System Deployment) adds requirements for workflow integration, patient consent, safety governance, equity, economics, and longitudinal monitoring. Prospective validation across diverse ADS use cases, followed by multistakeholder Delphi refinement, is the next step in the development of REDI-ADS."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43103916/",
+   "doi": "https://doi.org/10.1016/j.landig.2026.101109",
+   "data": "2026-11-28T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-11-29T10:48:38.418936+00:00"
+  },
+  {
+   "id": "pmid-43106120",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Backwards Blocking Under Pressure: Expecting Bayesian Inference but Getting Associative Learning",
+   "revista": "Dev Sci",
+   "autores": "Benton DT, Chen X, Hearne VP",
+   "tipo_estudo": "",
+   "destaque": "First, they suggest that base-rate information alone is insufficient to produce causal judgments that accord with Bayesian inference when the processing demands of the task are high. Second, they illuminate the power of simple associative learning in capturing children's causal decisions.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "A central question in the developmental cognitive sciences concerns whether children's causal judgments align with Bayesian or associative models. Recent work suggests that Bayesian models better capture their causal inferences under low-processing demands but that associative learning better captures them under higher demands. Here we asked whether providing base-rate information-arguably the sine qua non of Bayesian models-would facilitate Bayesian-inference-like reasoning in a cognitively demanding Backwards Blocking task. In Experiment 1, 5- to 6-year-olds (N = 169) were assigned to one of five Base Rate conditions (0%, 20%, 50%, 80%, or 100%) before completing the task. Children neither engaged in Backwards Blocking nor showed variation in the magnitude of such blocking based on base-rate information, despite being sensitive to this information. Experiment 2 showed that children accurately tracked the causal identities of five perceptually identical objects, thereby ruling out the possibility that the absence of Backwards Blocking in Experiment 1 was due to difficulty individuating the objects. Finally, computational modeling indicated that children's responses in Experiment 1 were better captured by a simple associative model based on the Rescorla-Wagner model than by a simple Bayesian model, an optimized Bayesian model, or a baseline response model. These results have two broad takeaways. First, they suggest that base-rate information alone is insufficient to produce causal judgments that accord with Bayesian inference when the processing demands of the task are high. Second, they illuminate the power of simple associative learning in capturing children's causal decisions."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43106120/",
+   "doi": "https://doi.org/10.1111/desc.70321",
+   "data": "2026-11-28T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-11-29T10:48:38.418936+00:00"
+  },
+  {
+   "id": "pmid-43105737",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Effectiveness of nonpharmacological interventions according to dementia severity: a systematic review",
+   "revista": "Dement Neuropsychol",
+   "autores": "Ji EK, Jung HY, Kwon JS",
+   "tipo_estudo": "Revisão",
+   "destaque": "Tailoring approaches to functional levels appears essential to optimize outcomes. This review highlights the relationship between intervention type and dementia severity, providing a foundation for evidence-based practice in clinical settings.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Despite the importance of nonpharmacological interventions in dementia care, systematic evidence regarding their effectiveness across different severity levels remains insufficient. Establishing stage-specific clinical evidence is essential for optimizing therapeutic outcomes and guiding clinical practice. This systematic review aimed to classify nonpharmacological interventions applied to individuals with dementia based on their therapeutic approach and to analyze their effectiveness according to disease severity, thereby providing clinical evidence for practice. A comprehensive literature search was conducted across nine databases for studies published up to August 2024. Ten randomized controlled trials with a Physiotherapy Evidence Database (PEDro) score ≥8 were included. The interventions were categorized into five approaches: cognitive; physical; multimodal; emotional and behavioral; and stimulus. Each study was analyzed in terms of dementia severity, intervention content, assessment tools, and outcomes. The cognitive approach effectively improved cognitive function and quality of life in individuals with mild to moderate dementia. Physical and multimodal interventions were broadly applicable across all severity levels, demonstrating positive effects on physical function and emotional stability. Emotional and behavioral interventions alleviated behavioral and psychological symptoms in patients with moderate-to-severe dementia. The stimulation approach was excluded because it did not meet the predefined inclusion threshold (PEDro score ≥8). These findings suggest that the potential effectiveness of nonpharmacological interventions may vary by dementia severity. Tailoring approaches to functional levels appears essential to optimize outcomes. This review highlights the relationship between intervention type and dementia severity, providing a foundation for evidence-based practice in clinical settings."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43105737/",
+   "doi": "https://doi.org/10.1590/1980-5764-DN-2026-0546",
+   "data": "2026-11-28T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-11-29T10:48:38.418936+00:00"
+  },
+  {
+   "id": "pmid-43105733",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Transient ischemic attacks and stroke as precursors to cognitive impairment and dementia: a narrative review of risks and preventive strategies",
+   "revista": "Dement Neuropsychol",
+   "autores": "Fares A",
+   "tipo_estudo": "Revisão",
+   "destaque": "Central to these efforts are the rigorous control of vascular risk factors, fostering proactive lifestyle modifications, and deploying tailored measures to enhance neurological resilience in those exposed to transient ischemic attacks or stroke. The focus is on early intervention and holistic care to optimize long-term cognitive health outcomes for at-risk individuals.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Stroke and transient ischemic attacks often lead to severe cognitive decline and dementia, creating profound challenges for patients, their families, and global healthcare infrastructure. With the accelerating aging of the global population, safeguarding cognitive function and curbing the onset of post-stroke cognitive impairment and dementia have emerged as pressing priorities in public health. This review synthesizes population-level data highlighting the strong association between cerebrovascular events and heightened vulnerability to dementia, delves into the biological pathways that drive cognitive deterioration after such episodes, and proposes actionable strategies to reduce risk. Central to these efforts are the rigorous control of vascular risk factors, fostering proactive lifestyle modifications, and deploying tailored measures to enhance neurological resilience in those exposed to transient ischemic attacks or stroke. The focus is on early intervention and holistic care to optimize long-term cognitive health outcomes for at-risk individuals."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43105733/",
+   "doi": "https://doi.org/10.1590/1980-5764-DN-2026-0484",
+   "data": "2026-11-28T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-11-29T10:48:38.418936+00:00"
+  },
+  {
+   "id": "pmid-43105725",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Cognitive impairment and depression after stroke: frequency and associated factors in Kinshasa",
+   "revista": "Dement Neuropsychol",
+   "autores": "Kampy EK, Linkoko TB, Maba GBM et al.",
+   "tipo_estudo": "",
+   "destaque": "PSCI and PSD were frequent among patients undergoing rehabilitation, with prevalence rates consistent with those reported in the literature. The associated factors identified may support systematic screening and highlight potential targets for future interventions.",
+   "resumo": [
+    {
+     "rotulo": "Unlabelled",
+     "texto": "Post-stroke cognitive impairment (PSCI) and post-stroke depression (PSD) are highly prevalent and disabling complications, yet they remain largely underdiagnosed."
+    },
+    {
+     "rotulo": "Objective",
+     "texto": "This study aimed to assess the magnitude of PSCI and PSD and to identify associated factors among patients undergoing rehabilitation in Kinshasa."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "A cross-sectional study was conducted among 169 patients undergoing rehabilitation at two rehabilitation centers in Kinshasa. Cognitive function, depression, and motor function were assessed using the Montreal Cognitive Assessment (MoCA), the Montgomery-Åsberg Depression Rating Scale (MADRS), and the Demeurisse Motor Index (DMI) respectively. Data were analyzed using Jamovi and Stata, and multivariable logistic regression identified factors independently associated with cognitive impairment and post-stroke depression, with adjusted odds ratios (aOR), 95% confidence intervals (95%CI), and p-values calculated (p<0.05 was considered statistically significant)."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "The median age was 62 years, with an interquartile range of 20 years. Thirty percent of patients had PSCI (mild in 15%, moderate in 11%, and severe in 4%), and 47% had PSD (mild in 20%, moderate in 22%, and severe in 5%). Higher MADRS scores were independently associated with cognitive impairment (OR=1.039; 95%CI: 1.001-1.08; p=0.045). Older age (aOR=1.10; 95%CI: 1.05-1.14; p<0.001), higher educational attainment (aOR=2.69; 95%CI: 1.10-6.59; p=0.030), and lower motor function (aOR=0.96; 95%CI: 0.93-0.99; p=0.011) were independently associated with PSD, whereas cognitive performance was not independently associated with PSD."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "PSCI and PSD were frequent among patients undergoing rehabilitation, with prevalence rates consistent with those reported in the literature. The associated factors identified may support systematic screening and highlight potential targets for future interventions."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43105725/",
+   "doi": "https://doi.org/10.1590/1980-5764-DN-2026-0544",
+   "data": "2026-11-28T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-11-29T10:48:38.418936+00:00"
+  },
+  {
+   "id": "pmid-43106113",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Creatine supplementation patterns and self-reported academic and cognitive perceptions among university students in Saudi Arabia: a cross-sectional comparison of current and former users",
+   "revista": "J Int Soc Sports Nutr",
+   "autores": "Abdel Monsef AS, Alatyani MN, Alrufayyiq MA et al.",
+   "tipo_estudo": "",
+   "destaque": "Creatine supplementation was prevalent in this self-selected convenience sample of Saudi university students. Among those with a history of use, current use was associated with self-reported study adherence in unadjusted analysis, but this association was largely explained by regular exercise and did not persist after adjustment; the weaker association with academic performance perceptions was more robust to adjustment. Given the current-versus-former-user comparison, the cross-sectional design, reliance on self-report, susceptibility to continuation and discontinuation bias, and use of a non-validated instrument, these findings should be interpreted as hypothesis-generating rather than evidence of a causal effect. They nonetheless underscore the need for evidence-based educational initiatives and institutional guidance on informed supplementation practices within the Saudi academic context.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Creatine monohydrate, widely recognized for its ergogenic properties, is increasingly investigated for its potential role in cognitive enhancement. The prevalence of creatine supplementation and students' perceptions of its academic relevance among university students in the Kingdom of Saudi Arabia (KSA) remaininsufficiently."
+    },
+    {
+     "rotulo": "Objectives",
+     "texto": "This study assessed the prevalence of creatine use and characterized supplementation patterns among Saudi university students and, among the subgroup reporting any history of use,compared current with former users on self-reported academic behavior, cognitive perceptions, and lifestyle factors. Students with no history of use were not administered these items."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "A descriptive, cross-sectional study was conducted over a two-month period. A structured, self-administered electronic questionnaire was distributed via social media platforms and university communication channels. A final analytical sample of 892 participants (aged 18-30 years) was obtained following rigorous data cleaning from 1,009 initial responses. Chi-square and Fisher's exact tests were employed with significance set at p < 0.05; a Bonferroni-adjusted threshold was also applied as a post hoc sensitivity analysis for multiple comparisons."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Among the sample, 43.7% (n = 390) reported a history of creatine use, with 63.3% (n = 247) being current users and 36.7% (n = 143) former users. The most prevalent dosage was 3-5 g/day (52.1%). Relative to former users, current users showed a significant unadjusted association with adherence to planned study schedules (p < 0.001); this association was substantially attenuated and no longer significant after adjusting for gender, age, regular exercise, and sleep duration in a post hoc multivariable analysis (adjusted OR = 1.39, 95% CI: 0.89-2.17, p = 0.154), with regular exercise emerging as an independent predictor of adherence. A weaker association with positive perceptions of academic performance improvement (p = 0.014) did not survive Bonferroni correction but remained significant after multivariable adjustment (adjusted OR = 1.71, 95% CI: 1.08-2.69, p = 0.021). Effect sizes were small (Cramér's V 0.08-0.35). Social media (28.3%) and coaches or personal trainers (23.3%) were the primary information sources. No significant associations were identified between creatine use status and mental exhaustion, sustained focus, or study duration, and no dose-response relationship was observed."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "Creatine supplementation was prevalent in this self-selected convenience sample of Saudi university students. Among those with a history of use, current use was associated with self-reported study adherence in unadjusted analysis, but this association was largely explained by regular exercise and did not persist after adjustment; the weaker association with academic performance perceptions was more robust to adjustment. Given the current-versus-former-user comparison, the cross-sectional design, reliance on self-report, susceptibility to continuation and discontinuation bias, and use of a non-validated instrument, these findings should be interpreted as hypothesis-generating rather than evidence of a causal effect. They nonetheless underscore the need for evidence-based educational initiatives and institutional guidance on informed supplementation practices within the Saudi academic context."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43106113/",
+   "doi": "https://doi.org/10.1080/15502783.2026.2765043",
+   "data": "2026-11-28T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-11-29T10:48:38.418936+00:00"
+  },
+  {
+   "id": "pmid-43105492",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Multidomain cognitive training for brain and cardiovascular health in hypertension with mild cognitive impairment (DELIGHT): a multicentre, double-blind, randomised, active-controlled, clinical trial",
+   "revista": "EClinicalMedicine",
+   "autores": "Kong Y, Guo Q, Liu X et al.",
+   "tipo_estudo": "",
+   "destaque": "The MD-CCT did not differ significantly from FD-CCT in cognitive improvement, but uniquely benefited neural and haemodynamic outcomes, supporting its potential as an integrated digital therapeutic for hypertension with cognitive impairment.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Hypertension and cognitive decline interact bidirectionally through the brain-heart axis. This study evaluated the multidomain adaptive computerised cognitive training (CCT) as a digital therapeutic for improving cognition and inducing neural and haemodynamic changes in hypertensive patients with mild cognitive impairment (MCI)."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "This multicentre, double-blind, randomised, active-controlled, clinical trial was conducted at 11 hospitals across six Chinese regions. Eligible participants were adults aged 60 years or older with hypertension, subjective cognitive decline, and a Montreal Cognitive Assessment (MoCA) score of less than 26. Patients were randomly assigned (in blocks of 6) 1:1 to receive 12 weeks of multidomain adaptive CCT (MD-CCT) or fixed-domain CCT (FD-CCT). At 12-week follow-up, participants assigned to MD-CCT were randomly assigned 1:1 to continue or stop training for another 12 weeks. The primary outcome was global cognitive improvement at 12 weeks. Secondary outcomes included subdomain and psychological changes at 12 and 24 weeks. Exploratory outcomes included neuroimaging measures derived from functional and structural ultra-high-field 7-T MRI, as well as haemodynamic indices of systolic blood pressure, diastolic blood pressure, heart rate, and rate-pressure product. This trial is registered at ClinicalTrials.gov, NCT05704270, and is complete."
+    },
+    {
+     "rotulo": "Findings",
+     "texto": "Between March 8 and Oct 13, 2023, 217 participants were enrolled (MD-CCT n = 108; FD-CCT n = 109). At week 12, no significant between-group difference emerged in multidomain cognitive improvement (13% [13 of 101] vs 17% [17 of 103]; adjusted odds ratio 0·59, 95% CI 0·25-1·36; p = 0·21). Both groups showed within-group gains in MoCA and working memory (pFDRs <0·026), although only the MD-CCT group had improved processing speed (pFDR = 0·041). The MD-CCT group showed enhanced functional connectivity in attention, executive control, and episodic memory networks (pFDRs <0·043), and increased grey matter density in hippocampus (pFDR = 0·040), along with greater reduction in diastolic blood pressure, heart rate and rate-pressure product (pFDRs <0·022) relative to FD-CCT. Alterations in functional connectivity mediated the intervention effect on general cognition (indirect effects ranging from 0·71 to 1·17; pFDRs <0·038) and were also negatively associated with reductions in heart rate (pFDRs <0·045). At 24-week follow-up, no significant difference in multidomain cognitive improvement proportion emerged between the MD-keep and MD-stop groups (10% [5 of 48] vs 19% [10 of 53], pFDR = 0·675). Both subgroups showed greater diastolic blood pressure reduction than the FD-CCT group (pFDRs <0·017)."
+    },
+    {
+     "rotulo": "Interpretation",
+     "texto": "The MD-CCT did not differ significantly from FD-CCT in cognitive improvement, but uniquely benefited neural and haemodynamic outcomes, supporting its potential as an integrated digital therapeutic for hypertension with cognitive impairment."
+    },
+    {
+     "rotulo": "Funding",
+     "texto": "Ministry of Science and Technology of the People's Republic of China, the Capital's Fund for Health Improvement and Research, and the Beijing Municipal Science & Technology Commission, Administrative Commission of Zhongguancun Science Park."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43105492/",
+   "doi": "https://doi.org/10.1016/j.eclinm.2026.104308",
+   "data": "2026-11-28T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-11-29T10:48:38.418936+00:00"
   },
   {
    "id": "rss-https-www-sciencedaily-com-releases-2026-11-261125045304-htm",
@@ -632,76 +1134,6 @@
    "visto_em": "2026-11-27T10:51:19.087319+00:00"
   },
   {
-   "id": "pmid-43104279",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Developing a Conceptual Core Competency Framework for Weight Management Nurses Using a Straussian Grounded Theory Approach",
-   "revista": "Nurs Open",
-   "autores": "Wang L, Zhang S, Yang H et al.",
-   "tipo_estudo": "",
-   "destaque": "The proposed conceptual competency framework provides an empirically grounded basis for understanding competencies in weight-management nursing. Further expert content validation, specification of observable behavioural indicators, psychometric evaluation, and testing across clinical settings are required before it can be considered for formal use in training, certification, or performance assessment.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "Over half of Chinese adults are overweight or obese, creating a major public health challenge. As multidisciplinary weight management services expand, nurses have an important role in intervention delivery and care coordination, yet a context-specific competency framework for weight management nurses in China remains limited."
-    },
-    {
-     "rotulo": "Objective",
-     "texto": "To develop a contextually grounded conceptual core competency framework for weight management nurses using a Straussian grounded theory approach."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "Initial purposive sampling was followed by theoretical sampling, resulting in 20 participants (14 nurses and 6 multidisciplinary team members) from central and western China. Data collection and analysis proceeded concurrently and iteratively. Constant comparison, analytic memo writing, and open, axial, and selective coding were used to develop and integrate categories. Theoretical saturation was assessed progressively, and member checking was conducted after the preliminary conceptual competency framework was developed."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "The proposed conceptual competency framework comprised five interrelated dimensions: knowledge integration, intervention delivery, multidisciplinary coordination, professional development, and career motivation. These comprised 14 categories, including disease cognition, exercise and nutrition guidance, precision assessment, individualized plan implementation, health education, nurse-patient relationship, team communication, multidisciplinary resource integration, knowledge updating, reflective practice, research exploration, value identification, intrinsic motivation, and work resilience."
-    },
-    {
-     "rotulo": "Conclusion",
-     "texto": "The proposed conceptual competency framework provides an empirically grounded basis for understanding competencies in weight-management nursing. Further expert content validation, specification of observable behavioural indicators, psychometric evaluation, and testing across clinical settings are required before it can be considered for formal use in training, certification, or performance assessment."
-    },
-    {
-     "rotulo": "Reporting Method",
-     "texto": "This study was reported in accordance with the Consolidated Criteria for Reporting Qualitative Research (COREQ)."
-    },
-    {
-     "rotulo": "No Patient Or Public Contribution",
-     "texto": "Patients or members of the public were not involved in the design, conduct, analysis, interpretation, or reporting of this study."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43104279/",
-   "doi": "https://doi.org/10.1002/nop2.71064",
-   "data": "2026-11-27T00:00:00+00:00",
-   "temas": [
-    "obesidade"
-   ],
-   "visto_em": "2026-11-28T10:46:39.916799+00:00"
-  },
-  {
-   "id": "pmid-43104186",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "HR-LCMS Assisted Phytochemical Profiling and Anti-Obesity effect of Alkanna tinctoria (L.) Root Powder in Diet-Induced Obese Model of Zebrafish",
-   "revista": "Appl Biochem Biotechnol",
-   "autores": "Sharma S, Kaur A, Chadha P",
-   "tipo_estudo": "",
-   "destaque": "In contrast, high-density lipoprotein (HDL) and aspartate aminotransferase (AST) levels were significantly increased compared with those in the diet-induced obese (DIO) zebrafish group. Our findings indicate that A. tinctoria root powder can effectively reduce body weight, BMI, blood glucose levels, lipid profiles, and liver enzyme levels, suggesting its potential as a natural anti-obesity agent.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Obesity is a chronic disorder that has become a global epidemic over the last few decades. Different anti-obesity drugs that are available in the market cause adverse effects. Alkanna tinctoria root powder is known for its potent antioxidant and anti-inflammatory properties, but its anti-obesity potential is obscure. In the present study, we evaluated the anti-obesity potential of A. tinctoria root powder through in vitro and in vivo studies. High-resolution liquid chromatography-mass spectrometry (HR-LCMS) was employed to identify different metabolites present in the aqueous, methanolic, acetone, and n-hexane fractions of A. tinctoria root powder, followed by the determination of their anti-lipase potential. Obesity was induced in zebrafish through brine shrimp overfeeding. Alkanna tinctoria root powder was given 30 min before normal feeding, and various morphological and biochemical parameters were analyzed. HR-LCMS analysis revealed the presence of shikonin, naringenin, caffeic acid, D-(-)-quinic acid, etc. The acetone, methanolic, and n-hexane fractions exhibited excellent anti-lipase activity (IC50 values: 87.52 ± 0.66, 177.06 ± 1.58, and 126.86 ± 0.24 µg/mL, respectively). Alkanna tinctoria root powder significantly reduced body weight, body mass index (BMI), blood glucose levels, total cholesterol, triglyceride (TG), low-density lipoprotein (LDL), very-low density lipoprotein (VLDL), alkaline phosphatase (ALP), and alanine amino transferase (ALT). In contrast, high-density lipoprotein (HDL) and aspartate aminotransferase (AST) levels were significantly increased compared with those in the diet-induced obese (DIO) zebrafish group. Our findings indicate that A. tinctoria root powder can effectively reduce body weight, BMI, blood glucose levels, lipid profiles, and liver enzyme levels, suggesting its potential as a natural anti-obesity agent."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43104186/",
-   "doi": "https://doi.org/10.1007/s12010-026-05951-z",
-   "data": "2026-11-27T00:00:00+00:00",
-   "temas": [
-    "obesidade"
-   ],
-   "visto_em": "2026-11-28T10:46:39.916799+00:00"
-  },
-  {
    "id": "pmid-43102371",
    "fonte": "PubMed",
    "tipo_fonte": "artigo",
@@ -733,64 +1165,6 @@
    "data": "2026-11-27T00:00:00+00:00",
    "temas": [
     "obesidade"
-   ],
-   "visto_em": "2026-11-28T10:46:39.916799+00:00"
-  },
-  {
-   "id": "pmid-43104273",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Radiologic Sarcopenia Associated With Reduced Bladder Contractility in Middle-Aged Women",
-   "revista": "Low Urin Tract Symptoms",
-   "autores": "Wroclawski ML, Santos HOD, Cavichione AF et al.",
-   "tipo_estudo": "",
-   "destaque": "Radiologic sarcopenia was associated with reduced bladder contractility in women aged 50-69 years. In older women, reduced contractility appeared to be primarily age-related.",
-   "resumo": [
-    {
-     "rotulo": "Objective",
-     "texto": "To evaluate the association between radiologic sarcopenia, assessed by psoas muscle index (PMI), and bladder contractility in women undergoing urodynamic evaluation."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "This retrospective study included women aged 18-99 years who underwent urodynamic testing between 2015 and 2021 and had cross-sectional imaging including the psoas muscles at L3 within 180 days of urodynamic assessment. PMI was calculated using bilateral psoas muscle areas normalized to height. Radiologic sarcopenia was defined as PMI < 385 mm2/m2. Bladder contractility was assessed using the bladder contractility index (BCI). Regression models evaluated the association between sarcopenia, age, and BCI."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Among 223 women, 52 (23.3%) had radiologic sarcopenia. In women aged 50-69 years, sarcopenia was associated with lower BCI values (adjusted mean difference, -35.7; p = 0.001). No significant association was observed in women aged ≤ 50 years, and in women aged ≥ 70 years, BCI was reduced regardless of sarcopenia status. The sarcopenia-age association remained significant after adjustment for clinical variables (p < 0.001)."
-    },
-    {
-     "rotulo": "Conclusion",
-     "texto": "Radiologic sarcopenia was associated with reduced bladder contractility in women aged 50-69 years. In older women, reduced contractility appeared to be primarily age-related."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43104273/",
-   "doi": "https://doi.org/10.1111/luts.70112",
-   "data": "2026-11-27T00:00:00+00:00",
-   "temas": [
-    "sarcopenia"
-   ],
-   "visto_em": "2026-11-28T10:46:39.916799+00:00"
-  },
-  {
-   "id": "pmid-43103674",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Healthy lifestyle attenuates sarcopenia risk associated with early-life developmental adversity: a life-course analysis",
-   "revista": "Exp Gerontol",
-   "autores": "Liu W, Li X, Sun Y et al.",
-   "tipo_estudo": "",
-   "destaque": "Early-life mal-development and an unfavorable adult lifestyle were independently associated with higher sarcopenia risk, with the highest risk observed among individuals exposed to both adversities. A favorable lifestyle was associated with lower risk regardless of developmental status, supporting a life-course approach to sarcopenia prevention and highlighting modifiable behavioural targets in adulthood.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Early-life developmental adversity and adult lifestyle factors are both associated with sarcopenia, but their separate and joint contributions across the life course remain uncertain. We examined the independent and combined associations of early-life developmental status and healthy lifestyle with incident sarcopenia in a large population-based cohort. Using data from 254,381 UK Biobank participants, early-life developmental status was derived using latent class analysis of birth weight, childhood body size and childhood height, and classified as good-, typical- or mal-development. A healthy lifestyle score based on body mass index, smoking, physical activity, diet and sleep was categorized as favorable, intermediate or unfavorable. Sarcopenia was defined according to the EWGSOP2 criteria. Logistic regression was used to examine independent associations, and additive and multiplicative interactions were assessed. Compared with good-development, individuals with mal-development exhibited a markedly elevated risk of confirmed sarcopenia (OR 4.32, 95% CI 3.72-5.01). A favorable lifestyle was associated with substantially reduced risk relative to an unfavorable lifestyle (OR 0.25, 95% CI 0.21-0.31), with a monotonic dose-response relationship observed across all developmental subgroups (all P for trend <0.001). In joint analyses, co-occurrence of mal-development and unfavorable lifestyle produced significant additive interaction (RERI = 9.39, 95% CI 4.60-14.18), indicating synergistic excess risk beyond simple summation. Early-life mal-development and an unfavorable adult lifestyle were independently associated with higher sarcopenia risk, with the highest risk observed among individuals exposed to both adversities. A favorable lifestyle was associated with lower risk regardless of developmental status, supporting a life-course approach to sarcopenia prevention and highlighting modifiable behavioural targets in adulthood."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43103674/",
-   "doi": "https://doi.org/10.1016/j.exger.2026.113394",
-   "data": "2026-11-27T00:00:00+00:00",
-   "temas": [
-    "sarcopenia"
    ],
    "visto_em": "2026-11-28T10:46:39.916799+00:00"
   },
@@ -872,52 +1246,6 @@
    "data": "2026-11-27T00:00:00+00:00",
    "temas": [
     "estresse"
-   ],
-   "visto_em": "2026-11-28T10:46:39.916799+00:00"
-  },
-  {
-   "id": "pmid-43104291",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Single-Cell Sequencing and Transcriptomics Integrated With the CellPhenoX Algorithm Uncover the Molecular Mechanisms Underlying Alcohol-Induced Brain Dysfunction",
-   "revista": "FASEB J",
-   "autores": "Wang Y, Wang Z, Wang Y et al.",
-   "tipo_estudo": "",
-   "destaque": "The highest-ranked motif (NES: 6.05) was the BRACHYURY-binding motif, which was enriched in three of the five hub genes (Dlgap1, Eml5, and Nrxn3). This integrative study identifies Inhib_A as a key neuronal subpopulation in ABD and identifies five hub genes as potential biomarkers and therapeutic targets, among which GABRB3 may serve as an important intervention target, providing new insights into the molecular mechanisms and treatment of ABD.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Alcohol use disorder is recognized as an important risk factor for cognitive and brain dysfunction. However, the cellular and molecular mechanisms underlying alcohol-induced brain dysfunction (ABD) remain incompletely understood, particularly regarding specific neuronal subpopulations and their regulatory networks. This study aimed to investigate the association between drinking behaviors and cognitive function using NHANES data, and to elucidate the key cellular subpopulations, hub genes, and molecular mechanisms involved in ABD through integrative single-cell transcriptomic and bioinformatic analyses. We analyzed NHANES 2011-2014 follow-up data to assess the relationship between drinking behaviors and cognitive scores. Single-nucleus RNA sequencing data from mouse medial prefrontal cortex (mPFC) were subjected to quality control, cell annotation, and differential expression analysis. CellPhenoX scoring, CytoTRACE pseudotime analysis, and hdWGCNA were performed to identify key cellular subpopulations and module genes. Machine learning algorithms (LASSO, random forest, and support vector machine) were used to screen for hub genes, followed by immune infiltration analysis, GSEA/GSVA. Subsequently, the expression of these five hub genes was validated in the brain tissue of an ABD mouse model. Finally, transcription factor regulatory network analysis, drug prediction, molecular docking, and molecular dynamics simulations were performed to explore potential intervention and treatment strategies. NHANES analysis revealed significant associations between drinking patterns and cognitive scores (p < 0.001). Single-cell analysis identified Inhib_A as the most disease-relevant cellular subpopulation. Five hub genes-Nrxn3, Gabrb3, Cadps, Eml5, and Dlgap1, were identified and validated. These genes were enriched in signaling pathways such as PI3K/AKT/mTOR and AMPK. All five hub genes were significantly upregulated in the brain tissue of ABD mice (p < 0.05), consistent with the bioinformatic findings. Drug prediction identified 82 potential drugs targeting GABRB3, with CHEMBL1077391 showing a binding affinity (-5.8 kcal/mol) in molecular docking. The highest-ranked motif (NES: 6.05) was the BRACHYURY-binding motif, which was enriched in three of the five hub genes (Dlgap1, Eml5, and Nrxn3). This integrative study identifies Inhib_A as a key neuronal subpopulation in ABD and identifies five hub genes as potential biomarkers and therapeutic targets, among which GABRB3 may serve as an important intervention target, providing new insights into the molecular mechanisms and treatment of ABD."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43104291/",
-   "doi": "https://doi.org/10.1096/fj.202602540RRR",
-   "data": "2026-11-27T00:00:00+00:00",
-   "temas": [
-    "cognicao"
-   ],
-   "visto_em": "2026-11-28T10:46:39.916799+00:00"
-  },
-  {
-   "id": "pmid-43103747",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Effects of Bimodal Divided Attention on Cortical Representations of Linguistic Context During Continuous Speech Perception in Noise",
-   "revista": "Eur J Neurosci",
-   "autores": "Xie Z",
-   "tipo_estudo": "",
-   "destaque": "These findings indicate that bimodal divided attention selectively disrupts cortical representations of sentence-level linguistic context, while largely preserving lower-level linguistic and acoustic processing. Such disruptions to higher-level linguistic processing may contribute to reduced speech comprehension during multitasking in noisy environments.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Speech perception often takes place in environments with competing sensory inputs, both within the auditory modality and across modalities, for example, following a conversation in a noisy cafe while simultaneously reading a menu. This study examined the extent to which dividing attention between auditory and visual modalities (bimodal divided attention) influences linguistic context processing across hierarchical levels during continuous speech perception in noise. Electroencephalographic (EEG) responses were recorded while participants listened to audiobook stories in multitalker babble as a secondary task, concurrently performing a demanding primary visual task that imposed either low or high cognitive load. Behaviorally, speech comprehension accuracy was significantly lower under high-load than low-load dual-task conditions. Multivariate temporal response function (mTRF) encoding models were used to predict EEG responses from information-theoretic measures (entropy and surprisal) indexing linguistic context at the sublexical, word-form, and sentence levels. Significant neutral tracking was observed at all three linguistic levels. Critically, neutral tracking of sentence-level linguistic representations was significantly reduced under high compared to low load, with effects emerging between 160 and 350 ms. In contrast, neutral tracking of sublexical- and word-form-level representations remained largely unaffected by dual-task load. mTRF analyses further revealed that neutral tracking of acoustic features was not significantly modulated by dual-task load. These findings indicate that bimodal divided attention selectively disrupts cortical representations of sentence-level linguistic context, while largely preserving lower-level linguistic and acoustic processing. Such disruptions to higher-level linguistic processing may contribute to reduced speech comprehension during multitasking in noisy environments."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43103747/",
-   "doi": "https://doi.org/10.1111/ejn.70764",
-   "data": "2026-11-27T00:00:00+00:00",
-   "temas": [
-    "cognicao"
    ],
    "visto_em": "2026-11-28T10:46:39.916799+00:00"
   },
@@ -20920,114 +21248,6 @@
    ],
    "link": "https://pubmed.ncbi.nlm.nih.gov/42978274/",
    "doi": "https://doi.org/10.1192/j.eurpsy.2026.12267",
-   "data": "2026-11-04T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-05T21:02:06.788010+00:00"
-  },
-  {
-   "id": "pmid-42980266",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "A Behavioral Paradigm for Investigating Stress-Induced Anxiety-Like States In Drosophila melanogaster",
-   "revista": "J Vis Exp",
-   "autores": "Alia AG, Hirano Y",
-   "tipo_estudo": "",
-   "destaque": "Following exposure to aversive stimuli, flies display robust avoidance of the narrow arm, exhibiting a claustrophobia-like behavioral shift consistent with a sustained and generalized anxiety-like state. This assay provides a simple, scalable, and ethologically relevant approach for studying stress-induced behavioral modulation in Drosophila, expanding the toolkit available for modeling anxiety-related states.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Animals exhibit behavioral changes following exposure to aversive stimuli, and these responses often generalize across contexts, providing a useful framework for investigating stress-induced and anxiety-like states. Traditional rodent assays such as the elevated plus maze, open field test, and light-dark box have been instrumental in characterizing anxiety-like behavior, yet additional complementary models are needed to capture the diversity and complexity of these states across species. Here, an assay for Drosophila melanogaster, designed to quantify stress-induced behavioral responses, was used to study the mechanisms underpinning anxiety-like states. Flies are first exposed to a strong electric shock or heat shock and subsequently tested in a two-arm choice arena offering a narrow versus a wide arm. Following exposure to aversive stimuli, flies display robust avoidance of the narrow arm, exhibiting a claustrophobia-like behavioral shift consistent with a sustained and generalized anxiety-like state. This assay provides a simple, scalable, and ethologically relevant approach for studying stress-induced behavioral modulation in Drosophila, expanding the toolkit available for modeling anxiety-related states."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42980266/",
-   "doi": "https://doi.org/10.3791/73688",
-   "data": "2026-11-04T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-05T21:02:06.788010+00:00"
-  },
-  {
-   "id": "pmid-42978332",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Time-out with humor-an intervention project for burnout prevention in a family health unit",
-   "revista": "Work",
-   "autores": "Jácome M, Graça B, Santos AMLDS et al.",
-   "tipo_estudo": "",
-   "destaque": "Within-group pre-post changes were not statistically significant, and no significant differences were observed in the remaining burnout domains or in well-being.ConclusionsThe intervention was associated with lower patient-related burnout. Despite limitations in sample size and study design, findings suggest potential benefits of humor-based approaches in healthcare.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "BackgroundBurnout syndrome, characterized by emotional exhaustion, reduced personal accomplishment, and detachment, affects personal and professional well-being. Humor-based interventions have been explored as strategies to promote psychological resilience.ObjectiveTo assess the impact of a humor-based intervention combined with team-building sessions on burnout levels among professionals in a Family Health Unit.MethodsControlled before-after study in two Family Health Units. The intervention group comprised 6 physicians, 6 nurses and 4 secretaries; the control group 5 physicians, 5 nurses and 4 secretaries. Median age was 47.5 years (IQR 19.25) in the control and 50.0 years (IQR 11.75) in the intervention group; 76.7% were female. At baseline and post-intervention, participants completed the Multidimensional Sense of Humor Scale, the Copenhagen Burnout Inventory-Portuguese version, and the Personal Wellbeing Index-Adult. Over one year, intervention group staff participated in weekly humor-viewing sessions and two psychologist-led workshops on communication skills and burnout prevention. The primary outcome was change in burnout across three domains (personal, work-related, patient-related); the secondary outcome was subjective well-being.ResultsA statistically significant between-group difference in patient-related burnout was found at post-intervention: scores increased in the control group and decreased in the intervention group (p = 0.04). Within-group pre-post changes were not statistically significant, and no significant differences were observed in the remaining burnout domains or in well-being.ConclusionsThe intervention was associated with lower patient-related burnout. Despite limitations in sample size and study design, findings suggest potential benefits of humor-based approaches in healthcare."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42978332/",
-   "doi": "https://doi.org/10.1177/10519815261497680",
-   "data": "2026-11-04T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-05T21:02:06.788010+00:00"
-  },
-  {
-   "id": "pmid-42978240",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Cardiometabolic, Physiological and Objective-Sleep Responses to Transcendental Meditation: Secondary Analysis of a Randomised Controlled Trial Among University Staff",
-   "revista": "Diabetes Obes Metab",
-   "autores": "Khanal MK, Karimi L, Saunders P et al.",
-   "tipo_estudo": "",
-   "destaque": "TM was associated with small, non-robust diastolic BP reduction with no effect on other outcomes. Burnout may modify HRV response, but this finding requires confirmation in adequately powered trials.",
-   "resumo": [
-    {
-     "rotulo": "Background And Aims",
-     "texto": "Chronic stress contributes to cardiometabolic risk, and stress-reduction interventions have been proposed to improve stress-sensitive physiology and cardiometabolic health, though evidence remains inconsistent. This study examined the effects of a Transcendental Meditation (TM) intervention on cardiometabolic health and upstream physiological outcomes."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "This two-arm, open-label RCT compared TM (n = 65) with control (access to university well-being resource, n = 64) among Australian university staff. Secondary outcomes included blood pressure (BP), fasting glucose, HOMA insulin resistance (IR), lipids, C-reactive protein, salivary cortisol, heart rate variability (HRV), sympathetic arousal, and a post hoc composite cardiometabolic risk (CMR) score. Post hoc exploratory analyses tested whether burnout, sex and baseline metabolic risk moderated TM effects on HRV, total cholesterol, cortisol slope and IR. Primary analyses were intention-to-treat."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "TM was associated with a small diastolic BP reduction (-1.18 mmHg [95% CI: -2.35, -0.01], interaction p = 0.036), with a non-significant trend in the endpoint-only analysis (p = 0.064); no other outcomes differed between groups. Burnout moderated the HRV response (p = 0.02), favouring higher-burnout participants and sex moderated the cholesterol response (p = 0.011), with TM attenuating the control-group rise in females, with uncertainty on LDL and HDL. Interactions for cortisol slope (by sex) and HOMA-IR (by metabolic risk) were non-significant; stratified comparisons suggested numerically greater improvement in TM males and higher-risk participants, respectively. Given no multiplicity correction, all findings are hypothesis-generating only."
-    },
-    {
-     "rotulo": "Conclusion",
-     "texto": "TM was associated with small, non-robust diastolic BP reduction with no effect on other outcomes. Burnout may modify HRV response, but this finding requires confirmation in adequately powered trials."
-    },
-    {
-     "rotulo": "Trial Registration",
-     "texto": "ACTRN12625000134426."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42978240/",
-   "doi": "https://doi.org/10.1111/dom.71514",
-   "data": "2026-11-04T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-05T21:02:06.788010+00:00"
-  },
-  {
-   "id": "pmid-42977849",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Relationship between Profile, Quality of Life and Burden of Older People With Dementia's Caregivers during the COVID-19 Pandemic",
-   "revista": "J Cross Cult Gerontol",
-   "autores": "Gerassi RC, de Andrade LP, Tsen C et al.",
-   "tipo_estudo": "",
-   "destaque": "The fewer years of study, the higher quality of life the caregiver presents. The lower caregiver quality of life, the higher caregiver distress related to behavioral symptoms, and the older people's behavioral symptoms, the higher the caregiver burden is.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "This study was to verify the quality of life and caregiver burden of older people with dementia during the Severe Acute Respiratory Syndrome (COVID-19) pandemic, and the clinical and sociodemographic factors associated with them. This cross-sectional study was conducted remotely and included Brazilian older people with a mild to moderate stage of dementia and their family caregivers. The caregivers reported older people's clinical and sociodemographic characteristics. Caregiver characteristics were also collected. The sample comprised 37 pairs of older adults and caregivers, involving older adults with a mean age of 77.5 years old and caregivers who were mostly women (86.5%). Only caregiver years of study and caregiver burden significantly influenced caregiver quality of life. Caregiver distress related to older people's behavior symptoms, older people's behavioral symptoms and caregiver quality of life influenced caregiver burden. These caregivers have a fair quality of life and moderate to mild burden during the COVID-19 pandemic. The fewer years of study, the higher quality of life the caregiver presents. The lower caregiver quality of life, the higher caregiver distress related to behavioral symptoms, and the older people's behavioral symptoms, the higher the caregiver burden is."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42977849/",
-   "doi": "https://doi.org/10.1007/s10823-026-09605-9",
    "data": "2026-11-04T00:00:00+00:00",
    "temas": [
     "estresse"
