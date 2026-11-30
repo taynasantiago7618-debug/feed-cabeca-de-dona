@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-29T10:48:38.418936+00:00",
+ "atualizado_em": "2026-11-30T11:06:29.227240+00:00",
  "titulo": "Feed Científico Cabeça de Dona",
  "subtitulo": "Ciência nova, todo dia, sobre o que move a sua saúde",
  "temas": [
@@ -30,6 +30,970 @@
   }
  ],
  "artigos": [
+  {
+   "id": "pmid-43109146",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Effects of Metabolic and Bariatric Surgery on Musculoskeletal Pain, Physical Activity, and Quality of Life in Adults With Severe Obesity, and Associations Among These Outcomes: A Systematic Review",
+   "revista": "Clin Obes",
+   "autores": "Aguirre-Tomas B, Moradell A, Ara-Gimeno S et al.",
+   "tipo_estudo": "Revisão sistemática",
+   "destaque": "MBS appears to be associated with consistent improvements in musculoskeletal pain, PA, and HRQoL. However, pain and PA changes were not associated, suggesting these outcomes may evolve independently and that increasing PA may require specific behavioural interventions beyond pain relief.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Metabolic and bariatric surgery (MBS) induces substantial weight loss and improves obesity-related comorbidities. This review aimed to synthesize evidence on postoperative changes in musculoskeletal pain and PA following MBS in adults with severe obesity, and to assess the impact on health-related quality of life (HRQoL) and physical function (PF) when reported. A systematic review was conducted across PubMed, Scopus, and Web of Science up to May 2026, following PRISMA guidelines. Eligible studies included adults with severe obesity undergoing MBS with postoperative data on musculoskeletal pain and PA. Risk of bias was assessed using the Newcastle-Ottawa Scale and the JBI Critical Appraisal Checklist. Seven studies comprising 538 patients were included (follow-up: 3-42 months). All longitudinal studies reported postoperative pain reductions, greatest in distal weight-bearing joints. PA increased significantly in most studies. HRQoL improved postoperatively in all longitudinal studies that assessed it, with largest gains in physical functioning dimensions of the SF-36. Associations between pain and PA were largely non-significant. MBS appears to be associated with consistent improvements in musculoskeletal pain, PA, and HRQoL. However, pain and PA changes were not associated, suggesting these outcomes may evolve independently and that increasing PA may require specific behavioural interventions beyond pain relief."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43109146/",
+   "doi": "https://doi.org/10.1111/cob.70126",
+   "data": "2026-11-30T00:00:00+00:00",
+   "temas": [
+    "obesidade"
+   ],
+   "visto_em": "2026-11-30T11:06:29.227240+00:00"
+  },
+  {
+   "id": "pmid-43108863",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Electroacupuncture Ameliorates High-Fat Diet-Induced Obesity and Modulates Adipose Ferroptosis and NRF2/KEAP1 Signaling",
+   "revista": "Cell Biochem Funct",
+   "autores": "Wu X, Ye L, Zhang S et al.",
+   "tipo_estudo": "",
+   "destaque": "Mechanistically, EA suppressed the upregulation of nuclear factor erythroid 2-related factor 2 (NRF-2) and heme oxygenase-1 (HO-1) and restored kelch-like ECH-associated protein 1 (KEAP-1) expression, suggesting inhibition of the NRF-2/KEAP-1 pathway. In conclusion, EA ameliorates HFD-induced obesity and is associated with altered adipose tissue ferroptosis markers and NRF-2/KEAP-1/HO-1 protein levels.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Electroacupuncture (EA) shows promise in obesity treatment, but its mechanisms remain unclear. This study investigated whether EA alleviates obesity by regulating ferroptosis in adipose tissue. A high-fat diet (HFD)-induced obese rat model was established, and EA was administered for 4 weeks. EA significantly reduced body weight gain, epididymal white adipose tissue (WAT), and scapular brown adipose tissue (BAT) mass, improved serum lipid profiles and liver function, and restored antioxidant capacity. In both WAT and BAT, EA reversed HFD-induced aberrant expression of ferroptosis-related regulators (glutathione peroxidase 4 (GPX4), acyl-CoA synthetase long-chain family member 4 (ACSL4), ferritin heavy chain (FTH), and 4-hydroxynonenal (4-HNE)). Mechanistically, EA suppressed the upregulation of nuclear factor erythroid 2-related factor 2 (NRF-2) and heme oxygenase-1 (HO-1) and restored kelch-like ECH-associated protein 1 (KEAP-1) expression, suggesting inhibition of the NRF-2/KEAP-1 pathway. In conclusion, EA ameliorates HFD-induced obesity and is associated with altered adipose tissue ferroptosis markers and NRF-2/KEAP-1/HO-1 protein levels."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43108863/",
+   "doi": "https://doi.org/10.1002/cbf.70351",
+   "data": "2026-11-30T00:00:00+00:00",
+   "temas": [
+    "obesidade"
+   ],
+   "visto_em": "2026-11-30T11:06:29.227240+00:00"
+  },
+  {
+   "id": "pmid-43108624",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Visceral, Not Abdominal Subcutaneous, Fat Cell Size Associates with Metabolic Dysfunction-Associated Liver Disease in Severe Obesity",
+   "revista": "Obes Facts",
+   "autores": "Tremblay EJ, Biertho L, Lebel S et al.",
+   "tipo_estudo": "",
+   "destaque": "In participants with severe obesity, associations between adipocyte hypertrophy and cardiometabolic risk factors are mostly seen in the omental fat compartment, and especially in women.",
+   "resumo": [
+    {
+     "rotulo": "Introduction",
+     "texto": "Adipocyte hypertrophy is an important marker of adipose tissue dysfunction which significantly correlates with cardiometabolic risk factors. Fat cell size increases with adiposity and then plateaus at body mass index (BMI) values higher than 30 kg/m2. It is unknown whether fat cell size still associates with markers of dysmetabolism in severe obesity. Our objectives were to examine the associations between adipocyte diameter and markers of cardiometabolic health in a large sample of participants with severe obesity while adjusting for age, BMI, and waist circumference."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "Biopsy samples of liver as well as abdominal subcutaneous and omental adipose tissues were obtained from 337 bariatric surgery patients. Evaluation of histological liver characteristics (steatosis, steatohepatitis, portal and lobular inflammation, hepatocellular ballooning, and hepatic fibrosis) was performed by specialized pathologists. Adipocyte diameters were measured automatically using microscopy imaging. Lipid-lipoprotein profile, glucose-insulin homeostasis, and adipokine levels were measured from blood samples."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Omental fat cell size was significantly larger with the presence of metabolic dysfunction-associated steatotic liver disease, metabolic dysfunction-associated steatohepatitis, liver fibrosis and lobular inflammation, as well as the presence and severity of portal inflammation. When stratified by sex, omental adipocytes were larger in women with liver injury, but not in men."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "In participants with severe obesity, associations between adipocyte hypertrophy and cardiometabolic risk factors are mostly seen in the omental fat compartment, and especially in women."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43108624/",
+   "doi": "https://doi.org/10.1159/000550650",
+   "data": "2026-11-30T00:00:00+00:00",
+   "temas": [
+    "obesidade"
+   ],
+   "visto_em": "2026-11-30T11:06:29.227240+00:00"
+  },
+  {
+   "id": "pmid-43108622",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Attention-Deficit/Hyperactivity Disorder, Self-Reported Mental Health, and Weight Loss 10 Years after Metabolic-Bariatric Surgery during Adolescence",
+   "revista": "Obes Facts",
+   "autores": "Björk A, Dahlgren J, Gronowitz E et al.",
+   "tipo_estudo": "",
+   "destaque": "ADHD was associated with higher levels of anxiety, depression, and binge eating 10 years after MBS during adolescence. Weight loss was lower for the ADHD group at 2 and 5 years but not at 10 years, potentially due to a high dropout in the ADHD group at 10 years. Preoperative screening for ADHD in adolescents may improve long-term outcomes by early initiation of treatment for ADHD and tailored postoperative follow-up.",
+   "resumo": [
+    {
+     "rotulo": "Introduction",
+     "texto": "Attention-deficit/hyperactivity disorder (ADHD) is overrepresented among children and adults with obesity, but knowledge about how ADHD may affect outcomes following metabolic and bariatric surgery (MBS) is limited. The aim of this study was to examine mental health and weight outcomes after undergoing MBS during adolescence in individuals with and without ADHD."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "In a multicenter prospective study, 81 adolescents (13-18 years; mean BMI 45.5 kg/m2) underwent Roux-en-Y gastric bypass between 2006 and 2009. ADHD and autism spectrum disorder (ASD) were assessed using the Adult ADHD Self-Report Scale and Autism Quotient 10, respectively, or clinical diagnosis. BMI, anxiety, depression, and binge eating were measured before MBS and at 1-, 2-, 5-, and 10-year follow-ups."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "ADHD was present in 33 of 81 participants (41%). At 10-year follow-up, 91% of individuals with ADHD reported anxiety or depression, compared to 21% in the group without ADHD (p = 0.002), despite no reported difference at baseline. A significant time-by-group interaction (p = 0.018) indicated increasing differences between groups over time. Binge eating returned to preoperative levels in the ADHD group (p < 0.001) after 10 years following initial improvement. No significant difference in BMI was observed at 10 years, but weight loss was significantly lower in the ADHD group at 2- and 5-year follow-ups. At the 10-year follow-up, significantly more participants with clinical diagnosis of ADHD had dropped out (56% vs. 25%, p = 0.013). ASD was present in 14 of 81 participants (17%) and showed a high degree of overlap with ADHD (79%)."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "ADHD was associated with higher levels of anxiety, depression, and binge eating 10 years after MBS during adolescence. Weight loss was lower for the ADHD group at 2 and 5 years but not at 10 years, potentially due to a high dropout in the ADHD group at 10 years. Preoperative screening for ADHD in adolescents may improve long-term outcomes by early initiation of treatment for ADHD and tailored postoperative follow-up."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43108622/",
+   "doi": "https://doi.org/10.1159/000550210",
+   "data": "2026-11-30T00:00:00+00:00",
+   "temas": [
+    "obesidade"
+   ],
+   "visto_em": "2026-11-30T11:06:29.227240+00:00"
+  },
+  {
+   "id": "pmid-43108620",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Obesity Care Barriers in Kidney Transplant Candidates and Recipients: Perspectives from a Survey of Transplant Experts",
+   "revista": "Obes Facts",
+   "autores": "Orandi BJ, Urbanski M, Fallahzadeh MK et al.",
+   "tipo_estudo": "",
+   "destaque": "Kidney transplant professionals believe that obesity medicine physicians are best suited to lead obesity treatment for their patients, though access to this care appears to be a major barrier.",
+   "resumo": [
+    {
+     "rotulo": "Introduction",
+     "texto": "Within the kidney transplant community, there is growing recognition of the importance of treating obesity to improve access to and outcomes of kidney transplant. We sought to assess kidney transplant professionals' attitudes and practices regarding obesity management."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "The American Society of Transplantation Kidney Pancreas Community of Practice Obesity Workgroup developed and administered a web-based survey to a broad audience of healthcare professionals working with potential kidney transplant candidates and recipients."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "With 275 respondents from 113 kidney transplant programs representing >70% of US kidney transplant volume, we found that only 68% of kidney transplant programs with a weight management program reported access to an obesity medicine specialist. Among programs that prescribe anti-obesity medications, the majority prescribe nutrient-stimulated hormones, while few utilize other agents. Most kidney transplant professionals prefer that obesity medicine physicians lead obesity management in their patients; however, 74% reported that access to weight management programs was extremely or somewhat difficult, with 64% citing long wait times for an appointment as the main barrier to care."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "Kidney transplant professionals believe that obesity medicine physicians are best suited to lead obesity treatment for their patients, though access to this care appears to be a major barrier."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43108620/",
+   "doi": "https://doi.org/10.1159/000550516",
+   "data": "2026-11-30T00:00:00+00:00",
+   "temas": [
+    "obesidade"
+   ],
+   "visto_em": "2026-11-30T11:06:29.227240+00:00"
+  },
+  {
+   "id": "pmid-43108618",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "World's First Revisional Metabolic Bariatric Surgery under Regional Anesthesia: Laparoscopic Conversion of Sleeve Gastrectomy to Roux-En-Y Gastric Bypass - A Case Report",
+   "revista": "Obes Facts",
+   "autores": "Soltan WA, Sarhan MD, Parmar C et al.",
+   "tipo_estudo": "",
+   "destaque": "This case demonstrates the first documented successful performance of revisional RYGB (conversion from LSG) entirely under regional anesthesia (CTSEA with cervical blocks). It highlights the feasibility of this approach in a conversion procedure, resulting in enhanced recovery (early ambulation/oral intake, opioid avoidance, rapid discharge) and comparable surgical outcomes. This suggests regional anesthesia is a viable alternative to GA for selected patients undergoing complex bariatric surgery, warranting further comparative studies to evaluate its broader applicability, safety, and efficacy.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Revisional Roux-en-Y gastric bypass (RYGB) after laparoscopic sleeve gastrectomy (LSG) is effective and traditionally managed with general anesthesia (GA). Regional anesthesia techniques like combined thoracic spinal-epidural anesthesia (CTSEA) may offer advantages in reducing respiratory complications, early mobility and enhancing recovery, but their feasibility in complex revisional bariatric surgery remains unexplored."
+    },
+    {
+     "rotulo": "Case Presentation",
+     "texto": "A 41-year-old female with recurrent weight ga.in (body mass index 37.1 kg/m2) and reflux after LSG underwent revisional RYGB under CTSEA supplemented with bilateral superficial cervical plexus blocks (for shoulder pain prophylaxis) at her request and consent. Detailed anesthetic and surgical techniques are described. The 165-minute laparoscopic procedure was successfully completed without conversion to GA. The patient was comfortable intraoperatively and postoperatively."
+    },
+    {
+     "rotulo": "Outcomes",
+     "texto": "The patient ambulated and resumed oral intake within hours. She was discharged on postoperative day one. Excellent pain control was achieved without systemic opioids. Surgeons reported high satisfaction with operating conditions and patient cooperation."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "This case demonstrates the first documented successful performance of revisional RYGB (conversion from LSG) entirely under regional anesthesia (CTSEA with cervical blocks). It highlights the feasibility of this approach in a conversion procedure, resulting in enhanced recovery (early ambulation/oral intake, opioid avoidance, rapid discharge) and comparable surgical outcomes. This suggests regional anesthesia is a viable alternative to GA for selected patients undergoing complex bariatric surgery, warranting further comparative studies to evaluate its broader applicability, safety, and efficacy."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43108618/",
+   "doi": "https://doi.org/10.1159/000551102",
+   "data": "2026-11-30T00:00:00+00:00",
+   "temas": [
+    "obesidade"
+   ],
+   "visto_em": "2026-11-30T11:06:29.227240+00:00"
+  },
+  {
+   "id": "pmid-43108617",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Transition of Care for Adolescents and Young Adults Living with Obesity: A Systematic Review with Indirect Evidence from Conditions Deemed Being Transferable",
+   "revista": "Obes Facts",
+   "autores": "Torbahn G, Kapp P, Brauchmann J et al.",
+   "tipo_estudo": "Revisão sistemática",
+   "destaque": "We found no trial for AYALwO. Evidence on other chronic diseases was limited, showing that T-interventions lead to improvements in transfer rate or transition readiness (very low CoE). This highlights the need for future research regarding T-interventions in AYALwO.",
+   "resumo": [
+    {
+     "rotulo": "Introduction",
+     "texto": "Adolescence and early adulthood represent a critical phase for management of chronic diseases, including obesity. To improve transition of care in adolescents and young adults with obesity (AYALwO), the main goal was to summarize the current evidence on transition of care interventions (T-interventions) for obesity management. Anticipating a lack of evidence on T-interventions for AYALwO, we expanded the patient population to include individuals with other chronic diseases that can be appropriately transferred, such as diabetes."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "We searched three databases and one trial registry from 01/2013 to 07/2025 and screened reference lists of included trials, i.e., randomized controlled trials (RCTs) and non-randomized studies of interventions (NRSI) enrolling AYALwO, type 1 diabetes (T1D)/2, and RCTs only for inflammatory bowel disease (IBD), arthritis, or asthma (effects for these populations were considered transferable in case of lack of trials in AYALwO). We evaluated outcomes of T-interventions, e.g., glycated hemoglobin (HbA1c), quality of life, self-management, or transition readiness. The review process was completed by two reviewers independently. Results were synthesized via random-effects meta-analysis or descriptively."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "We included 14 RCTs (n = 9 T1D, n = 2 mixed population, n = 1 IBD, n = 1 arthritis, n = 1 asthma) and 4 NRSI (n = 2 T1D, n = 2 mixed population). Prespecified outcomes were mostly reported infrequently and/or heterogeneously. Effect measures were mostly inconclusive or not meaningful. No effect was shown for HbA1c in seven RCTs (mean difference 0.12% [95% confidence interval -0.59; 0.83]) or in two NRSI. A higher transfer rate by appointment reminders (one RCT) or consultation at the same physician for pediatric and adult care (one RCT) and an improvement of transition readiness for transition-oriented patient education programs (one RCT, one NRSI) were found. Certainty of evidence (CoE) was very low for all outcomes, mainly due to a high risk of bias, indirectness, and imprecision."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "We found no trial for AYALwO. Evidence on other chronic diseases was limited, showing that T-interventions lead to improvements in transfer rate or transition readiness (very low CoE). This highlights the need for future research regarding T-interventions in AYALwO."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43108617/",
+   "doi": "https://doi.org/10.1159/000549333",
+   "data": "2026-11-30T00:00:00+00:00",
+   "temas": [
+    "obesidade"
+   ],
+   "visto_em": "2026-11-30T11:06:29.227240+00:00"
+  },
+  {
+   "id": "pmid-43108615",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Effects of Bariatric Surgery in Individuals with PTEN Hamartoma Tumor Syndrome: A Systematic Review",
+   "revista": "Obes Facts",
+   "autores": "Oceguera IN, Yang W, Parmar C et al.",
+   "tipo_estudo": "Revisão sistemática",
+   "destaque": "More research is needed to fully understand how bariatric surgery can take part of the preventative treatment options for PHTS patients with obesity.",
+   "resumo": [
+    {
+     "rotulo": "Introduction",
+     "texto": "The aim of this systematic review was to provide an overview of the literature on the effects of bariatric surgery in patients with obesity and phosphatase and tensin homolog (PTEN) hamartoma tumor syndrome (PHTS) diagnosis."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "A systematic literature search was conducted using the search word PHTS and Bariatric Surgery, modified for each database. Studies were included if they investigated the effects of bariatric surgery in patients with bariatric surgery."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Two studies were included with a methodological quality ranging from poor to good. Both studies were case reports in young females (<35 years old), and massive effects on weight loss and HbA1c levels were seen. Bariatric surgery in obese patients with PHTS diagnosis results in significant decrease in weight and complete remission of diabetes mellitus type 2. The effects on thyroid hormones, lipid levels, renal function, and psychological factors after bariatric surgery in PHTS remain unexplored."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "More research is needed to fully understand how bariatric surgery can take part of the preventative treatment options for PHTS patients with obesity."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43108615/",
+   "doi": "https://doi.org/10.1159/000550482",
+   "data": "2026-11-30T00:00:00+00:00",
+   "temas": [
+    "obesidade"
+   ],
+   "visto_em": "2026-11-30T11:06:29.227240+00:00"
+  },
+  {
+   "id": "pmid-43108720",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Adolescent Post-Traumatic Stress Symptoms and Hair Cortisol Concentrations: The Role of Resilience",
+   "revista": "Dev Psychobiol",
+   "autores": "Mabaso WS, Hein S, Pavarini G et al.",
+   "tipo_estudo": "",
+   "destaque": "High-resilience adolescents showed a dose-response cortisol release with increasing PTSS, whereas low-resilience adolescents exhibited a negative association suggestive of hypocortisolism. These findings suggest that resilience may function as a mechanism modulating HPA axis regulation in adolescents.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Post-traumatic stress research in adolescents is growing; however, socio-biological associations between post-traumatic stress symptoms (PTSS) and the stress biomarker cortisol remain inconsistent. Adult studies report small negative associations indicative of hypothalamic-pituitary-adrenal axis (HPA) dysregulation and hypocortisolism following post-traumatic stress exposure. Resilience has been hypothesized to attenuate this hypocortisolic response. This study, conducted across two time points, (1) investigates whether PTSS is associated with attenuated HCC among adolescents and (2) longitudinally assesses the moderating role of resilience scores and the three resilience subscales (i.e., individual, relational, and contextual) on the association between PTSS and HCC. The sample comprises 550 adolescents aged 13 to 26 years drawn from a longitudinal study in vulnerable environments across South Africa and Canada. Analyses in full covariate-adjusted models showed near-null associations between PTSS and HCC cross-sectionally (β = -0.015; p = 0.745) and longitudinally (β = 0.106; p = 0.068). Total resilience resources significantly moderated the PTSS-HCC association cross-sectionally (β = 0.11; p = 0.012) only in a minimally adjusted model that controlled for age, sex, and resilience resources; and longitudinally (β = 0.135; p = 0.011) in the full covariate-adjusted model. High-resilience adolescents showed a dose-response cortisol release with increasing PTSS, whereas low-resilience adolescents exhibited a negative association suggestive of hypocortisolism. These findings suggest that resilience may function as a mechanism modulating HPA axis regulation in adolescents."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43108720/",
+   "doi": "https://doi.org/10.1002/dev.70225",
+   "data": "2026-11-30T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-11-30T11:06:29.227240+00:00"
+  },
+  {
+   "id": "pmid-43108719",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Transcutaneous Auricular Vagus Nerve Stimulation Modulates PVN-Projecting NTS Glutamatergic Neurons in Ameliorating Chronic Stress-Induced Gastric Dysfunction and Depressive-Like Behaviors",
+   "revista": "CNS Neurosci Ther",
+   "autores": "Huang QY, Shen WW, Hu J et al.",
+   "tipo_estudo": "",
+   "destaque": "This study demonstrates that PVN-projecting NTS glutamatergic neurons are critical for maintaining CCS-induced gastric dysfunction and depressive-like behaviors and are involved in the therapeutic effects of taVNS on this comorbidity.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "This study aimed to investigate the mechanisms underlying the therapeutic effects of transcutaneous auricular vagus nerve stimulation (taVNS) on stress-induced gastric dysfunction and depressive comorbidity."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "Mice were exposed to a 28-day chronic composite stress (CCS) protocol and received 14 days taVNS treatment. Behavioral tests, gastric motility and emptying assessments, whole-cell patch-clamp recordings, and immunofluorescence staining were performed to evaluate depressive-like behaviors, gastric dysfunction, and neuronal activity of nucleus tractus solitarius (NTS) glutamatergic neurons. Chemogenetic manipulation and neural circuit tracing were further applied to clarify whether PVN-projecting glutamatergic neurons in the NTS mediate the therapeutic effects of taVNS."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Our results showed that taVNS markedly alleviated CCS-induced gastric dysfunction and depressive-like behaviors and reversed CCS-evoked hyperactivation of NTS glutamatergic neurons. Chemogenetic activation of NTS glutamatergic neurons recapitulated CCS-like deficits in naive mice, whereas their inhibition rescued CCS-induced injuries. Anatomically, NTS glutamatergic neurons directly projected to the hypothalamic paraventricular nucleus (PVN). Both taVNS and chemogenetic suppression of PVN-projecting NTS glutamatergic neurons efficiently restored gastric function and improved depressive-like phenotypes."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "This study demonstrates that PVN-projecting NTS glutamatergic neurons are critical for maintaining CCS-induced gastric dysfunction and depressive-like behaviors and are involved in the therapeutic effects of taVNS on this comorbidity."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43108719/",
+   "doi": "https://doi.org/10.1002/cns.71294",
+   "data": "2026-11-30T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-11-30T11:06:29.227240+00:00"
+  },
+  {
+   "id": "pmid-43108633",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Urban Green Space Exposure Reduces Subjective Stress and Physiological Arousal",
+   "revista": "Psychophysiology",
+   "autores": "Korkmaz D, Bi Q, Moller M et al.",
+   "tipo_estudo": "",
+   "destaque": "Autonomic changes surrounding environmental transitions persisted beyond the immediate transition window, suggesting that physiological responses associated with green space exposure may extend into subsequent gray environments. These findings highlight the potential of urban green infrastructure to support psychological well-being and physiological regulation during everyday urban mobility.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Stress is a major risk factor for mental disorders, and urban living is a key environmental contributor. Nature exposure may promote psychological well-being, but how physiological arousal and subjective stress change across green versus gray space during naturalistic urban mobility is poorly understood. This preregistered study employed geolocation-based ambulatory assessment to examine psychophysiological arousal and subjective stress during transitions between urban green and gray environments. Thirty-six healthy urban residents completed a counterbalanced circular walking route in Cologne, Germany, with continuous GPS, cardiovascular, and electrodermal recording alongside ecological momentary assessment of subjective stress, affect, and exertion. Green compared to gray spaces were associated with lower subjective stress and higher affective well-being, with cardiac indices reflecting reduced autonomic arousal during green space exposure. Autonomic changes surrounding environmental transitions persisted beyond the immediate transition window, suggesting that physiological responses associated with green space exposure may extend into subsequent gray environments. These findings highlight the potential of urban green infrastructure to support psychological well-being and physiological regulation during everyday urban mobility."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43108633/",
+   "doi": "https://doi.org/10.1111/psyp.70472",
+   "data": "2026-11-30T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-11-30T11:06:29.227240+00:00"
+  },
+  {
+   "id": "pmid-43108513",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Work Environment and Outcomes Among Nurse Practitioners in the Primary Care System in Thailand: A Cross-Sectional Study",
+   "revista": "Nurs Health Sci",
+   "autores": "Nantsupawat A, Srisuphan W, Sirakamon S et al.",
+   "tipo_estudo": "",
+   "destaque": "A higher composite score was associated with 50% lower odds of burnout, 54% lower odds of poor quality of care, and 2.14 times higher odds of high job satisfaction (per standard-deviation increase). These work environment features may matter for NP well-being and perceived care quality.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Nurse practitioners (NPs) are central to primary care under Thailand's universal health coverage, yet their work environments are understudied. This cross-sectional survey examined how the NP work environment relates to burnout, job satisfaction, and NP-assessed quality of care among 371 primary care NPs in northern Thailand. Work environment was measured with the Nurse Practitioner Primary Care Organizational Climate Questionnaire (four domains; composite score) and analyzed with logistic regression. Burnout was reported by 16.44%, high job satisfaction by 36.39%, and fair care quality by 14.82%. After adjusting for covariates and the other domains, higher NP-Administration Relations scores were associated with 48% lower odds of burnout and 1.65 times higher odds of high job satisfaction, and higher Professional Visibility with nearly twice the odds of high job satisfaction; no domain was associated with quality of care. A higher composite score was associated with 50% lower odds of burnout, 54% lower odds of poor quality of care, and 2.14 times higher odds of high job satisfaction (per standard-deviation increase). These work environment features may matter for NP well-being and perceived care quality."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43108513/",
+   "doi": "https://doi.org/10.1111/nhs.70460",
+   "data": "2026-11-30T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-11-30T11:06:29.227240+00:00"
+  },
+  {
+   "id": "pmid-43109152",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "The Domain-Specific Effects of Lithium on Cognition in Bipolar Disorder: A Meta-Analysis by the ISBD Targeting Cognition Task Force",
+   "revista": "Bipolar Disord",
+   "autores": "Tennant M, Douglas K, Barrett E et al.",
+   "tipo_estudo": "Meta-análise",
+   "destaque": "Lithium appears to exhibit differential effects across cognitive domains. For adults with bipolar disorder, lithium was associated with better working memory, visual learning and memory, and verbal learning and memory, but also slower processing speed when assessed cross-sectionally. Confounding by indication cannot be excluded.",
+   "resumo": [
+    {
+     "rotulo": "Introduction",
+     "texto": "Lithium is one of the most effective treatments for people with bipolar disorder, but there are concerns about whether cognitive side effects contribute to lithium treatment hesitancy and poor adherence. This meta-analysis investigates whether cognitive function in people with bipolar disorder treated with lithium differs from cognitive function in people with bipolar disorder not prescribed lithium treatment."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "Following the Preferred Reporting Items for Systematic Reviews and Meta-Analysis (PRISMA) statement, searches were conducted of Medline, EMBASE and PsycINFO for interventional and observational studies in which people with bipolar disorder treated with lithium were compared to people with bipolar disorder not treated with lithium and had cognitive performance as an outcome. Two authors completed screening, data extraction and risk of bias assessment."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Thirty studies (N = 4656) were included in the meta-analysis. Working memory was better in those prescribed lithium compared with those not prescribed lithium (N = 445; d = 0.37, CI = 0.17-0.57) as was visual learning and memory (N = 459; d = 0.44, CI = 0.13-0.75) and verbal learning and memory (N = 1511; d = 0.16, CI = 0.04-0.29). In contrast, processing speed was slower in people taking lithium compared with non-lithium treatment (N = 2247; d = -0.21, CI = -0.34 to -0.08). No significant differences were detected in attention, reasoning/problem solving, social cognition, or composite measures."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "Lithium appears to exhibit differential effects across cognitive domains. For adults with bipolar disorder, lithium was associated with better working memory, visual learning and memory, and verbal learning and memory, but also slower processing speed when assessed cross-sectionally. Confounding by indication cannot be excluded."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43109152/",
+   "doi": "https://doi.org/10.1111/bdi.70206",
+   "data": "2026-11-30T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-11-30T11:06:29.227240+00:00"
+  },
+  {
+   "id": "pmid-43108827",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Referral Pathways for the Diagnosis of Mild Cognitive Impairment: A Scoping Review",
+   "revista": "Australas J Ageing",
+   "autores": "de Freitas LT, Patterson C, Pain T",
+   "tipo_estudo": "Revisão",
+   "destaque": "This scoping review demonstrates the lack of a dedicated referral pathway for the diagnosis of MCI. The current pathway is inherently complex, requiring coordination across various disciplines and different service settings. However, non-medical models-such as nurse-led assessments or trained allied health workers in primary care-can be effective, feasible and provide an accurate diagnosis for early MCI detection.",
+   "resumo": [
+    {
+     "rotulo": "Objective",
+     "texto": "Cognitive decline greater than normal for ageing may be under-reported. Under-reporting may be due to the perception that mild cognitive impairment (MCI) is a normal part of ageing, associated with the stigma of dementia or a lack of a referral pathway. Early diagnosis of MCI and subsequent intervention could reduce the long-term burden of dementia on the person, family and health services. This scoping review explored published literature about referral pathways for MCI diagnosis in community-dwelling older people."
+    },
+    {
+     "rotulo": "Method",
+     "texto": "We used Arksey and O'Malley's scoping review framework to guide this research and reported in accordance with the PRISMA guidelines. We systematically searched the following databases: CINAHL, Cochrane, Embase, PsycINFO, PubMed and Health Policy Reference Centre. Two independent reviewers reviewed all abstracts and full texts. Data extracted were charted and summarised to facilitate thematic analysis."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "We analysed 44 full-text papers, resulting in four themes: referrals within primary health care, referrals to memory clinics, referrals via telehealth and other. Referrals within primary care involved alternate clinicians."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "This scoping review demonstrates the lack of a dedicated referral pathway for the diagnosis of MCI. The current pathway is inherently complex, requiring coordination across various disciplines and different service settings. However, non-medical models-such as nurse-led assessments or trained allied health workers in primary care-can be effective, feasible and provide an accurate diagnosis for early MCI detection."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43108827/",
+   "doi": "https://doi.org/10.1111/ajag.70262",
+   "data": "2026-11-30T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-11-30T11:06:29.227240+00:00"
+  },
+  {
+   "id": "pmid-43108610",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Depressive Symptoms Are Associated With Subjective Sleep Disturbance in Patients With Cerebral Small Vessel Disease: A Cross-Sectional Study",
+   "revista": "Brain Behav",
+   "autores": "Bai S, Li X, Zhenjian Y et al.",
+   "tipo_estudo": "",
+   "destaque": "Greater depressive symptom severity was a prominent correlate of concurrent subjective sleep disturbance in MRI-confirmed CSVD. Persistence of the association after removal of sleep, fatigue, and concentration items indicates that the relationship extends beyond direct symptom overlap, whereas the lower AUCs confirm that shared symptom content enhances concurrent discrimination. Elevated PHQ-9 scores can therefore serve as a practical signal for focused sleep assessment in CSVD.",
+   "resumo": [
+    {
+     "rotulo": "Objective",
+     "texto": "To examine factors associated with subjective sleep disturbance in patients with cerebral small vessel disease (CSVD) and characterize the discriminative ability of depressive symptom severity for concurrent sleep-disturbance status."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "This cross-sectional secondary analysis included 507 Kailuan Study participants with MRI-confirmed CSVD assessed between 2023 and 2024. Subjective sleep disturbance was defined as Pittsburgh Sleep Quality Index (PSQI) >7. Depressive symptoms, anxiety symptoms, and cognitive function were assessed using the Patient Health Questionnaire-9 (PHQ-9), Generalized Anxiety Disorder-7 (GAD-7), and Montreal Cognitive Assessment (MoCA), respectively. Hierarchical logistic regression and restricted cubic splines evaluated associations, and receiver operating characteristic analyses quantified discrimination. Sensitivity analyses used PHQ-8 (excluding the sleep item) and PHQ-6 (excluding sleep, fatigue, and concentration items)."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Subjective sleep disturbance was present in 144 participants (28.4%). Higher PHQ-9 scores remained associated with concurrent subjective sleep disturbance after multivariable adjustment. The full PHQ-9 showed a nonlinear association and moderate discrimination (AUC 0.782, 95% CI 0.738-0.826); the Youden-derived cutoff of 2.5 (integer score ≥3) yielded 75.0% sensitivity and 72.2% specificity. The multivariable restricted cubic spline model had an apparent AUC of 0.803 (95% CI 0.762-0.845; DeLong p = .015) and an optimism-corrected C-index of approximately 0.777. PHQ-8 and PHQ-6 remained associated with subjective sleep disturbance, with lower AUCs of 0.705 and 0.677, respectively."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "Greater depressive symptom severity was a prominent correlate of concurrent subjective sleep disturbance in MRI-confirmed CSVD. Persistence of the association after removal of sleep, fatigue, and concentration items indicates that the relationship extends beyond direct symptom overlap, whereas the lower AUCs confirm that shared symptom content enhances concurrent discrimination. Elevated PHQ-9 scores can therefore serve as a practical signal for focused sleep assessment in CSVD."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43108610/",
+   "doi": "https://doi.org/10.1002/brb3.71971",
+   "data": "2026-11-30T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-11-30T11:06:29.227240+00:00"
+  },
+  {
+   "id": "pmid-43108591",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "miR-18b-5p Suppresses Neuroinflammation and Ferroptosis in Sepsis-Associated Encephalopathy (SAE) by Inhibiting MAPK14",
+   "revista": "J Biochem Mol Toxicol",
+   "autores": "Huang D, Zhang Y, Huang H et al.",
+   "tipo_estudo": "",
+   "destaque": "Our findings establish miR-18b-5p as a novel protective regulator in SAE through its direct inhibition of MAPK14, leading to suppression of neuroinflammation and ferroptosis. This miR-18b-5p/MAPK14 regulatory axis represents a promising therapeutic target for SAE treatment and provides new insights into the molecular mechanisms underlying sepsis-induced brain dysfunction.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Sepsis-associated encephalopathy (SAE) is a severe neurological complication of sepsis characterized by acute brain dysfunction, with limited therapeutic options and poorly understood molecular mechanisms. MicroRNAs (miRNAs) have emerged as critical regulators of neuroinflammation and cell death pathways, yet their specific roles in SAE pathogenesis remain largely unexplored. We employed both in vitro and in vivo experimental approaches to investigate the role of miR-18b-5p in SAE. A cecal ligation and puncture (CLP) mouse model was utilized to simulate sepsis-induced encephalopathy, while HT22 hippocampal neuronal cells were treated with lipopolysaccharide (LPS) to model septic neuroinflammation in vitro. Cellular viability, cytokine levels, and oxidative stress parameters were assessed using CCK-8 assays, enzyme-linked immunosorbent assays (ELISA), and specific assay kits. Dual-luciferase reporter assays were performed to validate direct targeting relationships. Adeno-associated virus (AAV) vectors were employed for in vivo miR-18b-5p overexpression studies. MiR-18b-5p was significantly downregulated in both CLP mouse brains and LPS-treated cells. Overexpression of miR-18b-5p reduced neuroinflammation, oxidative stress, and ferroptosis while improving cell viability and cognitive function. MAPK14 was identified and validated as a direct target of miR-18b-5p. Rescue experiments confirmed that MAPK14 overexpression partially reversed miR-18b-5p's protective effects. AAV-mediated miR-18b-5p delivery improved outcomes in the CLP mouse model. Our findings establish miR-18b-5p as a novel protective regulator in SAE through its direct inhibition of MAPK14, leading to suppression of neuroinflammation and ferroptosis. This miR-18b-5p/MAPK14 regulatory axis represents a promising therapeutic target for SAE treatment and provides new insights into the molecular mechanisms underlying sepsis-induced brain dysfunction."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43108591/",
+   "doi": "https://doi.org/10.1002/jbt.71164",
+   "data": "2026-11-30T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-11-30T11:06:29.227240+00:00"
+  },
+  {
+   "id": "rss-https-www-sciencedaily-com-releases-2026-11-261127203635-htm",
+   "fonte": "ScienceDaily",
+   "tipo_fonte": "noticia",
+   "titulo": "Memory loss may not be the first warning sign of Alzheimer’s",
+   "revista": "",
+   "autores": "",
+   "tipo_estudo": "",
+   "destaque": "Alzheimer’s disease may begin undermining the brain’s ability to adapt long before it affects memory. Researchers discovered that animal models struggled with changing rules months before showing signs of memory impairment. Calming an overactive brain circuit restored cognitive flexibility and reduced the buildup of Alzheimer’s-related amyloid-beta.",
+   "resumo": [],
+   "link": "https://www.sciencedaily.com/releases/2026/11/261127203635.htm",
+   "doi": "",
+   "data": "2026-11-29T08:17:14-05:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-11-30T11:06:29.227240+00:00"
+  },
+  {
+   "id": "pmid-43106645",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Metabolic Bariatric Surgery Outcomes in Patients with Suboptimal Clinical Response After Glucagon-like peptide-1 Receptor Agonist Therapy",
+   "revista": "Obes Surg",
+   "autores": "Aeschbacher P, Lausberg LA, Fischer J et al.",
+   "tipo_estudo": "",
+   "destaque": "Preoperative GLP-1 RA therapy was not associated with a clear benefit following MBS, including among patients with a suboptimal response to GLP-1 RA therapy.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Glucagon-like peptide-1 receptor agonists (GLP-1 RA), used as obesity management medication, are a rapid and safe option for significant weight loss. However, evidence on their impact when used preoperatively in patients undergoing Metabolic Bariatric Surgery (MBS) remains limited."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "In this retrospective single-center study, we analyzed patients who underwent MBS between January 2022 and December 2023. After surgical and multimodal propensity score matching, postoperative outcomes and up to 12-month total weight loss (%TWL) were compared between patients without prior GLP-1 RA treatment and those who received preoperative GLP-1 RA, particularly those with a suboptimal clinical response."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Among 225 patients undergoing MBS (85% with available 12 months follow-up), 106 (47%) received preoperative GLP-1 RA therapy, mainly liraglutide. After multimodal matching, 81 patients were included in each group. During GLP-1 RA treatment, patients achieved a maximal mean %TWL of 5.9 ± 4.6 (%EWL of 17 ± 14), followed by mean recurrent weight gain of 8 ± 8%. Adverse effects occurred in 48%, mainly nausea, and treatment was discontinued in 90%, most commonly due to suboptimal clinical response (71%) or side effects (19%). At 12 months after surgery, %TWL was significantly higher in the no-GLP-1 group than in the GLP-1 group (29.5% vs. 25.3%, p = 0.023, BMI 30.9 kg/m2 vs. 32.5 kg/m2, p = 0.037, %EWL 72.5% vs. 61.5%, p = 0.010). Similar findings were observedafter surgical matching an​​d in patients with a​ suboptimal clinical response to GLP-1 RA."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "Preoperative GLP-1 RA therapy was not associated with a clear benefit following MBS, including among patients with a suboptimal response to GLP-1 RA therapy."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43106645/",
+   "doi": "https://doi.org/10.1007/s11695-026-09065-7",
+   "data": "2026-11-29T00:00:00+00:00",
+   "temas": [
+    "obesidade"
+   ],
+   "visto_em": "2026-11-30T11:06:29.227240+00:00"
+  },
+  {
+   "id": "pmid-43106599",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Staff readiness and adherence to delivering motivational interviewing with parents in a school-based health promotion and prevention program: a longitudinal study",
+   "revista": "BMC Public Health",
+   "autores": "Álvarez Ahlgren J, Elinder LS, Andermo S et al.",
+   "tipo_estudo": "",
+   "destaque": "An adjusted non-linear association was observed in our sample between school staff readiness and adherence to delivering MI, with increasing adherence in the upper part of the predicted curve. While our findings and the existing body of knowledge suggest that higher readiness may be an important facilitator of implementation in schools, contextual factors such as leadership support, organizational stability and innovation-specific factors should also be evaluated. The observed association needs replication in other samples and settings.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Effective implementation of school-based health promotion programs depends not only on intervention design but also on organizational factors such as staff readiness. Readiness for change reflects shared commitment and confidence to implement a new practice and has been positively associated with implementation success, including fidelity, yet, empirical evidence on its relationship with adherence to specific intervention components in school settings remains limited. This study examined the relationship between school staff readiness and adherence to delivering the motivational interviewing (MI) component of the Healthy School Start (HSS), a family support intervention to promote healthy behaviors and prevent overweight and obesity in children."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "This longitudinal study, embedded in a hybrid type 3 implementation trial, included 43 primary schools across three municipalities in Stockholm, Sweden. Readiness was measured individually among school nurses and principals using a Swedish adaptation of the Organizational Readiness for Implementing Change (ORIC) instrument, evaluated for internal consistency reliability. Adherence to delivering the MI component was operationalized as the proportion of families per school receiving one MI session based on nurses' records. Beta regression with restricted cubic splines was used to examine the association between baseline readiness and MI adherence, adjusting for implementation cohort, school size, municipality, and implementation strategy."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "The adjusted beta regression model showed that the readiness spline terms jointly were significantly associated with adherence to delivering the MI component (Wald chi2 (2) = 6.83, p = 0.033) and the association remained significant under finite-sample-corrected school-clustered score-bootstrap inference (F (2, 42) = 4.07, bootstrap p = 0.016). The complete predicted curve showed a shallow U-shaped pattern. The adapted ORIC instrument showed excellent internal consistency (Cronbach's α = 0.94)."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "An adjusted non-linear association was observed in our sample between school staff readiness and adherence to delivering MI, with increasing adherence in the upper part of the predicted curve. While our findings and the existing body of knowledge suggest that higher readiness may be an important facilitator of implementation in schools, contextual factors such as leadership support, organizational stability and innovation-specific factors should also be evaluated. The observed association needs replication in other samples and settings."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43106599/",
+   "doi": "https://doi.org/10.1186/s12889-026-30606-3",
+   "data": "2026-11-29T00:00:00+00:00",
+   "temas": [
+    "obesidade"
+   ],
+   "visto_em": "2026-11-30T11:06:29.227240+00:00"
+  },
+  {
+   "id": "pmid-43107821",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Reclassification and Prognostic Performance After the Transition From the 2019 to the 2025 Consensus of the Asian Working Group for Sarcopenia: A Community-Dwelling Cohort Study",
+   "revista": "Geriatr Gerontol Int",
+   "autores": "Li P, Sun Y, Zhu X et al.",
+   "tipo_estudo": "",
+   "destaque": "The criteria switch re-labeled a substantial share of individuals even where prevalence changed little. With only 89 deaths and 78 falls, the prognostic comparison was inconclusive, and the incremental value of gait speed for fall-risk stratification could not be established in this cohort (C-index change 0.010, 95% CI: -0.001 to 0.049); confirmation in larger cohorts is needed.",
+   "resumo": [
+    {
+     "rotulo": "Aim",
+     "texto": "The 2025 consensus of the Asian Working Group for Sarcopenia requires concurrent low muscle mass and low strength, removes gait speed, admits BMI-adjusted muscle mass (ASM/BMI), and introduces age-specific cut-points for ages 50-64 years. We quantified reclassification and 24-month prognostic performance across this transition in Chinese community-dwelling adults."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "We followed 1320 community-dwelling adults aged 50-90 years for up to 24 months for all-cause mortality and clinic-attended falls, with death as a competing risk. Sarcopenia was diagnosed by the two criteria. Prevalence change was decomposed into the three revisions; prognostic performance was compared using the C-index, 24-month area under the receiver operating characteristic curve, net reclassification improvement, integrated discrimination improvement and decision-curve analysis."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Prevalence rose from 11.6% to 17.3%, concealing three opposing effects: removing gait speed lowered prevalence by 25%, admitting ASM/BMI raised it by 63%, and age-specific cut-points added 22%. Overall, 10.9% of participants changed status (9.3% at ages 65 years or older). Applying the 2019 algorithm under the 2025 label underestimated prevalence by 33%. Adjusted for age, sex and BMI, discrimination was similar (C-index difference + 0.010 for mortality, +0.001 for falls). Removing gait speed from a continuous biomarker model lowered the C-index for falls by 0.010 (95% bootstrap CI: -0.001 to 0.049)."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "The criteria switch re-labeled a substantial share of individuals even where prevalence changed little. With only 89 deaths and 78 falls, the prognostic comparison was inconclusive, and the incremental value of gait speed for fall-risk stratification could not be established in this cohort (C-index change 0.010, 95% CI: -0.001 to 0.049); confirmation in larger cohorts is needed."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43107821/",
+   "doi": "https://doi.org/10.1111/ggi.70938",
+   "data": "2026-11-29T00:00:00+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-11-30T11:06:29.227240+00:00"
+  },
+  {
+   "id": "pmid-43107161",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Sarcopenic obesity is strongly associated with incidence, progression, and worsening of knee osteoarthritis: The Johnston County osteoarthritis project",
+   "revista": "Osteoarthr Cartil Open",
+   "autores": "Werner DM, Alvarez C, Batsis JA et al.",
+   "tipo_estudo": "",
+   "destaque": "Sarcopenic obesity is more strongly related to KOA outcomes than obesity alone, suggesting a need for weight loss interventions that target and mitigate muscle loss.",
+   "resumo": [
+    {
+     "rotulo": "Objective",
+     "texto": "Obesity and sarcopenia are independent risk factors for knee osteoarthritis (KOA). Sarcopenic obesity, defined as concomitant sarcopenia and obesity, may have a different relationship with KOA compared to obesity alone, but prior studies are limited by cross-sectional designs and inconsistent sarcopenic obesity definitions. This study examined the longitudinal relationships of KOA with obesity and sarcopenic obesity, defined by body composition and clinical measures, in a community-based cohort."
+    },
+    {
+     "rotulo": "Design",
+     "texto": "Data were from 1108 Johnston County Osteoarthritis Project participants who had complete baseline demographic, clinical, and body composition data during 1999-2010 and six-year follow-up data. Sarcopenic obesity was defined as the presence of both obesity and sarcopenia. Obesity was defined using cutoffs of body fat percent and either body mass index, waist-to-height, or waist circumference. Sarcopenia was defined using cutoffs based on appendicular lean mass, and grip strength or chair stand time. Adjusted logistic regression models estimated associations among sarcopenic obesity and obesity with incidence, progression, and worsening of radiographic OA (rKOA) or symptomatic KOA (sxKOA, knee symptoms and rKOA)."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "At baseline participants were 62 years old, 1/3 male, and 1/3 Black. Compared to obesity alone, sarcopenic obesity was associated with higher odds of incident sxKOA (adjusted odds ratio [aOR] 2.54, 95% confidence interval [CI] 1.20,5.39), rKOA progression (aOR 3.20 95% CI 1.27,8.11), and worsening of Kellgren-Lawrence grade and symptoms (aOR 2.11, 95% CI 1.22,3.67)."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "Sarcopenic obesity is more strongly related to KOA outcomes than obesity alone, suggesting a need for weight loss interventions that target and mitigate muscle loss."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43107161/",
+   "doi": "https://doi.org/10.1016/j.ocarto.2026.100902",
+   "data": "2026-11-29T00:00:00+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-11-30T11:06:29.227240+00:00"
+  },
+  {
+   "id": "pmid-43106401",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Atrial Fibrillation in Patients Treated with Tirzepatide: A Systematic Review and Meta-analysis",
+   "revista": "Am J Cardiovasc Drugs",
+   "autores": "Marino G, Graziano E, Di Fusco SA et al.",
+   "tipo_estudo": "Revisão sistemática",
+   "destaque": "In randomized trials, tirzepatide was not associated with a statistically significant difference in reported AF compared with placebo or active comparators. However, most of the information comes from a single trial against dulaglutide, AF was captured only as an adverse event, and the confidence interval does not exclude a clinically relevant increase in risk. Prospective studies with systematic rhythm monitoring are needed.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Tirzepatide, a dual glucose-dependent insulinotropic polypeptide (GIP) and glucagon-like peptide-1 (GLP-1) receptor agonist, has large metabolic benefits but also raises heart rate slightly, which has prompted questions about atrial arrhythmias. We reviewed the randomized evidence on atrial fibrillation (AF) reported as an adverse event during tirzepatide treatment."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "PubMed, Embase, Scopus, Web of Science and ClinicalTrials.gov were searched from inception to 31 October 2026 for randomized controlled trials (RCTs) comparing tirzepatide with placebo or an active comparator in adults with type 2 diabetes or obesity. The outcome was treatment-emergent AF adverse events. Because events were rare, risk ratios (RRs) were pooled with the Mantel-Haenszel method without continuity correction; Peto odds ratios and Mantel-Haenszel risk differences were used as sensitivity analyses. Placebo-controlled and active-comparator trials were also analysed separately."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Twenty-one RCTs with 30,252 participants (17,557 tirzepatide; 12,695 control) were included, and 148 participants had at least one AF event. The overall RR was 1.14 (95% confidence interval [CI] 0.83-1.58), corresponding to 0.7 additional events per 1000 treated participants (95% CI -1.0 to 2.4). The Study of Tirzepatide Compared with Dulaglutide on Major Cardiovascular Events in Participants with Type 2 Diabetes (SURPASS-CVOT), which compared tirzepatide with dulaglutide, contributed 85% of the weight (RR 1.02, 95% CI 0.71-1.46). Estimates were much less precise versus placebo (RR 1.58, 95% CI 0.59-4.23) and versus insulin (RR 1.85, 95% CI 0.52-6.55), and the RR was 1.87 (95% CI 0.87-4.04) when SURPASS-CVOT was excluded. The Peto odds ratio was 1.14 (95% CI 0.83-1.58). The certainty of evidence was low overall and very low for the placebo- and insulin-controlled comparisons."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "In randomized trials, tirzepatide was not associated with a statistically significant difference in reported AF compared with placebo or active comparators. However, most of the information comes from a single trial against dulaglutide, AF was captured only as an adverse event, and the confidence interval does not exclude a clinically relevant increase in risk. Prospective studies with systematic rhythm monitoring are needed."
+    },
+    {
+     "rotulo": "Registration",
+     "texto": "PROSPERO identifier no. CRD420261472668."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43106401/",
+   "doi": "https://doi.org/10.1007/s40256-026-00837-1",
+   "data": "2026-11-29T00:00:00+00:00",
+   "temas": [
+    "tirzepatida"
+   ],
+   "visto_em": "2026-11-30T11:06:29.227240+00:00"
+  },
+  {
+   "id": "pmid-43106835",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "The effectiveness of a virtual resilience training intervention (XR2ESILIENCE) in promoting resilience and mental health of nurses: protocol for multicentre randomized controlled trial",
+   "revista": "Int J Nurs Stud Adv",
+   "autores": "Dalkner N, Pinho LG, Lehr D et al.",
+   "tipo_estudo": "",
+   "destaque": "If effective, XR2ESILIENCE could provide a scalable and accessible approach to reducing occupational stress and strengthening resilience and mental well-being among nurses across different European healthcare settings.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Occupational stress is a major challenge leading to reduced well-being and burnout among healthcare professionals, particularly nurses, requiring innovative and accessible interventions to strengthen resilience and safeguard mental health."
+    },
+    {
+     "rotulo": "Objective",
+     "texto": "The primary aim of this multicentre randomized controlled trial is to evaluate the effectiveness of the virtual reality resilience training, compared with a waitlist control group condition, in reducing perceived stress among nurses. Secondary aims are to assess its effects on other mental health outcomes and to evaluate its cost-effectiveness using a health economic analysis. The XR2ESILIENCE training represents an innovative, newly developed program that uses immersive extended reality technology to support nurses in developing and strengthening key resilience strategies."
+    },
+    {
+     "rotulo": "Design",
+     "texto": "This is a randomized controlled trial using a mixed-methods approach to be conducted in five European countries: Austria, Germany, Portugal, Spain, and Croatia."
+    },
+    {
+     "rotulo": "Setting",
+     "texto": "The virtual resilience training, in which users actively work with their own psychosocial resources, feelings, and emotional responses, will take place in healthcare settings (hospitals and pre-hospital emergency medical services)."
+    },
+    {
+     "rotulo": "Participants",
+     "texto": "The study will include 232 nurses, who will be randomly allocated to either the experimental group (n = 116) or the waitlist control group (n = 116)."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "The Perceived Stress Scale will be used as the primary outcome measure. Secondary outcomes will include measures of mental health, resilience, coping, occupational functioning, quality of life, productivity, and cognitive functioning. All study outcomes will be assessed using online questionnaires at baseline (T0), post-training (T1; 10 weeks after baseline), and follow-up (T2; 20 weeks after baseline). Participants in the training group will complete the eight-module XR2ESILIENCE training over a 10-week period, whereas participants in the waitlist control group will receive the training after the T1 assessment."
+    },
+    {
+     "rotulo": "Expected Results",
+     "texto": "We expect that, following the training, the experimental group will demonstrate a reduction of more than 3 points on the Perceived Stress Scale, and secondary outcomes with statistically significant gains between T0-T1 as compared to the control group, and a statistically significant change between T0-T2. Additionally, nurses are expected to acquire resilience-building strategies, leading to enhanced mental health indicators."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "If effective, XR2ESILIENCE could provide a scalable and accessible approach to reducing occupational stress and strengthening resilience and mental well-being among nurses across different European healthcare settings."
+    },
+    {
+     "rotulo": "Registration",
+     "texto": "ClinicalTrials.gov ID NCT07544498 (Study Details | NCT07544498 | XR2ESILIENCE - XR-Based Resilience Training for Stress and Mental Health in Healthcare Workers | ClinicalTrials.gov). Registered 18 May 2026. Not yet recruiting."
+    },
+    {
+     "rotulo": "Protocol Version",
+     "texto": "Version [1.0], dated [18 May 2026]."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43106835/",
+   "doi": "https://doi.org/10.1016/j.ijnsa.2026.100709",
+   "data": "2026-11-29T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-11-30T11:06:29.227240+00:00"
+  },
+  {
+   "id": "pmid-43107493",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Diabetes Distress and Its Association With Self-Management and Glycemic Control in Patients With Type 2 Diabetes: A Mixed-Methods Study",
+   "revista": "Brain Behav",
+   "autores": "Gomleksiz M, Uzala ES, Gulmez M et al.",
+   "tipo_estudo": "",
+   "destaque": "Diabetes-related distress was associated with diabetes self-management behaviors and glycemic control in adults with type 2 diabetes. Qualitative findings supported quantitative results by providing insight into the underlying emotional and behavioral challenges in these relationships. Routine assessment of diabetes-related distress can help identify patients who require additional psychosocial and self-management support.",
+   "resumo": [
+    {
+     "rotulo": "Aims",
+     "texto": "Diabetes-related distress is a prevalent condition that may adversely influence self-management behaviors and glycemic control among individuals with Type 2 diabetes mellitus. This study employed a mixed-methods research approach to investigate the relationship between diabetes-related distress and self-management behaviors."
+    },
+    {
+     "rotulo": "Method",
+     "texto": "This cross-sectional mixed-methods study was conducted in a tertiary healthcare setting. The quantitative phase included a total of 200 patients with type 2 diabetes, while thematic saturation was reached after interviews with 20 participants for the qualitative phase. During the interpretation phase, the qualitative findings were integrated with the quantitative results to explain and contextualize the observed statistical associations. The principal statistical analyses used in the quantitative phase, including Spearman correlation analysis, Mann-Whitney U test, Kruskal-Wallis test, multiple linear regression, and logistic regression analyses, have been briefly described. MAXQDA 20 software was used for data organization, coding, and thematic structuring."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "The DDS sub-dimensions showed strong positive correlations among themselves. Positive and significant correlations were also found among the DSMQ sub-dimensions. The strongest relationship was found between Diet Control and the total DSMQ score (r = 0.791, p < 0.01). In the multiple linear regression analysis, the model in which HbA1c was considered as the dependent variable was found to be statistically significant and explained 25.3% of the variance in HbA1c (R2 = 0.253; adjusted R2 = 0.220; F (8,182) = 7.705; p<0.001). Higher DDS score (B = -1.007; 95% CI: -1.341--0.673; p < 0.001) and higher HbA1c value (B = -0.134; 95% CI: -0.253--0.015; p = 0.027) were independently associated with lower DSMQ scores."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "Diabetes-related distress was associated with diabetes self-management behaviors and glycemic control in adults with type 2 diabetes. Qualitative findings supported quantitative results by providing insight into the underlying emotional and behavioral challenges in these relationships. Routine assessment of diabetes-related distress can help identify patients who require additional psychosocial and self-management support."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43107493/",
+   "doi": "https://doi.org/10.1002/brb3.71976",
+   "data": "2026-11-29T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-11-30T11:06:29.227240+00:00"
+  },
+  {
+   "id": "pmid-43106915",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Overtime Electronic Health Record Use Among Ambulatory Internal Medicine Subspecialists: Comparison of Procedural Versus Cognitive Subspecialists",
+   "revista": "Am J Med Open",
+   "autores": "Perez E, Busarajan S, Scharf ML",
+   "tipo_estudo": "",
+   "destaque": "Although pajama time did not differ between procedural and cognitive IM subspecialists, cognitive subspecialists show a distinct EHR-use pattern characterized by greater overall documentation time, more work on unscheduled days, and longer notes, suggesting a single after-hours EHR metric may not capture specialty-specific documentation burden.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "After-hours electronic health record (EHR) use has been associated with physician burnout; differences in EHR work patterns between procedural and cognitive internal medicine (IM) subspecialties remain poorly characterized. Understanding these differences may help inform specialty-specific EHR optimization."
+    },
+    {
+     "rotulo": "Objective",
+     "texto": "To compare after-hours EHR use between procedural and cognitive ambulatory IM subspecialists."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "A 12-month retrospective analysis was conducted using Epic Signal data from ambulatory attending IM subspecialists. Physicians were categorized as procedural (cardiology, gastroenterology, pulmonology) or cognitive (endocrinology, hematology, infectious disease, nephrology, oncology, rheumatology). The primary outcome was \"pajama time.\" Secondary outcomes included total EHR time, time on unscheduled days, time outside 7:00 AM-7:00 PM, and progress note length. Continuous variables are presented as median (interquartile range [IQR]) and were compared using Wilcoxon rank-sum tests."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Among 417 IM subspecialists (55.6% procedural), pajama time did not differ between procedural and cognitive subspecialists (16.66 min/d [IQR 32.5] vs 16.7 [ IQR 37.7] ; P = 0.608). However, cognitive subspecialists demonstrated greater EHR total time (89.51 [87.5] vs 99.13 [85.2]; P < 0.01), more time on unscheduled days (39.43 [38.5] vs 44.61 [48.7], P < 0.01), more time outside 7:00 AM-7:00 PM (13.63 [26] vs 17.83 [29.7], P < 0.01) and longer notes (P < 0.01)."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "Although pajama time did not differ between procedural and cognitive IM subspecialists, cognitive subspecialists show a distinct EHR-use pattern characterized by greater overall documentation time, more work on unscheduled days, and longer notes, suggesting a single after-hours EHR metric may not capture specialty-specific documentation burden."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43106915/",
+   "doi": "https://doi.org/10.1016/j.ajmo.2026.100145",
+   "data": "2026-11-29T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-11-30T11:06:29.227240+00:00"
+  },
+  {
+   "id": "pmid-43107688",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Income Gains Predict Academic Growth via Cognitive Stimulation: Evidence From a National French Longitudinal Cohort",
+   "revista": "Dev Sci",
+   "autores": "Rémeau M, Rakesh D",
+   "tipo_estudo": "",
+   "destaque": "These findings suggest that cognitive stimulation may represent a malleable family process linking changes in household income to academic development. By showing that income gains are associated with changes in children's cognitive environments in the French context, this study extends predominantly cross-sectional evidence beyond Anglo-Saxon settings and identifies family investment as a potentially modifiable pathway for reducing socioeconomic inequalities in academic achievement.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Socioeconomic disparities in academic achievement emerge early and persist across development. However, it remains unclear whether income-related inequalities primarily reflect stable between-family differences or whether within-family changes in children's learning environments contribute to changes in academic achievement, particularly in European contexts with more extensive social protection systems. Using a nationally representative sample of 14,502 French children (49.07% female; Mag e = 6.50 ± 0.30 in Grade 1), we applied latent change score models to examine associations between within-family dynamics in household income, cognitive stimulation, and academic achievement from Grade 1 to Grade 5. Increases in household income predicted concurrent gains in academic achievement, even after accounting for baseline performance. Income gains were also associated with increases in cognitive stimulation. Changes in cognitive stimulation, in turn, predicted academic growth and partially mediated the association between income gains and achievement gains. These findings suggest that cognitive stimulation may represent a malleable family process linking changes in household income to academic development. By showing that income gains are associated with changes in children's cognitive environments in the French context, this study extends predominantly cross-sectional evidence beyond Anglo-Saxon settings and identifies family investment as a potentially modifiable pathway for reducing socioeconomic inequalities in academic achievement."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43107688/",
+   "doi": "https://doi.org/10.1111/desc.70320",
+   "data": "2026-11-29T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-11-30T11:06:29.227240+00:00"
+  },
+  {
+   "id": "pmid-43107176",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Two layers instead of three: Impaired emotional-bond influence on memory in Chinese individuals with schizophrenia",
+   "revista": "Schizophr Res Cogn",
+   "autores": "Ma W, Tao Y, Wang X et al.",
+   "tipo_estudo": "",
+   "destaque": "Fourth, emotional bond exerted direct memory effects rather than operating indirectly through intimacy. These outcomes suggest schizophrenia involves degraded social-cognitive representations rather than a complete loss of self-referential processing.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "The self-reference effect (SRE) in memory extends to close others and weakens with decreasing interpersonal intimacy. Existing literature contains three critical gaps: few studies have investigated how strength of the emotional bond shapes memory performance; and it remains unclear whether memory benefits stem directly from strength of the emotional bond or are mediated by subjective intimacy; findings regarding SRE in schizophrenia remain inconsistent, likely due to limitations in how reference targets are selected. The current study employed a participant-nominated paradigm orthogonally crossing strength of the emotional bond and biological kinship to create four individualized social reference conditions. Thirty remitted outpatients with schizophrenia and 30 healthy controls in China each nominated four social contacts, then completed an incidental encoding task judging personality-trait adjectives across reference of self and four nominated others, followed by a surprise recognition test with Remember/Know (R/K) judgments. Four key results emerged. First, both groups prioritized emotional bond over biological kinship when judging interpersonal intimacy. Second, healthy controls showed a three-tiered memory gradient (self > high-bond inner layer > low-bond outer layer), whereas patients displayed a flattened two-tiered pattern. Third, intimacy-memory correlations were significant in healthy controls but absent in patients. Fourth, emotional bond exerted direct memory effects rather than operating indirectly through intimacy. These outcomes suggest schizophrenia involves degraded social-cognitive representations rather than a complete loss of self-referential processing."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43107176/",
+   "doi": "https://doi.org/10.1016/j.scog.2026.100466",
+   "data": "2026-11-29T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-11-30T11:06:29.227240+00:00"
+  },
+  {
+   "id": "pmid-43107077",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Nutrition for the ageing brain: Towards integration of dietary and lifestyle strategies",
+   "revista": "Neurosci Appl",
+   "autores": "Cvejić JH, Matusheski N, Bowman GL et al.",
+   "tipo_estudo": "",
+   "destaque": "The symposium emphasizes the need for multidisciplinary collaboration, large-scale longitudinal studies, and the integration of advanced biomarkers to make evidence-based recommendations. Ultimately, promoting brain health across the lifespan will require bridging scientific discovery with practical application, ensuring that longer lives are accompanied by preserved cognitive function, emotional well-being and quality of life.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "The global rise in life expectancy has brought cognitive ageing and brain health to the forefront of public health priorities. Advances in neuroscience and systems biology have redefined the brain as a dynamic, multisystem organ, deeply interconnected with peripheral physiology, immune function, and metabolism. This integrative perspective highlights the substantial influence of lifestyle factors including nutrition, physical activity, sleep, and psychosocial stress on neural plasticity, cognitive performance, and emotional resilience in ageing. The 2025 ILSI Symposium on the Ageing Brain convened international experts to explore the interplay between diet, lifestyle, and cognitive health. Key themes included the role of diet quality and composition in modulating neuroinflammatory pathways, neurogenesis, and metabolic regulation. Evidence supports Mediterranean-style dietary patterns, certain bioactive compounds, and nutraceuticals as promising strategies to enhance neuroprotection and resilience against age-related cognitive decline and neurodegeneration. Multi-omics and biomarker research are further elucidating the molecular mechanisms linking nutrition to brain ageing, while fluid biomarkers are enabling earlier detection and precision prevention trials. The proceedings highlight the importance of early-life nutrition, the influence of psychosocial and socioeconomic factors, and the intersection of sex differences, menopause, and undernutrition in shaping cognitive trajectories. Emerging evidence on oral health and the oral microbiome as contributors to neuroinflammation and cognitive decline expands the scope of modifiable risk factors. Despite considerable progress, translating mechanistic insights into effective, population-level interventions remains a challenge. The symposium emphasizes the need for multidisciplinary collaboration, large-scale longitudinal studies, and the integration of advanced biomarkers to make evidence-based recommendations. Ultimately, promoting brain health across the lifespan will require bridging scientific discovery with practical application, ensuring that longer lives are accompanied by preserved cognitive function, emotional well-being and quality of life."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43107077/",
+   "doi": "https://doi.org/10.1016/j.nsa.2026.107033",
+   "data": "2026-11-29T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-11-30T11:06:29.227240+00:00"
+  },
+  {
+   "id": "pmid-43107171",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Posterior cortical atrophy presenting with visual loss and acquired amusia",
+   "revista": "Am J Ophthalmol Case Rep",
+   "autores": "Dunnigan JK, Wang CY, Cao EM et al.",
+   "tipo_estudo": "",
+   "destaque": "The patient's cognitive decline and musical alexia were likely linked to damage in the occipito-parietal and occipito-temporal pathways. This case illustrates how PCA can present with distinctive neurocognitive symptoms, including amusia, highlighting the pertinence for clinicians to recognize auditory and visual processing deficits in PCA to ensure proper diagnosis and management.",
+   "resumo": [
+    {
+     "rotulo": "Purpose",
+     "texto": "Posterior cortical atrophy (PCA), a rare neurodegenerative disorder that primarily affects the parietal and occipital lobes, is often associated with Alzheimer's disease. Unlike Alzheimer's disease, PCA is characterized by a progressive decline in aspects of visual and spatial performance with relative preservation of memory."
+    },
+    {
+     "rotulo": "Observations",
+     "texto": "We report the unusual case of an 82-year-old retired music teacher with PCA who developed visual loss and amusia, an acquired inability to read or sing music, despite preserved recognition of familiar songs and instruments. Brain imaging revealed decreased cerebral blood flow in the parieto-occipital regions, and ophthalmic examination showed mild visual field defects with the preservation of retinal nerve fiber layer (RNFL) thickness despite glaucoma diagnosis on optical coherence tomography (OCT). The patient's cognitive decline and musical alexia were likely linked to damage in the occipito-parietal and occipito-temporal pathways."
+    },
+    {
+     "rotulo": "Conclusions And Importance",
+     "texto": "This case illustrates how PCA can present with distinctive neurocognitive symptoms, including amusia, highlighting the pertinence for clinicians to recognize auditory and visual processing deficits in PCA to ensure proper diagnosis and management."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43107171/",
+   "doi": "https://doi.org/10.1016/j.ajoc.2026.102710",
+   "data": "2026-11-29T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-11-30T11:06:29.227240+00:00"
+  },
+  {
+   "id": "pmid-43107105",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Stereoscopic photoacoustic microscopy reveals impaired glymphatic-mLV-dCLN transport after prolonged isoflurane anesthesia",
+   "revista": "Photoacoustics",
+   "autores": "Wang D, Wang M, Wang Z et al.",
+   "tipo_estudo": "",
+   "destaque": "These findings link glymphatic-mLV-dCLN dysfunction to anesthesia-associated lymphatic transport impairment and support further investigation of this pathway as a potential intervention target. This study represents the first application of DCF-PAM in a prolonged isoflurane anesthesia model, supporting its utility for in vivo assessment of brain transport function and neuroscience research.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Anesthetic exposure is implicated in perioperative neurocognitive disorders (PND), but tracer transport across the glymphatic-meningeal lymphatic vessel (mLV)-deep cervical lymph node (dCLN) pathway after prolonged anesthesia remains unclear. Dual-contrast functional photoacoustic microscopy (DCF-PAM) was used to characterize tracer transport in vivo after prolonged isoflurane anesthesia, with ex vivo validation. Prolonged anesthesia induced acute cognitive impairment, reduced early glymphatic tracer entry, decreased mLV coverage, and reduced perivascular AQP4 polarization. Bilateral dCLN ligation further impaired glymphatic transport and cognitive function. AAV-VEGF-C pretreatment was associated with greater mLV coverage, enhanced glymphatic-mLV-dCLN tracer transport, and improved cognitive impairment. These findings link glymphatic-mLV-dCLN dysfunction to anesthesia-associated lymphatic transport impairment and support further investigation of this pathway as a potential intervention target. This study represents the first application of DCF-PAM in a prolonged isoflurane anesthesia model, supporting its utility for in vivo assessment of brain transport function and neuroscience research."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43107105/",
+   "doi": "https://doi.org/10.1016/j.pacs.2026.100912",
+   "data": "2026-11-29T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-11-30T11:06:29.227240+00:00"
+  },
+  {
+   "id": "pmid-43107070",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Memory, Posttraumatic Stress Disorder, and the Heart (M-PATH): a protocol for investigating cognitive, cardiac, and arousal dysfunction in trauma-exposed adults",
+   "revista": "Brain Behav Immun Health",
+   "autores": "Morrow E, Brown K, Katerman B et al.",
+   "tipo_estudo": "",
+   "destaque": "Participants will also complete a suite of tasks designed to examine whether LC-NE system metrics relate to arousal- and fear-related responding, event processing and memory, and cardiovascular health. By clarifying the LC's role as a potential nexus linking brain, cognition, and bodily physiology following trauma, this work may identify arousal-related mechanisms that could inform future interventions for PTSD.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Posttraumatic stress disorder (PTSD) is a debilitating condition following trauma exposure, characterized by persistent changes in fear-related responding, arousal, and cognition, with broader implications for physical health. Dysfunction of the locus coeruleus-norepinephrine (LC-NE) system represents one potential mechanism underlying these disturbances. The LC-NE system coordinates central arousal, autonomic function, and episodic memory, yet its contributions to altered brain, cognitive, and cardiovascular function in PTSD remain poorly understood. The current study addresses this gap by characterizing LC structure and function in PTSD and examining their associations with symptoms, memory processes, and cardiovascular metrics. Clinical interviews will be used to identify 30 individuals with PTSD and 30 trauma-exposed individuals without PTSD. Participants will undergo multimodal neuroimaging, including measures of LC structure and task-evoked functional responses during an emotionally evocative television episode. Analyses will quantify both LC responses and distributed neural dynamics, focusing on event segmentation - the process by which continuous experience is organized into meaningful events. We will test the central hypothesis that markers of hyperarousal and chronic LC engagement are associated with disrupted task-evoked LC function and event segmentation in PTSD, which contribute to alterations in the content and organization of memory. Participants will also complete a suite of tasks designed to examine whether LC-NE system metrics relate to arousal- and fear-related responding, event processing and memory, and cardiovascular health. By clarifying the LC's role as a potential nexus linking brain, cognition, and bodily physiology following trauma, this work may identify arousal-related mechanisms that could inform future interventions for PTSD."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43107070/",
+   "doi": "https://doi.org/10.1016/j.bbih.2026.101403",
+   "data": "2026-11-29T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-11-30T11:06:29.227240+00:00"
+  },
   {
    "id": "rss-https-www-sciencedaily-com-releases-2026-11-261128010416-htm",
    "fonte": "ScienceDaily",
@@ -21047,207 +22011,6 @@
    ],
    "link": "https://pubmed.ncbi.nlm.nih.gov/42981137/",
    "doi": "https://doi.org/10.2196/104647",
-   "data": "2026-11-04T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-05T21:02:06.788010+00:00"
-  },
-  {
-   "id": "pmid-42981119",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Personality Traits and Professional Quality of Life in Volunteer Ski Patrollers",
-   "revista": "Wilderness Environ Med",
-   "autores": "Stubbers KM, Christiansen LR",
-   "tipo_estudo": "",
-   "destaque": "Organizations could use this data to design tailored interventions to support ski patrollers in managing occupational trauma exposure. Individuals high in neuroticism endorsed more negative outcomes and could potentially benefit most from preventative measures and intervention compared to those high in extraversion, agreeableness, and conscientiousness.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "IntroductionSki patrollers, as outdoor emergency first responders, face unique occupational trauma exposure that impacts their professional quality of life. Despite these exposures, this population has been largely understudied in trauma research. Personality traits have been associated with outcomes from occupational trauma exposure in other populations. This study investigates associations between personality traits and outcomes including compassion fatigue and satisfaction in volunteer ski patrollers.MethodsVolunteers from a ski patrol in the Pacific Northwest (n = 82) completed a cross-sectional online survey measuring trauma exposure, the 5-factor model personality traits (neuroticism, extraversion, agreeableness, openness, and conscientiousness), and professional quality of life variables of compassion fatigue (comprising burnout and secondary traumatic stress [STS]) and compassion satisfaction.ResultsThose who reported trauma exposure while patrolling endorsed higher compassion satisfaction and lower burnout. Extraversion, agreeableness, and conscientiousness correlated negatively with burnout and positively with compassion satisfaction. Extraversion and conscientiousness negatively correlated with STS, while neuroticism positively correlated with burnout and STS but negatively correlated with compassion satisfaction.ConclusionsOur findings highlight the association between personality traits and professional quality of life outcomes. Organizations could use this data to design tailored interventions to support ski patrollers in managing occupational trauma exposure. Individuals high in neuroticism endorsed more negative outcomes and could potentially benefit most from preventative measures and intervention compared to those high in extraversion, agreeableness, and conscientiousness."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42981119/",
-   "doi": "https://doi.org/10.1177/10806032261501926",
-   "data": "2026-11-04T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-05T21:02:06.788010+00:00"
-  },
-  {
-   "id": "pmid-42980875",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Effects of digital stress-management interventions in breast cancer patients 18 months after intervention access",
-   "revista": "Breast Cancer Res Treat",
-   "autores": "Svendsen K, Nes LS, Leithe S et al.",
-   "tipo_estudo": "Ensaio clínico randomizado",
-   "destaque": "Neither CBI nor MBI showed statistically significant improvements at 18 months compared to controls. The results however suggest that long-term access to stress management interventions may help young women with breast cancer and those with high initial stress to reduce their stress levels.",
-   "resumo": [
-    {
-     "rotulo": "Purpose",
-     "texto": "Digital stress-management tools show promise, but their long-term impact remains unclear. In the Coping After Breast Cancer (CABC) trial, the app-based stress-management program StressProffen, with either cognitive behavioral therapy intervention (CBI) or a mindfulness-based intervention (MBI), showed no advantage over usual care after six months of access. However, benefits may emerge gradually, as users need time not only to become familiar with the content and techniques, but also to internalize, apply and automatize their use in response to real-life stressors. The a priori defined aims of the current study were to examine; 1) whether extended (18 months) access to the digital stress-management interventions CBI and MBI were associated with changes in perceived stress (stress) (primary outcome), measures of health-related quality of life, mindfulness, fatigue, coping, anxiety, depression, and sleep (secondary outcomes), 2) association between app use and changes in stress level and investigate baseline characteristics as moderators of change in stress in the intervention groups, and 3) identify predictors of change in stress among patients with breast cancer."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "Of 430 patients randomized to MBI, CBI, or usual care, 76% (n = 327) completed the 18-month survey. Linear mixed-effects models were used to assess between-group differences in primary and secondary outcomes. Moderator analyses were performed to examine whether specific baseline characteristics modified the intervention effects on stress levels. Predictor analysis of change in stress was performed for the total sample."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "At 18 months, all three groups showed stable trends over time, with no significant difference between either intervention group and controls. A larger stress reduction was observed among younger participants (≤50 years) in both CBI and MBI compared to controls. Higher baseline stress levels predicted significantly larger stress reductions in the total sample, but the moderator analysis showed that the effects were only significant in the CBI group."
-    },
-    {
-     "rotulo": "Conclusion",
-     "texto": "Neither CBI nor MBI showed statistically significant improvements at 18 months compared to controls. The results however suggest that long-term access to stress management interventions may help young women with breast cancer and those with high initial stress to reduce their stress levels."
-    },
-    {
-     "rotulo": "Clinicaltrials",
-     "texto": "ClinicalTrials.gov identifier NCT04480203."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42980875/",
-   "doi": "https://doi.org/10.1007/s10549-026-08117-x",
-   "data": "2026-11-04T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-05T21:02:06.788010+00:00"
-  },
-  {
-   "id": "pmid-42980075",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Burnout among urologists and urology trainees in Denmark",
-   "revista": "Scand J Urol",
-   "autores": "Madsen MG, Tolouee S, Blichert-Refsgaard L et al.",
-   "tipo_estudo": "",
-   "destaque": "Thirty-two percent of urologists and urology trainees in Denmark experience moderate to severe burnout, linked to psychosocial work conditions. These findings highlight the need to engage in dialogue around work-life expectations, workplace-focused prevention strategies to support career longevity, and ensure a stable workforce capable of delivering safe, high-quality patient care.",
-   "resumo": [
-    {
-     "rotulo": "Objective",
-     "texto": "Limited information exists on burnout among European urologists and urology trainees. This study aimed to explore prevalence of burnout and identify related workplace characteristics among practicing urologists and urology trainees in Denmark."
-    },
-    {
-     "rotulo": "Material And Methods",
-     "texto": "In April 2025, we conducted an anonymous nation-wide online survey of urologists and urology trainees working in a public healthcare department of Urology in Denmark. Burnout and psychosocial work environment factors were evaluated using validated assessment tools."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Of the 297 participants invited, 73% (n = 216) completed the survey. Respondents had a mean age of 45.8 years (standard deviation [SD] ± 10.8), 52% (n = 113) were women, and 70% (n = 152) were specialists. Personal burnout was the most prevalent domain, affecting 80.1% (n = 173) of respondents, including 47.7% (n = 103) with mild, 29.6% (n = 64) with moderate, and 2.8% (n = 6) with severe burnout. Personal burnout scores varied significantly by position (p = 0.035) and speciality tenure (p = 0.008). Psychosocial work environment factors differed across groups and departments. Strongest associations with burnout were observed for 'possibilities for performing work tasks', 'emotional demands', and 'unnecessary work tasks', with a notable link between work-related burnout and 'influence at work', alongside factors related to job demands and interpersonal relations. Female respondents reported higher personal (p = 0.003) and work-related (p = 0.011) burnout scores."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "Thirty-two percent of urologists and urology trainees in Denmark experience moderate to severe burnout, linked to psychosocial work conditions. These findings highlight the need to engage in dialogue around work-life expectations, workplace-focused prevention strategies to support career longevity, and ensure a stable workforce capable of delivering safe, high-quality patient care."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42980075/",
-   "doi": "https://doi.org/10.2340/sju.v61.47103",
-   "data": "2026-11-04T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-05T21:02:06.788010+00:00"
-  },
-  {
-   "id": "pmid-42980074",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Effects of Creative Arts Therapy on Psychological Outcomes and Stress-Related Physiological Markers in Children With Cancer: A Systematic Review",
-   "revista": "Pediatr Blood Cancer",
-   "autores": "Kristiawati K, Nursalam N, Qona'ah A et al.",
-   "tipo_estudo": "Revisão",
-   "destaque": "A smaller subset of studies reported potential benefits for physiological markers, including heart rate, respiratory rate, blood pressure, cortisol levels, hemodynamic status, and hematologic indicators. CAT may support psychological well-being, symptom relief, and stress regulation among children with cancer and may be a useful complement to supportive care in pediatric oncology, although further rigorous trials using standardized outcomes are needed.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Children with cancer frequently experience psychological distress and symptom-related challenges during diagnosis, treatment, and hospitalization. Creative arts therapy (CAT) has been used as a complementary approach to support emotional expression, coping, and stress regulation; however, its effects on psychological outcomes and stress-related physiological markers remain unclear. This systematic review was conducted in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA). The CINAHL, Cochrane, Embase, PubMed, Scopus, and Web of Sciences databases were searched for quantitative studies published between 2014 and 2025. Eligible studies included children and adolescents with cancer who received CAT. A total of 4860 records were identified, of which 26 studies met the inclusion criteria and were synthesized narratively. CAT was generally associated with reductions in anxiety, depression, stress, distress, fear, procedural pain, and emotional discomfort, and with improvements in coping, emotional regulation, sleep quality, relaxation, happiness, and quality of life. A smaller subset of studies reported potential benefits for physiological markers, including heart rate, respiratory rate, blood pressure, cortisol levels, hemodynamic status, and hematologic indicators. CAT may support psychological well-being, symptom relief, and stress regulation among children with cancer and may be a useful complement to supportive care in pediatric oncology, although further rigorous trials using standardized outcomes are needed."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42980074/",
-   "doi": "https://doi.org/10.1002/1545-5017.70802",
-   "data": "2026-11-04T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-05T21:02:06.788010+00:00"
-  },
-  {
-   "id": "pmid-42979395",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Drivers of zoonotic spillover at human-domestic animal-wildlife interfaces: a multi-species model incorporating wildlife chronic stress",
-   "revista": "R Soc Open Sci",
-   "autores": "Stafford E, Guo J, Fransson P et al.",
-   "tipo_estudo": "",
-   "destaque": "These findings highlight the importance of maintaining ecological conditions that reduce chronic physiological stress in wildlife populations and integrating physiological and ecological data into epidemiological modelling. Such models can inform both bottom-up interventions targeting domestic animals and top-down strategies that sustain resilient wildlife communities and, thereby, mitigate zoonotic spillover.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Zoonotic disease emergence at the wildlife-domestic animal-human interface results from a complex interplay of ecological, physiological and anthropogenic factors. Here, we have developed a multi-environment, multi-host compartmental model to identify key drivers of spillover risk across urban, rural and natural environments. The framework incorporates heterogeneous host populations, inter-species contacts and host movement, and includes wildlife chronic stress as one factor influencing susceptibility, transmissibility and recovery. Sensitivity analyses show that domestic animal populations at agricultural interfaces strongly amplify spillover risk through their recovery dynamics and per-contact transmission probabilities, while within-wildlife transmission across environments also shapes system dynamics. Chronic stress effects can further increase spillover risk, and the model indicates that reducing wildlife stress alongside improving domestic animal health and management can markedly lower the likelihood of cross-species transmission. These findings highlight the importance of maintaining ecological conditions that reduce chronic physiological stress in wildlife populations and integrating physiological and ecological data into epidemiological modelling. Such models can inform both bottom-up interventions targeting domestic animals and top-down strategies that sustain resilient wildlife communities and, thereby, mitigate zoonotic spillover."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42979395/",
-   "doi": "https://doi.org/10.1098/rsos.260184",
-   "data": "2026-11-04T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-05T21:02:06.788010+00:00"
-  },
-  {
-   "id": "pmid-42978541",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Forest walking promoted the psychological and physiological health of postmenopausal women",
-   "revista": "Int J Environ Health Res",
-   "autores": "Shen JL, Chiang MR, Tsai MJ et al.",
-   "tipo_estudo": "",
-   "destaque": "In conclusion, forest-based walking interventions elicit more favorable physiological and psychological responses than urban park walking. By enhancing parasympathetic activation, immune function, and psychological well-being, forest walking serves as a practical, evidence-based strategy to promote holistic health in postmenopausal women.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "There is growing interest in lifestyle-based strategies supporting postmenopausal women's psychological well-being and physiological resilience. Because evidence regarding natural environments remains scarce for this demographic, this study examined acute psychophysiological responses to 60-minute walking sessions in forest versus urban contexts. Twenty-four physically inactive postmenopausal women (≥50 years) completed a within-subject trial. Assessments included psychological questionnaires, heart rate variability (HRV), mucosal immune biomarkers (salivary immunoglobulin A [SIgA], lactoferrin, α-amylase), and stress markers (cortisol, nitric oxide [NO], cell-free mitochondrial DNA [cf-mtDNA]) measured pre- and post-session. Forest walking elicited higher high-frequency (HF) power, a lower LF/HF ratio, and greater increases in the SIgA/total protein ratio (p < 0.001) compared to urban walking. Furthermore, the forest condition yielded significantly greater psychological improvements and reduced negative moods, including anger (p = 0.002) and fatigue (p = 0.010). Reductions in cortisol, cf-mtDNA, and NO showed significant condition × time interaction effects. Additionally, an overnight forest stay significantly enhanced baseline SIgA and happiness while reducing stress markers. In conclusion, forest-based walking interventions elicit more favorable physiological and psychological responses than urban park walking. By enhancing parasympathetic activation, immune function, and psychological well-being, forest walking serves as a practical, evidence-based strategy to promote holistic health in postmenopausal women."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42978541/",
-   "doi": "https://doi.org/10.1080/09603123.2026.2752488",
-   "data": "2026-11-04T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-05T21:02:06.788010+00:00"
-  },
-  {
-   "id": "pmid-42978274",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Implementation of WHO Self-Help Plus among Ukrainian university students during wartime: A multicenter longitudinal study",
-   "revista": "Eur Psychiatry",
-   "autores": "Pinchuk I, Kaminska S, Chumak S et al.",
-   "tipo_estudo": "",
-   "destaque": "WHO SH+ is an effective, scalable first-line psychosocial intervention for university students in wartime. It alleviates distress, enhances functioning, and maintains benefits over 3 months. SH+ can be rapidly deployed by non-specialists within stepped-care university frameworks during humanitarian crises. Flexible delivery and alignment with academic schedules are essential to overcome conflict-driven barriers.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "Prolonged war-related adversity places Ukrainian university students at heightened risk of psychological distress. Scalable, low-intensity interventions such as WHO Self-Help Plus (SH+) show promise, yet evidence of their implementation and short-term effectiveness during active conflict is limited."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "A multicenter longitudinal study was conducted across five universities. Students with mild-to-moderate distress (PSS-10) joined a 5-week offline Acceptance and Commitment Therapy-based SH+ course led by trained non-specialist facilitators. Outcomes included psychological distress (PHQ-9, GAD-7, PCL-5), well-being (WHO-5), daily functioning (WHODAS 2.0), and resilience (CD-RISC-10), assessed at baseline (T1), post-intervention (T2), and 3-month follow-up (T3). Analyses used non-parametric longitudinal tests on 297 completers."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "SH+ participation significantly reduced perceived stress, depression, anxiety, and post-traumatic stress from T1 to T2. Well-being and daily functioning improved, with all gains sustained at T3. Resilience remained stable. Implementation barriers included security threats, power outages, and exam overlaps, contributing to attrition."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "WHO SH+ is an effective, scalable first-line psychosocial intervention for university students in wartime. It alleviates distress, enhances functioning, and maintains benefits over 3 months. SH+ can be rapidly deployed by non-specialists within stepped-care university frameworks during humanitarian crises. Flexible delivery and alignment with academic schedules are essential to overcome conflict-driven barriers."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42978274/",
-   "doi": "https://doi.org/10.1192/j.eurpsy.2026.12267",
    "data": "2026-11-04T00:00:00+00:00",
    "temas": [
     "estresse"
