@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-30T11:06:29.227240+00:00",
+ "atualizado_em": "2026-12-01T12:03:16.108779+00:00",
  "titulo": "Feed Científico Cabeça de Dona",
  "subtitulo": "Ciência nova, todo dia, sobre o que move a sua saúde",
  "temas": [
@@ -30,6 +30,242 @@
   }
  ],
  "artigos": [
+  {
+   "id": "pmid-43114254",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Experiences of engaging in the co-design of a model for prevention and treatment of childhood obesity: a qualitative study using interviews and observations",
+   "revista": "BMC Public Health",
+   "autores": "Hedberg S, Annerstedt KS, Elinder LS et al.",
+   "tipo_estudo": "",
+   "destaque": "Motivation to participate in co-design was intertwined with belief in the health model being designed. Meaningful engagement was supported by a safe, non-stigmatizing environment, clear workshop structure, a defined purpose and small-group exercises. To facilitate participation in co-design in obesity care, opportunities to influence the intervention and collaborative decision-making power should be highlighted. Facilitators should be aware of the substantial time commitments required from participants, ensure flexibility to adjust schedules, and allow sufficient time for recruitment of end-users.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Co-design has gained increasing attention in the development of public health interventions by bridging the knowledge to practice gap. More knowledge is needed on how participants themselves experience their involvement and engagement in co-design, specifically in obesity health care where research is limited. The aim of this study was to explore healthcare professionals' (HCPs) and parents' motivation and engagement for co-design as part of the development of the Co-Fam model - a coherent model of family support to prevent and treat childhood obesity."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "This qualitative study was conducted during the preparation phase of the Co-Fam study, in line with the Exploration, Preparation, Implementation, Sustainment (EPIS) framework. Data was collected through observations at co-design workshops and ten semi-structured interviews held via video- and phone calls with participants from the workshops: seven HCPs and three parents of children with obesity, all females. Interview guides were developed with open-ended questions based on the components coherence and cognitive participation from the Normalization Process Theory. The data was analyzed using reflexive thematic analysis."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Most participants had positive and engaging experiences of co-design, although experiences varied across workshops. Three main themes were generated: (1) Participation in co-design is motivated by a belief in the aim of the model, reflecting participants' expectations of positive outcomes; (2) a safe space and clear workshop format facilitates engagement in co-design, enabling meaningful discussions among participants; (3) practical challenges for participating in co-design, such as heavy workloads and lack of decision-making power were highlighted as barriers, especially for HCPs and participants valued being able to reflect on these issues."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "Motivation to participate in co-design was intertwined with belief in the health model being designed. Meaningful engagement was supported by a safe, non-stigmatizing environment, clear workshop structure, a defined purpose and small-group exercises. To facilitate participation in co-design in obesity care, opportunities to influence the intervention and collaborative decision-making power should be highlighted. Facilitators should be aware of the substantial time commitments required from participants, ensure flexibility to adjust schedules, and allow sufficient time for recruitment of end-users."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43114254/",
+   "doi": "https://doi.org/10.1186/s12889-026-30645-w",
+   "data": "2026-12-01T00:00:00+00:00",
+   "temas": [
+    "obesidade"
+   ],
+   "visto_em": "2026-12-01T12:03:16.108779+00:00"
+  },
+  {
+   "id": "pmid-43114725",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Beyond lipid emulsifiers - bile acids as endocrine regulators in health and disease",
+   "revista": "Clin Chem Lab Med",
+   "autores": "Alonso N, Kirsch A, Balasso M et al.",
+   "tipo_estudo": "Revisão",
+   "destaque": "Collectively, current evidence highlights the diagnostic and therapeutic potential of BAs in these conditions; however, further research is needed to address existing knowledge gaps and to facilitate clinical translation. In this review we provide a comprehensive overview of alterations in BA profiles across lifespan and discuss key analytical aspects.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Bile acids (BAs) are lipid emulsifiers increasingly recognised as signalling molecules with central roles in metabolic regulation. Primary BAs are synthesised in the liver and subsequently transformed into secondary BAs in the gut through complex multi-step pathways. Their biological effects are mediated by receptors such as farnesoid X receptor (FXR; NR1H4) and Takeda G protein-coupled receptor 5 (TGR5; GPBAR1), which are expressed in multiple extrahepatic tissues, including the reproductive and musculoskeletal systems. BA measurement can be performed using several analytical techniques, with high-performance liquid chromatography-tandem mass spectrometry representing the most sensitive and specific approach. This method enables not only quantifying total concentrations but also profiling individual BA species, of which over 800 have been identified to date. However, investigating BA metabolism remains challenging due to analytical as well as pre- and postanalytical constraints, including sample matrix selection and the limited availability of reference ranges and clinically relevant thresholds. These challenges are compounded by substantial physiological and pathological variability in BA metabolism across the lifespan and in conditions such as pregnancy, alterations of the gut microbiome, or liver disease. Furthermore, through their endocrine functions, alterations in BA composition have been associated with several age-related chronic diseases, including cardiovascular disease, osteoporosis, sarcopenia, and dementia. Collectively, current evidence highlights the diagnostic and therapeutic potential of BAs in these conditions; however, further research is needed to address existing knowledge gaps and to facilitate clinical translation. In this review we provide a comprehensive overview of alterations in BA profiles across lifespan and discuss key analytical aspects."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43114725/",
+   "doi": "https://doi.org/10.1515/cclm-2026-1278",
+   "data": "2026-12-01T00:00:00+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-12-01T12:03:16.108779+00:00"
+  },
+  {
+   "id": "pmid-43114964",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Tirzepatide in Craniopharyngioma-Related Hypothalamic Obesity: A Matched-Control, Prospective, Pilot Study",
+   "revista": "Diabetes Obes Metab",
+   "autores": "De Alcubierre D, Masi D, Cerroni L et al.",
+   "tipo_estudo": "",
+   "destaque": "Tirzepatide was associated with less early weight loss in HO than in EO, with a non-significant difference at 6 months. Patients switched from semaglutide for inadequate response showed little benefit, possibly reflecting prior exposure or a less responsive phenotype; larger studies are needed to clarify this.",
+   "resumo": [
+    {
+     "rotulo": "Aims",
+     "texto": "To assess tirzepatide-associated weight and body-composition changes in craniopharyngioma-related hypothalamic obesity (HO)."
+    },
+    {
+     "rotulo": "Materials And Methods",
+     "texto": "Prospective pilot study including 9 adults with HO (6 men; median age 61 years; BMI 33.0 kg/m2; median 6 years from diagnosis; all with ACTH and TSH deficiency, 6 with AVP deficiency, 4 on growth hormone, on stable replacement) and 9 matched controls with essential obesity (EO). Tirzepatide was administered at 5 mg/week for 3 months, then titrated by response and tolerance. The primary endpoint was the within-pair difference in percentage weight change at 3 months. An exploratory analysis compared GLP-1RA-naïve patients (n = 5) with those switched from semaglutide for inadequate response (n = 4)."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "At 3 months, weight change was -3.1% in HO versus -9.0% in EO (Hodges-Lehmann paired difference +4.9 percentage points [95% CI: 0.2-12.4]; Wilcoxon signed-rank p = 0.039); ≥ 5% and ≥ 10% weight-loss rates were 33% versus 89% and 11% versus 33%. At 6 months (HO n = 8, EO n = 9), weight change was -7.5% versus -10.1% (p = 0.328). Handgrip strength increased in HO at 3 months (between-group p = 0.013); metabolic outcomes did not differ. Exploratorily, switch patients showed no weight loss at 3 months (+2.0% vs. -7.6% in naïve patients; p = 0.016). One switch patient died of respiratory failure following acute bronchitis during follow-up, unrelated to treatment."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "Tirzepatide was associated with less early weight loss in HO than in EO, with a non-significant difference at 6 months. Patients switched from semaglutide for inadequate response showed little benefit, possibly reflecting prior exposure or a less responsive phenotype; larger studies are needed to clarify this."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43114964/",
+   "doi": "https://doi.org/10.1111/dom.71571",
+   "data": "2026-12-01T00:00:00+00:00",
+   "temas": [
+    "tirzepatida"
+   ],
+   "visto_em": "2026-12-01T12:03:16.108779+00:00"
+  },
+  {
+   "id": "pmid-43114083",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Comparative Efficacy and Safety of Approved and Near-Approval Pharmacotherapies for Non-Cirrhotic MASH with F2-F3 Fibrosis: A Systematic Review and Network Meta-Analysis",
+   "revista": "Curr Pharm Des",
+   "autores": "Epelde F",
+   "tipo_estudo": "",
+   "destaque": "Approved and late-stage therapies provide meaningful histological benefit in non-cirrhotic MASH, but the current evidence does not support a definitive treatment hierarchy. Clinical interpretation should integrate efficacy with treatment duration, metabolic phenotype, safety profile, and the substantial uncertainty inherent in indirect comparisons.",
+   "resumo": [
+    {
+     "rotulo": "Introduction",
+     "texto": "Metabolic Dysfunction-Associated Steatohepatitis (MASH) is a progressive cardiometabolic liver disease associated with obesity, type 2 diabetes, cardiovascular risk, and fibrosis-related outcomes. The therapeutic landscape now includes two approved agents for non-cirrhotic MASH with moderateto- advanced fibrosis and several late-stage investigational therapies, but comparative interpretation remains constrained by heterogeneous trial populations, treatment durations, and safety reporting."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "A focused systematic review and network-based comparative synthesis of randomised controlled trials evaluating approved and late-stage pharmacotherapies in adults with biopsy-confirmed non-cirrhotic MASH/NASH and clinically significant fibrosis was performed, following PRISMA 2020 and PRISMANMA guidance. The protocol was registered in PROSPERO (CRD420261391417). Dose-specific placebo comparisons were primary; a drug-level sensitivity analysis collapsed dose arms within individual multi-arm trials. Safety was synthesised qualitatively because adverse-event definitions were not sufficiently harmonised for valid cross-trial pooling."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Eight core trials were included qualitatively, and seven contributed to the quantitative synthesis. The evidence network was predominantly star-shaped around placebo. Active therapies were generally favoured over placebo for both histological outcomes, but indirect comparability was limited by differences in fibrosis stage, diabetes prevalence, baseline body mass index, treatment duration, missing-biopsy methods and endpoint definitions. Drug-level sensitivity analyses preserved the direction of the dose-level findings. Follow-up for the primary biopsy endpoints ranged from 24 to 72 weeks, limiting conclusions about durability and late safety."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "Approved and late-stage therapies provide meaningful histological benefit in non-cirrhotic MASH, but the current evidence does not support a definitive treatment hierarchy. Clinical interpretation should integrate efficacy with treatment duration, metabolic phenotype, safety profile, and the substantial uncertainty inherent in indirect comparisons."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43114083/",
+   "doi": "https://doi.org/10.2174/0113816128523003261116113528",
+   "data": "2026-12-01T00:00:00+00:00",
+   "temas": [
+    "tirzepatida"
+   ],
+   "visto_em": "2026-12-01T12:03:16.108779+00:00"
+  },
+  {
+   "id": "pmid-43115620",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Incretin-based therapies in older adults: current evidence and clinical considerations",
+   "revista": "Front Pharmacol",
+   "autores": "Koceva A, Janež A, Jensterle M",
+   "tipo_estudo": "Revisão",
+   "destaque": "Clinical care should focus on net benefit rather than weight reduction alone, incorporating nutritional status, muscle strength, physical function, multimorbidity and polypharmacy. Prospective studies enriched for the oldest and frailest adults are needed to define optimal treatment intensity, monitoring, and functional outcomes.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Incretin-based therapies have transformed obesity treatment, but evidence in older adults remains limited. Available analyses indicate that weight-loss efficacy is broadly preserved after the age of 65, and no consistent age-specific safety signal has emerged. However, adults aged ≥ 75 years, particularly those with frailty, sarcopenia, malnutrition, or functional impairment, remain underrepresented. Gastrointestinal adverse events may have greater clinical consequences in older adults as reduced intake, dehydration, and medication interactions may compromise physiological reserve. Weight loss also induces loss of lean tissue, although current data do not establish that this routinely translates into sarcopenia or functional decline. Clinical care should focus on net benefit rather than weight reduction alone, incorporating nutritional status, muscle strength, physical function, multimorbidity and polypharmacy. Prospective studies enriched for the oldest and frailest adults are needed to define optimal treatment intensity, monitoring, and functional outcomes."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43115620/",
+   "doi": "https://doi.org/10.3389/fphar.2026.2001039",
+   "data": "2026-12-01T00:00:00+00:00",
+   "temas": [
+    "tirzepatida"
+   ],
+   "visto_em": "2026-12-01T12:03:16.108779+00:00"
+  },
+  {
+   "id": "pmid-43115012",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Design and Implement a Quantum Computing Models for EEG Data Based on Detecting Sustained Mental Stress in Neurodevelopmental Process",
+   "revista": "Int J Dev Neurosci",
+   "autores": "Reddy MT, Reddy KAN",
+   "tipo_estudo": "",
+   "destaque": "The proposed model attains values of accuracy (99.62%), precision (99.45%), recall (99.35%), F1-score (99.12%) and specificity (99.67%), respectively. Quantum frameworks are useful for early identification of persistent mental stress in young people and teenagers because they demonstrate better generalization, reduced feature dimensionality and increased sensitivity to small neurodynamic changes.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "The interaction of mental stress detection in neurodevelopmental systems with electroencephalography (EEG) provides immediate stress evaluation and treatment for individuals. Neurological disorders impact the brain, cervical spine and nerves in the fingers, causing disabilities in movement, mental processes, sensation and actions. Early detection of stress allows people to take action to effectively manage it and enhance their overall health. In order to categorize mental stress in neurodevelopmental disorders, this research proposes a novel approach that uses quantum deep learning to interpret neuroimaging information. The most successful characteristics are selected through a sinusoidal chaotic map-based beluga whale optimization algorithm to decrease dimensionality and prevent irrelevant data. This study proposes an innovative hybrid quantum-classical framework termed the hybrid quantum autoencoder with transformer-assisted Gaussian multikernel connectivity network is used to classify the stress levels such as no stress, transient stress and sustained stress. This method is highly intricate, using transformer networks to comprehend complex connection patterns for accurate stress classification, chaotic algorithms to optimize feature selection and quantum-classical hybrid modelling. The mental stress data from various patients' features are used in the experiments, and a Python platform is used to analyse the results. The proposed model attains values of accuracy (99.62%), precision (99.45%), recall (99.35%), F1-score (99.12%) and specificity (99.67%), respectively. Quantum frameworks are useful for early identification of persistent mental stress in young people and teenagers because they demonstrate better generalization, reduced feature dimensionality and increased sensitivity to small neurodynamic changes."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43115012/",
+   "doi": "https://doi.org/10.1002/jdn.70191",
+   "data": "2026-12-01T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-01T12:03:16.108779+00:00"
+  },
+  {
+   "id": "pmid-43113798",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Effects of Mind-Body Medicine on endocrine therapy-related side effects in women with breast cancer: a randomized controlled trial",
+   "revista": "Support Care Cancer",
+   "autores": "Haller H, Kohl-Heckl WK, Özdemir Z et al.",
+   "tipo_estudo": "Ensaio clínico randomizado",
+   "destaque": "In women experiencing side effects from endocrine therapy of breast cancer, adding Mind-Body Medicine and auricular acupuncture to usual care can significantly reduce menopausal symptoms, fatigue, stress, and anxiety and enhance cancer related quality of life. Mindfulness seems to mediate response to MICOM.",
+   "resumo": [
+    {
+     "rotulo": "Purpose",
+     "texto": "Women undergoing endocrine therapy for breast cancer frequently report burdensome side effects, which can affect medication adherence. In order to manage side effects and improve quality of life while taking endocrine medication, the MICOM (Mind-Body Medicine in Integrative and Complementary Medicine) oncology group program consisting of mindfulness, yoga/exercise, nutrition, complementary self-care, cognitive restructuring, and auricular acupuncture was developed and tested for its effectiveness."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "Sixty-eight women undergoing endocrine therapy for breast cancer (54.7 ± 9.3 years, TNM I-III) were randomized to either receive 11 weekly 6.5-h MICOM oncology group sessions in addition to treatment as usual (TAU) or waitlist in addition to TAU. The primary outcome was operationalized by the Menopause Rating Scale (MRS) at week 11. Secondary outcomes included general cancer-related quality of life, fatigue, spiritual health, stress, anxiety and depression, adherence to endocrine medication, and adverse events (AE) up to 3 months post-intervention. Intention-to-treat (ITT) analyses of covariance with 95% confidence intervals (CIs), adjusted for baseline values and patient expectations, were performed. To identify possible treatment mechanisms, mediator analyses of mindfulness and social support were executed."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "At week 11, MICOM + TAU revealed significant greater between-group effects on menopausal symptoms (- 5.63 MRS, 95%CI =- 8.13|-3.13) as well as on cancer-related quality of life (9.06 FACT-G, 95%CI = 3.63|14.49), fatigue (9.19 FACIT-F, 95%CI = 5.82|12.57), spiritual health (3.16 FACIT-SP, 95%CI = 0.14|6.17), stress (- 2.50 PSS, 95%CI =- 4.32|-0.68), anxiety (- 2.01 HADS, 95%CI =- 2.92|-1.09), and depression (- 2.59 HADS, 95%CI =- 4.00|-1.17) than TAU alone. Endocrine medication adherence was very high in both groups with no significant differences between groups (- 0.03 MARS, 95%CI =- 0.33|0.28). Within-group comparisons up to 3 months post-intervention revealed significant effects on all outcomes except for urogenital symptoms, spiritual health, depression, and again medication adherence. Besides one serious AE (local cancer recurrence) in the control group, study participation was not associated with further AEs or AEs related dropouts. Mediation analyses identified change in mindfulness (p<.001) but not change in perceived emotional or informational social support as a significant mediator of the effect of treatment allocation on change in MRS severity."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "In women experiencing side effects from endocrine therapy of breast cancer, adding Mind-Body Medicine and auricular acupuncture to usual care can significantly reduce menopausal symptoms, fatigue, stress, and anxiety and enhance cancer related quality of life. Mindfulness seems to mediate response to MICOM."
+    },
+    {
+     "rotulo": "Trial Registration",
+     "texto": "NCT02669576, registered on 10 November 2015."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43113798/",
+   "doi": "https://doi.org/10.1007/s00520-026-11541-w",
+   "data": "2026-12-01T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-01T12:03:16.108779+00:00"
+  },
+  {
+   "id": "pmid-43115587",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Delayed remote intracerebral hemorrhage after brain biopsy in cerebral amyloid angiopathy-related inflammation",
+   "revista": "Radiol Case Rep",
+   "autores": "Kitahara T, Okoshi T, Torikoshi S et al.",
+   "tipo_estudo": "",
+   "destaque": "Clinical and radiological findings improved after corticosteroid pulse therapy. This case highlights the importance of recognizing characteristic MRI findings and considering a noninvasive diagnosis of probable CAA-ri when alternative causes are unlikely.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "A definitive diagnosis of cerebral amyloid angiopathy-related inflammation (CAA-ri) requires histopathological confirmation by brain biopsy, which entails a risk of hemorrhagic complications. Probable CAA-ri can be diagnosed using established clinical and radiological criteria without brain biopsy. A 77-year-old man presented with subacute cognitive decline, left hemispatial neglect, and left homonymous hemianopia. Brain magnetic resonance imaging (MRI) revealed an asymmetric T2-hyperintense white matter lesion in the right parietal and occipital lobes, accompanied with multiple cortical and subcortical microbleeds. Brain biopsy was performed because a neoplasm could not be confidently excluded, and histopathological examination confirmed CAA-ri. Although computed tomography showed no hemorrhage on the first postoperative day, subcortical hemorrhage distant from the biopsy site occurred three days after biopsy, without neurological deterioration. Clinical and radiological findings improved after corticosteroid pulse therapy. This case highlights the importance of recognizing characteristic MRI findings and considering a noninvasive diagnosis of probable CAA-ri when alternative causes are unlikely."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43115587/",
+   "doi": "https://doi.org/10.1016/j.radcr.2026.11.008",
+   "data": "2026-12-01T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-12-01T12:03:16.108779+00:00"
+  },
   {
    "id": "pmid-43109146",
    "fonte": "PubMed",
@@ -517,6 +753,425 @@
     "cognicao"
    ],
    "visto_em": "2026-11-30T11:06:29.227240+00:00"
+  },
+  {
+   "id": "pmid-43113353",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Age- and Disease-Related Muscle Metabolic Dysfunction: A State-Of-The-Art Review",
+   "revista": "J Cachexia Sarcopenia Muscle",
+   "autores": "Muscaritoli M, Biolo G, Carnevale S et al.",
+   "tipo_estudo": "Revisão",
+   "destaque": "Age- and disease-related loss of muscle mass and function should be more comprehensively viewed as a 'sarcometabolic dysfunction' to emphasize the muscle's fundamental role not only in contraction but also in systemic homeostasis. This view is especially relevant in the elderly, where muscle decline intersects with comorbidities and polypharmacy, highlighting the need for multidisciplinary, holistic and personalized approaches in diagnosis, monitoring and treatment.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "It is now well established that muscle is a metabolically active tissue, essential for maintaining systemic homeostasis. Recognizing and harnessing muscle's metabolic functions is crucial not only for maintaining health in normal conditions but also for preventing, managing and mitigating chronic non-communicable diseases."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "A targeted literature search was conducted in PubMed/MEDLINE. The available evidence was reviewed by a multidisciplinary expert panel, which formulated four key thematic areas and discussed during a structured face-to-face meeting."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "The available evidence and expert discussion highlighted the following points: (1) To properly define sarcopenia, it is necessary to include both quantitative loss and contractile deficits, as well as impaired metabolic and endocrine function; (2) systemic and multidimensional evaluation of elderly sarcopenic patients is crucial, given the muscle interactions with multi-organ crosstalk; (3) a multimodal diagnostic approach is necessary in sarcopenic subjects, using tools that specifically measure muscle structure, mechanical function, metabolic effects and systemic effects; and (4) precision nutrition is essential for tailoring protein intake not only by age but also by the patient's clinical features, the chronic diseases and the severity of sarcopenia."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "Age- and disease-related loss of muscle mass and function should be more comprehensively viewed as a 'sarcometabolic dysfunction' to emphasize the muscle's fundamental role not only in contraction but also in systemic homeostasis. This view is especially relevant in the elderly, where muscle decline intersects with comorbidities and polypharmacy, highlighting the need for multidisciplinary, holistic and personalized approaches in diagnosis, monitoring and treatment."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43113353/",
+   "doi": "https://doi.org/10.1002/jcsm.70421",
+   "data": "2026-11-30T00:00:00+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-12-01T12:03:16.108779+00:00"
+  },
+  {
+   "id": "pmid-43112110",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Beyond muscle loss: The IL-6/IL-10 ratio as a superior inflammatory predictor of primary sarcopenia in geriatric patients",
+   "revista": "Medicine (Baltimore)",
+   "autores": "Bilgin S, Suzan V, Bektan Kanat B et al.",
+   "tipo_estudo": "",
+   "destaque": "The IL-6/IL-10 ratio outperformed SARC-F diagnostically and may serve as an objective complement where questionnaire-based screening is unfeasible. These findings support a multidimensional biomarker approach and warrant prospective validation.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Sarcopenia, the age-related decline in skeletal muscle mass and function, remains a growing geriatric challenge. Despite EWGSOP2 endorsement, SARC-F carries limited sensitivity and relies on self-report, underscoring the need for objective biomarkers. Although inflammaging and impaired myogenic signaling are recognized drivers, the combined relevance of IL-6, IL-10, IL-6/IL-10 ratio, FGF-2, WNT1, and WNT3A in primary sarcopenia is unexplored. In this cross-sectional study, 88 adults aged 65 or older were enrolled from a geriatrics outpatient clinic. Secondary causes were rigorously excluded. Diagnosis followed EWGSOP2 criteria: SARC-F, handgrip strength, and skeletal muscle mass index. Serum biomarkers were quantified by ELISA. Stepwise logistic regression, ROC curve, and Spearman analyses were performed. Sarcopenia was diagnosed in 43 patients (48.9%). IL-6 and IL-6/IL-10 ratio were significantly elevated (P < .001), while IL-10 and FGF-2 were significantly reduced (P = .010 and P = .018). WNT1 and WNT3A were numerically lower without significance. Logistic regression identified SARC-F (OR = 2.834; P < .001), IL-6/IL-10 ratio (OR = 2.197; P = .003), IL-6 (OR = 1.196; P = .047), and FGF-2 (OR = 0.995; P = .029) as independent predictors. The IL-6/IL-10 ratio achieved the highest diagnostic accuracy (AUC = 0.901; sensitivity 81.4%; specificity 88.9%), surpassing SARC-F (AUC = 0.849) and FGF-2 (AUC = 0.737). IL-6, IL-6/IL-10 ratio, and FGF-2 correlated with handgrip strength, gait speed, SMMI, and SARC-F. Primary sarcopenia displays a dual pathophysiological signature: pro-inflammatory imbalance reflected by an elevated IL-6/IL-10 ratio, and impaired myogenic capacity mirrored by reduced FGF-2. The IL-6/IL-10 ratio outperformed SARC-F diagnostically and may serve as an objective complement where questionnaire-based screening is unfeasible. These findings support a multidimensional biomarker approach and warrant prospective validation."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112110/",
+   "doi": "https://doi.org/10.1097/MD.0000000000051701",
+   "data": "2026-11-30T00:00:00+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-12-01T12:03:16.108779+00:00"
+  },
+  {
+   "id": "pmid-43112096",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Behavior modification nursing combined with resistance training and sarcopenia and fall outcomes in patients with type 2 diabetes mellitus: A retrospective cohort study",
+   "revista": "Medicine (Baltimore)",
+   "autores": "Shi G, Liu J, Wang Y",
+   "tipo_estudo": "",
+   "destaque": "Favorable associations were also observed for glycemic control, nutritional status, inflammatory markers, and quality of life. Because the study was observational, these findings do not establish causality and should be confirmed in prospective multicenter studies.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "This study evaluates the associations of behavior modification nursing combined with resistance training with muscle function, fall events, metabolic parameters, and quality of life in patients with type 2 diabetes mellitus complicated by sarcopenia. A single-center retrospective cohort study included 163 eligible patients treated or followed between March 2023 and March 2025. Patients were classified according to documented receipt of systematic behavior modification nursing combined with standardized resistance training versus routine care. Propensity score matching (caliper 0.02) was used to reduce imbalance in measured baseline characteristics, resulting in 50 patients per group. Outcomes included sarcopenia indicators (L3 skeletal muscle index, grip strength, gait speed, and sit-to-stand test time), fall events, glycemic and nutritional indicators, inflammatory markers, and functional and quality-of-life measures assessed at baseline, 3 months, and 6 months. Repeated-measures analyses showed significantly different group × time patterns for all core sarcopenia indicators (all interaction P < .001), with larger improvements in the combined nursing group. During 6 months of follow-up, the combined nursing group had a lower observed proportion of patients with at least one fall (12.0% vs 36.0%; risk ratio = 0.33, P = .010) and a lower fall frequency (3.0 vs 11.0 events/100 person-months; incidence rate ratio = 0.27, P < .001). Greater improvements were also observed in glycemic control, nutritional indicators, inflammatory markers, quality of life, balance, and activities of daily living (all relevant interaction P < .05). In this single-center retrospective matched cohort, documented receipt of behavior modification nursing combined with resistance training was associated with greater improvements in muscle and functional outcomes and with lower observed fall incidence and frequency. Favorable associations were also observed for glycemic control, nutritional status, inflammatory markers, and quality of life. Because the study was observational, these findings do not establish causality and should be confirmed in prospective multicenter studies."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112096/",
+   "doi": "https://doi.org/10.1097/MD.0000000000051546",
+   "data": "2026-11-30T00:00:00+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-12-01T12:03:16.108779+00:00"
+  },
+  {
+   "id": "pmid-43110584",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Sarcopenia Resolution With Community-Based Multidisciplinary Integrated Care Among Older Adults in a Nonmetropolitan Region: A Secondary Analysis of a Cluster-Randomized Trial",
+   "revista": "J Am Med Dir Assoc",
+   "autores": "Tseng TH, Hung CC, Sie NH et al.",
+   "tipo_estudo": "",
+   "destaque": "Community-based MIC was associated with greater sarcopenia resolution than UC, with resolution more commonly accompanied by recovery of handgrip strength than by recovery of muscle mass. These findings warrant confirmation in studies specifically designed to evaluate sarcopenia outcomes.",
+   "resumo": [
+    {
+     "rotulo": "Objectives",
+     "texto": "To determine whether community-based multidisciplinary integrated care (MIC) was associated with sarcopenia resolution at 12 months and changes in muscle outcomes."
+    },
+    {
+     "rotulo": "Design",
+     "texto": "Secondary analysis of a 3-arm cluster-randomized controlled trial comparing MIC, osteoporosis care (OC), and usual care (UC). The parent trial was not powered for sarcopenia resolution."
+    },
+    {
+     "rotulo": "Setting And Participants",
+     "texto": "Among 567 participants enrolled in the parent Healthy Longevity and Aging in Place trial, 140 met the baseline criteria for sarcopenia. Of these, 127 had complete 12-month assessments and were included in the present analysis (MIC, n = 37; OC, n = 38; and UC, n = 52)."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "Sarcopenia and resolution were defined using the Asian Working Group for Sarcopenia 2025 criteria. Logistic regression was adjusted for age and sex with cluster-robust standard errors. Secondary outcomes included recovery from low handgrip strength or low muscle mass and changes in physical function."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Sarcopenia resolution occurred in 45.9% of MIC, 34.2% of OC, and 26.9% of UC participants. MIC was associated with higher odds of resolution than UC (adjusted odds ratio, 2.61; 95% CI, 1.05-6.46; P = .039) and recovery from low handgrip strength (adjusted odds ratio, 3.11; 95% CI, 1.31-7.42; P = .010) but not low muscle mass. MIC also improved toe strength at 6 months (adjusted mean difference vs UC, 1.14 kg; 95% CI, 0.14-2.14; P = .025). OC did not differ significantly from UC, and no physical-performance differences were observed at 12 months."
+    },
+    {
+     "rotulo": "Conclusions And Implications",
+     "texto": "Community-based MIC was associated with greater sarcopenia resolution than UC, with resolution more commonly accompanied by recovery of handgrip strength than by recovery of muscle mass. These findings warrant confirmation in studies specifically designed to evaluate sarcopenia outcomes."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43110584/",
+   "doi": "https://doi.org/10.1016/j.jamda.2026.106566",
+   "data": "2026-11-30T00:00:00+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-12-01T12:03:16.108779+00:00"
+  },
+  {
+   "id": "pmid-43110368",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Association between muscle-specific strength and physical function: A systematic review",
+   "revista": "Exp Gerontol",
+   "autores": "Bi J, Peng Z, Kang L et al.",
+   "tipo_estudo": "Revisão",
+   "destaque": "MSS is associated with physical function in a predominantly protective direction, with the most evidence for LL/LL MSS and walking ability. However, evidence quality was relatively low, MSS definitions are highly heterogeneous, and the incremental value of MSS over absolute muscle strength remains unresolved.",
+   "resumo": [
+    {
+     "rotulo": "Objectives",
+     "texto": "To systematically evaluate the direction and consistency of the association between muscle-specific strength (MSS) and physical function."
+    },
+    {
+     "rotulo": "Design",
+     "texto": "Systematic review."
+    },
+    {
+     "rotulo": "Setting And Participants",
+     "texto": "Eighteen studies (n = 12,277) involving predominantly community-dwelling older adults (14/18 studies), with additional studies of nursing home residents and cancer survivors."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "Built on 70 studies from a scoping review on functional muscle quality, PubMed, Embase, Web of Science, and the Cochrane Library were searched from 1 May 2022 to 26 December 2025 (updated on 14 April 2026). Studies defining MSS as the ratio of muscle strength to muscle size or mass and analyzing its association with physical function were included. Evidence was synthesized by crossing MSS measurement sites with four physical function categories: (A) walking ability on flat ground, (B) chair-stand/centre-of-gravity transitions, (C) static balance and (D) composite function. Certainty was rated using GRADE."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Across the included 18 studies (n = 12,277), MSS was associated with physical function in a predominantly protective direction. The strength of evidence varied by MSS site, functional category, adjustment for confounders, and design. 35 of 51 pairs were adjusted for at least one covariate. Incremental value of MSS over absolute strength remained unresolved. GRADE certainty is low to very low."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "MSS is associated with physical function in a predominantly protective direction, with the most evidence for LL/LL MSS and walking ability. However, evidence quality was relatively low, MSS definitions are highly heterogeneous, and the incremental value of MSS over absolute muscle strength remains unresolved."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43110368/",
+   "doi": "https://doi.org/10.1016/j.exger.2026.113403",
+   "data": "2026-11-30T00:00:00+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-12-01T12:03:16.108779+00:00"
+  },
+  {
+   "id": "pmid-43109653",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Body mass index-adjusted muscle assessment identifies clinically relevant sarcopenia in patients undergoing head and neck surgery",
+   "revista": "Jpn J Clin Oncol",
+   "autores": "Imai T, Sato K, Hirano C et al.",
+   "tipo_estudo": "",
+   "destaque": "BMI-adjusted muscle indices identify additional cases of clinically relevant sarcopenia that may be overlooked using conventional methods. These patients exhibit functional impairment and an increased risk of postoperative wound- and infection-related complications. Incorporating BMI-adjusted assessments may improve preoperative risk stratification in patients undergoing head and neck surgery.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Sarcopenia is an important clinical condition associated with adverse outcomes in patients with head and neck cancer; however, its assessment in surgical patients remains inconsistent. Recent criteria from the Asian Working Group for Sarcopenia (AWGS) 2025 incorporate body mass index (BMI)-adjusted muscle indices, but their clinical relevance in this population has not been fully established."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "We retrospectively evaluated 122 patients undergoing head and neck surgery with free tissue transfer. Sarcopenia was defined using the AWGS 2025 criteria. In patients with BMI ≥24 kg/m2, a BMI-adjusted muscle mass index was additionally applied. Frailty, physical performance, and postoperative complications were assessed using the G8 screening tool, the Short Physical Performance Battery (SPPB), and the Clavien-Dindo classification, respectively."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Sarcopenia was present in 44.3% of patients and was significantly associated with lower G8 scores and impaired physical performance. Among patients with BMI ≥24 kg/m2, 30.8% of sarcopenia cases were identified using the BMI-adjusted index despite normal conventional muscle mass index. These patients showed impaired physical performance comparable to that of patients with conventionally defined sarcopenia and a significantly increased incidence of wound- and infection-related complications compared with patients with normal muscle status."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "BMI-adjusted muscle indices identify additional cases of clinically relevant sarcopenia that may be overlooked using conventional methods. These patients exhibit functional impairment and an increased risk of postoperative wound- and infection-related complications. Incorporating BMI-adjusted assessments may improve preoperative risk stratification in patients undergoing head and neck surgery."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43109653/",
+   "doi": "https://doi.org/10.1093/jjco/hyag165",
+   "data": "2026-11-30T00:00:00+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-12-01T12:03:16.108779+00:00"
+  },
+  {
+   "id": "pmid-43112044",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Optimizing non-insulin therapies in latent autoimmune diabetes in adults: an expert perspective on β-cell preservation",
+   "revista": "Expert Opin Pharmacother",
+   "autores": "Abrahimi N, Munir KM, Davis SN",
+   "tipo_estudo": "Revisão",
+   "destaque": "DPP-4 inhibitors and SGLT-2i should be considered in carefully selected patients with retained C-peptide and incretin receptor agonists should be used in LADA patients with obesity. These options may represent the most rational first line non-insulin treatment options in LADA.",
+   "resumo": [
+    {
+     "rotulo": "Introduction",
+     "texto": "Latent autoimmune diabetes in adults (LADA) is the most common form of adult-onset autoimmune diabetes and is best regarded as an endotype of autoimmune diabetes where β-cell loss happens slower than classic type 1 diabetes mellitus. Because residual β-cell function declines slowly, LADA offers a therapeutic window in which the choice of non-insulin agent may influence the trajectory of β-cell loss in addition to controlling diabetes mellitus."
+    },
+    {
+     "rotulo": "Areas Covered",
+     "texto": "This review evaluates the principal non-insulin drug classes used or proposed in LADA. Original studies reporting data on non-insulin therapies in LADA were identified through a search of PubMed supplemented by hand-searching of the reference lists of relevant manuscripts."
+    },
+    {
+     "rotulo": "Expert Opinion",
+     "texto": "LADA should be treated as a distinct, β-cell centered indication rather than as a variant of type 2 diabetes mellitus, as the primary therapeutic objective should be to preserve endogenous insulin secretion rather than glycemic control alone. We believe that sulfonylureas should be abandoned in LADA patients. DPP-4 inhibitors and SGLT-2i should be considered in carefully selected patients with retained C-peptide and incretin receptor agonists should be used in LADA patients with obesity. These options may represent the most rational first line non-insulin treatment options in LADA."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112044/",
+   "doi": "https://doi.org/10.1080/14656566.2026.2770260",
+   "data": "2026-11-30T00:00:00+00:00",
+   "temas": [
+    "tirzepatida"
+   ],
+   "visto_em": "2026-12-01T12:03:16.108779+00:00"
+  },
+  {
+   "id": "pmid-43109365",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Disrupted routines and diminished output: a mediated-moderated model of shift pattern instability and nurse productivity",
+   "revista": "Int J Health Care Qual Assur",
+   "autores": "Fidha A, Panakaje N, Sheikh N et al.",
+   "tipo_estudo": "",
+   "destaque": "This stress can lead to increased turnover rate and workforce shortage, straining already overburdened health systems. The study is novel as it incorporates physiological, behavioral and cognitive aspects to investigate the effectiveness of shift pattern instability on nurse productivity in an Indian healthcare context.",
+   "resumo": [
+    {
+     "rotulo": "Purpose",
+     "texto": "Amidst the investigation of the shift pattern instability among nurses, this study examined how such instability affects nurse productivity, with a specific focus on the mediating roles of fatigue and habit disintegration, and the moderating role of cognitive flexibility in shaping these relationships."
+    },
+    {
+     "rotulo": "Design/Methodology/Approach",
+     "texto": "The research adopted a quantitative design, using a structured questionnaire to collect data from 400 nurses across different hospital departments in Kerala. The data were analyzed using descriptive statistics, measurement models and structural equation modeling (SEM) to assess relationships among variables."
+    },
+    {
+     "rotulo": "Findings",
+     "texto": "The results revealed that shift pattern instability significantly diminished nurse productivity. Fatigue and disintegration of habit mediated this relationship, while cognitive flexibility moderated it, indicating that nurses with higher adaptability were able to maintain performance levels with inconsistent schedules."
+    },
+    {
+     "rotulo": "Research Limitations/Implications",
+     "texto": "This study is geographically limited to Kerala, which might have constrained the external validity of the results. Moreover, this can create response bias due to the use of self-reported measures."
+    },
+    {
+     "rotulo": "Practical Implications",
+     "texto": "The research indicates that stable, predictable shift schedules could improve productivity and well-being among the nurses. Healthcare managers should minimize last-minute changes to shifts and provide supports such as advanced scheduling, flexible work options and appropriate rest breaks."
+    },
+    {
+     "rotulo": "Social Implications",
+     "texto": "Fluctuating shifts may contribute to stress, burnout and work-life imbalance among healthcare professionals, adversely impacting their mental health and family life. This stress can lead to increased turnover rate and workforce shortage, straining already overburdened health systems."
+    },
+    {
+     "rotulo": "Originality/Value",
+     "texto": "The study is novel as it incorporates physiological, behavioral and cognitive aspects to investigate the effectiveness of shift pattern instability on nurse productivity in an Indian healthcare context."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43109365/",
+   "doi": "https://doi.org/10.1108/IJHCQA-08-2025-0119",
+   "data": "2026-11-30T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-01T12:03:16.108779+00:00"
+  },
+  {
+   "id": "pmid-43111429",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Depression, Anxiety, and Stress in Physical Therapist Assistant Students",
+   "revista": "J Allied Health",
+   "autores": "Berry JW, Urie P, Opay B et al.",
+   "tipo_estudo": "",
+   "destaque": "The prevalence of depression, anxiety and stress in surveyed PTA students was higher than previously reported normative values and higher than those previously reported for DPT students. PTA education programs are encouraged to implement appropriate strategies for supporting student mental health.",
+   "resumo": [
+    {
+     "rotulo": "Aims",
+     "texto": "A high prevalence of mental health issues has been found among healthcare students. The purpose of this study was to determine the prevalence and severity of depression, anxiety, and stress among physical therapist assistant (PTA) students and to investigate related associations with participant demographics."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "715 PTA students completed a survey consisting of demographic information and the 42-item Depression, Anxiety, and Stress Scale (DASS-42)."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "A majority of students had normal to mild DASS-42 scores for depression, anxiety, and stress while a substantial number of students scored in the severe to extremely severe categories for depression (12.5%), anxiety (26.6%), and stress (14.7%). Students with a college GPA under 3.50 had significantly higher levels of depression, stress, and anxiety, while students with a bachelor's degree had significantly lower levels of anxiety. DASS-42 subscales had significant negative correlations with age, and the depression and anxiety subscales had a significant negative correlation with GPA."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "The prevalence of depression, anxiety and stress in surveyed PTA students was higher than previously reported normative values and higher than those previously reported for DPT students. PTA education programs are encouraged to implement appropriate strategies for supporting student mental health."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43111429/",
+   "doi": "https://doi.org/10.21091/jah.2026.04075",
+   "data": "2026-11-30T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-01T12:03:16.108779+00:00"
+  },
+  {
+   "id": "pmid-43112260",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Intuitive Biological Thinking in US Community College Students",
+   "revista": "CBE Life Sci Educ",
+   "autores": "Nielson C, Sullivan R, Watson K et al.",
+   "tipo_estudo": "",
+   "destaque": "We found that the strength of CC students' misconception endorsement was correlated with their tendency to use intuitive thinking on our other tasks. This research emphasizes the importance of biology education research among community college students and suggests ways in which these students' biological understanding may be similar to, and different from, other undergraduate students in the United States.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Community college (CC) students remain an understudied population in biology education research in the United States, despite multiple calls for action. No research has examined the extent to which US CC students engage in intuitive thinking about biological concepts. Intuitive thinking involves using informal theories to understand and explain the world, including biology. In this study, we examined intuitive thinking among students in biology classes at an urban community college in the northeastern United States (N = 132). We used established tasks to measure intuitive thinking as well as an open-ended question about natural selection. We found that CC students did engage in intuitive thinking about biological concepts. In some ways their rates of intuitive thinking were similar to university students, but CC students were also less essentialist and less likely to use intuitive language when explaining natural selection. We also measured endorsement of biological misconceptions based in intuitive thinking among CC students. We found that the strength of CC students' misconception endorsement was correlated with their tendency to use intuitive thinking on our other tasks. This research emphasizes the importance of biology education research among community college students and suggests ways in which these students' biological understanding may be similar to, and different from, other undergraduate students in the United States."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112260/",
+   "doi": "https://doi.org/10.1187/cbe.25-06-0136",
+   "data": "2026-11-30T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-12-01T12:03:16.108779+00:00"
+  },
+  {
+   "id": "pmid-43111425",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Tracking Trends in Health Professions Students' Cognitive Strategies: A Multi-Cohort Analysis (2019-2023)",
+   "revista": "J Allied Health",
+   "autores": "Garcia A, Clark C, Deschenes B et al.",
+   "tipo_estudo": "",
+   "destaque": "Statistical analyses, including ANOVA and regression modeling, were used to explore between-group differences and temporal trends. Findings highlight key shifts in study strategies across the years, providing valuable insights for faculty and academic support programs.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Success in health professions education requires students to develop strong learning strategies that evolve with academic and clinical demands. Despite the growing emphasis on academic coaching and learning support, limited research has focused on how students' cognitive strategies change over time. This study examines how cognitive engagement, motivation, and self-regulation have shifted across five different cohorts of students at the UT Southwestern School of Health Professions from 2019 to 2023. Using the Learning and Study Strategies Inventory (LASSI), we analyzed entering student cohort trends to identify patterns that inform targeted academic support and instructional design. Statistical analyses, including ANOVA and regression modeling, were used to explore between-group differences and temporal trends. Findings highlight key shifts in study strategies across the years, providing valuable insights for faculty and academic support programs."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43111425/",
+   "doi": "https://doi.org/10.21091/jah.2026.04070",
+   "data": "2026-11-30T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-12-01T12:03:16.108779+00:00"
+  },
+  {
+   "id": "pmid-43111287",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Microbiota-Derived Acetate Alleviates Cognitive Decline via Anti-Inflammatory and Neuroprotective Mechanisms Involving Attenuation of Astrocytic LCN-2 in the Hippocampus",
+   "revista": "CNS Neurosci Ther",
+   "autores": "Li X, Wang R, Fu W et al.",
+   "tipo_estudo": "",
+   "destaque": "Our findings indicate that hyperglycemia initiates neural injury, whereas T1D-associated gut dysbiosis and reduced SCFAs sustain neuroinflammation via an astrocyte-centered LCN-2-dependent pathway, ultimately driving cognitive decline. Astrocyte-derived LCN-2 is thus identified as a critical local mediator of this process.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Cognitive decline is a common complication in Type 1 diabetes (T1D), but the evolution and drivers of associated neuroinflammation remain unclear. This study investigates the roles of gut dysbiosis-derived short-chain fatty acids (SCFAs) and hippocampal astrocytes in T1D-related cognitive impairment."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "A streptozotocin-induced Type 1 diabetes model was used to assess the effects of acetate or butyrate supplementation on cognitive function, neuroinflammation, and synaptic integrity. A high-glucose (50 mM D-glucose) co-culture system of neurons, microglia, and astrocytes was established to explore underlying mechanisms. Complementary astrocyte-specific LCN-2 knockdown (in vitro) and chemogenetic (DREADD) astrocyte inhibition (in vivo) were applied."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Acetate supplementation outperformed butyrate in alleviating neuroinflammation, synaptic damage, and cognitive deficits in T1D mice. Mechanistically, acetate suppressed astrocytic LCN-2 secretion, which led to reduced levels of markers associated with microglial activation and blood-brain barrier disruption in vitro. Correspondingly, astrocyte inhibition in the hippocampus in vivo replicated acetate's cognitive benefits, directly linking astrocytic LCN-2 to its therapeutic effects."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "Our findings indicate that hyperglycemia initiates neural injury, whereas T1D-associated gut dysbiosis and reduced SCFAs sustain neuroinflammation via an astrocyte-centered LCN-2-dependent pathway, ultimately driving cognitive decline. Astrocyte-derived LCN-2 is thus identified as a critical local mediator of this process."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43111287/",
+   "doi": "https://doi.org/10.1002/cns.71296",
+   "data": "2026-11-30T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-12-01T12:03:16.108779+00:00"
+  },
+  {
+   "id": "pmid-43109527",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Nutritional Modification of Air Pollution Effects on Cardiometabolic and Cognitive Health: A Systematic Review",
+   "revista": "Yonsei Med J",
+   "autores": "Ko J, Cho J",
+   "tipo_estudo": "Revisão sistemática",
+   "destaque": "Dietary quality may modify individual susceptibility to air pollution-related health effects. RCTs with individual-level exposure monitoring and mechanistic assessments are needed to establish causal evidence and inform dietary recommendations for high-pollution populations.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Air pollution exposure is associated with an increased risk of metabolic and cognitive disorders. Nutritional factors may modify individual susceptibility to these effects, but evidence remains fragmented. This systematic review evaluated the modifying role of nutritional intake on associations between air pollution exposure and metabolic and cognitive health outcomes in adults. We searched MEDLINE and Embase through 2025 for studies examining nutritional modification of associations between air pollution and health outcomes related to blood pressure, type 2 diabetes (T2D), lipid and hormone metabolism, or cognitive function. Twenty-two studies were included: blood pressure (n=9), T2D (n=8), lipid and hormone markers (n=3), and cognitive outcomes (n=4). Study designs included cross-sectional analyses, prospective cohorts, and randomized controlled trials (RCTs). Higher dietary quality and adequate nutrient intake appeared to attenuate associations between air pollution and adverse health outcomes, while pro-inflammatory dietary patterns amplified these associations. Anti-inflammatory dietary patterns [Dietary Approaches to Stop Hypertension (DASH) , Mediterranean, Mediterranean-DASH intervention for neurodegenerative delay (MIND)] and antioxidant nutrients (vitamins C and E, omega-3 fatty acids) were consistently associated with lower pollution-related health risks. Pro-inflammatory diets and sugar-sweetened beverages amplified these risks. Potential mechanistic pathways include oxidative stress, systemic inflammation, vascular function, lipid metabolism, and homocysteine regulation. Dietary quality may modify individual susceptibility to air pollution-related health effects. RCTs with individual-level exposure monitoring and mechanistic assessments are needed to establish causal evidence and inform dietary recommendations for high-pollution populations."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43109527/",
+   "doi": "https://doi.org/10.3349/ymj.2026.0075",
+   "data": "2026-11-30T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-12-01T12:03:16.108779+00:00"
   },
   {
    "id": "rss-https-www-sciencedaily-com-releases-2026-11-261127203635-htm",
@@ -7999,7 +8654,7 @@
    "titulo": "Cancer risk with glucagon-like peptide-1 receptor agonists: An umbrella review of meta-analyses",
    "revista": "Cancer Epidemiol",
    "autores": "Petrelli F, Meregalli G, Berzi D et al.",
-   "tipo_estudo": "Meta-análise",
+   "tipo_estudo": "Revisão sistemática",
    "destaque": "Randomised evidence shows no evidence of a material increase in overall or site-specific cancer risk over currently observed trial durations (median about 70 weeks, maximum about 5 years), and cancer concerns alone do not justify withholding indicated GLP-1RA treatment. Small, rare, long-latency, dose-specific, or agent-specific effects cannot be excluded, and the evidence cannot address exposure beyond approximately five years, well short of the 8-10 years generally required to evaluate cancer incidence. Observational protective associations should not support causal or cancer-prevention claims.",
    "resumo": [
     {
@@ -8346,6 +9001,29 @@
     "obesidade"
    ],
    "visto_em": "2026-11-24T10:52:57.744452+00:00"
+  },
+  {
+   "id": "pmid-43064137",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "SLC15A3 contributes to diabetic encephalopathy through enhancing mitochondrial lipoperoxidation-mediated microglial activation",
+   "revista": "Exp Cell Res",
+   "autores": "Zhang B, Liu S, Li J et al.",
+   "tipo_estudo": "",
+   "destaque": "Collectively, this study demonstrates that SLC15A3 facilitated mitochondrial lipid peroxidation and mitophagy dysregulation via a NOD2-dependent JNK/DRP1 pathway, thereby accelerating BBB injury and DE progression. SLC15A3 represents a potential therapeutic target for diabetic cognitive complications.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Diabetic encephalopathy (DE) is a common central nervous system complication of diabetes, characterized by cognitive decline and neuroinflammation. Mitochondrial dysfunction is closely implicated in DE pathogenesis, yet the underlying mechanisms remain poorly understood. Here, by intersecting published diabetes-associated microglial genes with mitophagy-related genes, we identified SLC15A3, which was highly expressed in microglia. SLC15A3 overexpression induced microglial activation, oxidative stress, and neuroinflammation, manifested by increased IBA-1 expression, enhanced migration, elevated ROS and MDA levels, and upregulated pro-inflammatory cytokines. Conversely, SLC15A3 knockdown effectively reversed high glucose (HG)-induced microglial oxidative stress and inflammatory activation. Mechanistically, Nucleotide-binding Oligomerization Domain-containing protein 2 (NOD2) was identified as a candidate interacting protein of SLC15A3. SLC15A3 upregulated NOD2 expression to activate the downstream JNK/DRP1 signaling axis, thereby aggravating mitochondrial lipid peroxidation, reducing mitochondrial membrane potential, and triggering aberrant PINK1/Parkin-dependent mitophagy dysregulation. Notably, JNK knockdown significantly rescued SLC15A3-induced mitochondrial dysfunction. Importantly, this SLC15A3-NOD2 regulatory axis was further validated in primary murine microglia. In a microglia-endothelial co-culture blood-brain barrier (BBB) model, SLC15A3 silencing alleviated HG-evoked BBB permeability damage and restored the expression of tight junction proteins. In vivo hippocampal knockdown of SLC15A3 or NOD2 mitigated BBB disruption, reduced neuronal apoptosis, and partially attenuated cognitive deficits in DE mice. Collectively, this study demonstrates that SLC15A3 facilitated mitochondrial lipid peroxidation and mitophagy dysregulation via a NOD2-dependent JNK/DRP1 pathway, thereby accelerating BBB injury and DE progression. SLC15A3 represents a potential therapeutic target for diabetic cognitive complications."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43064137/",
+   "doi": "https://doi.org/10.1016/j.yexcr.2026.115237",
+   "data": "2026-11-20T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-12-01T12:03:16.108779+00:00"
   },
   {
    "id": "rss-https-www-sciencedaily-com-releases-2026-11-261118073918-htm",
@@ -11137,6 +11815,29 @@
     "estresse"
    ],
    "visto_em": "2026-11-28T10:46:39.916799+00:00"
+  },
+  {
+   "id": "pmid-43044751",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Macelignan attenuates LPS-induced hippocampal memory impairment by suppressing HMGB1/TLR4/NLRP3-mediated microglial pyroptosis",
+   "revista": "Eur J Pharmacol",
+   "autores": "Li S, Qiu X, Chu X et al.",
+   "tipo_estudo": "",
+   "destaque": "Macelignan attenuated hippocampal pyroptosis and neuronal damage, and behavioral tests revealed improved hippocampal-dependent memory. Collectively, these findings suggest that macelignan alleviates neuroinflammation and cognitive impairment likely by suppressing the HMGB1/NLRP3 axis to inhibit microglial pyroptosis, offering a potential mechanism for its neuroprotective action.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Neuroinflammation is a pivotal pathological process in neurological disorders. Microglial pyroptosis, a lytic and inflammatory form of programmed cell death, critically exacerbates neuroinflammation and causes neuronal damage. Macelignan has neuroprotective properties, but its mechanism in regulating microglial pyroptosis remains unclear. This study investigated whether macelignan protects against neuroinflammation by inhibiting microglial pyroptosis via high mobility group box 1 (HMGB1). In vitro, lipopolysaccharide (LPS)-stimulated BV2 microglial cells were treated with macelignan alone or combined with glycyrrhizin (an HMGB1 inhibitor) or disulfiram (a pyroptosis inhibitor). Macelignan suppressed M1 polarization and inflammatory cytokine release, as assessed by CCK-8, ELISA, and morphological analysis. Molecular docking predicted a potential interaction between macelignan and HMGB1. Western blot and immunofluorescence showed that macelignan downregulated HMGB1/TLR4/NLRP3 signaling, inhibited NLRP3 inflammasome activation, caspase-1 cleavage, and GSDMD-mediated pyroptosis, phenocopying glycyrrhizin. In a microglia-neuron co-culture model, conditioned medium from macelignan-treated BV2 cells reduced apoptosis in hippocampal HT22 neurons. In vivo, LPS-injected C57BL/6 mice were treated with low- or high-dose macelignan or glycyrrhizin (positive control). Macelignan attenuated hippocampal pyroptosis and neuronal damage, and behavioral tests revealed improved hippocampal-dependent memory. Collectively, these findings suggest that macelignan alleviates neuroinflammation and cognitive impairment likely by suppressing the HMGB1/NLRP3 axis to inhibit microglial pyroptosis, offering a potential mechanism for its neuroprotective action."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43044751/",
+   "doi": "https://doi.org/10.1016/j.ejphar.2026.179584",
+   "data": "2026-11-17T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-12-01T12:03:16.108779+00:00"
   },
   {
    "id": "rss-https-www-sciencedaily-com-releases-2026-11-261116014842-htm",
@@ -21867,150 +22568,6 @@
    ],
    "link": "https://pubmed.ncbi.nlm.nih.gov/42982759/",
    "doi": "https://doi.org/10.1177/08968608261502214",
-   "data": "2026-11-04T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-05T21:02:06.788010+00:00"
-  },
-  {
-   "id": "pmid-42982301",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Bakuchiol mitigates neuronal dysfunction in estrogen deficient chronic unpredictable mild stress rats: insights from in vivo and in-silico studies",
-   "revista": "Eur J Pharmacol",
-   "autores": "Bag S, Bansal S, Chaudhary R et al.",
-   "tipo_estudo": "",
-   "destaque": "Molecular dynamics studies also supported these results via showing stable and energetically favoured interactions of Bakuchiol with BDNF-TrkB and acetylcholinesterase. Our current study shows that Bakuchiol at doses of 20 & 40 mg/kg dose dependently possess the potential to alleviate the neurological disorder in estrogen deficient chronic stress conditions.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Estrogen deficiency in post-menopausal women leads to the development of neurodegenerative disorders. Phytoestrogens are plant-derived compounds that represent novel and safer alternatives to hormone replacement therapy for the treatment of neurological disorders in postmenopausal complications. Bakuchiol is a phytoestrogen exhibiting selective estrogen like effects. The present study aimed to investigate the neuroprotective and antidepressant potential of bakuchiol in ovariectomised rats subjected to chronic unpredictable mild stress (CUMS) exposure. Adult Female Wistar rats were bilaterally ovariectomised (OVX) and subjected to CUMS over a period of four weeks in order to mimic the development of depression and cognitive deficits in menopause. At the end of the study, basic physiological and neurobehavioral parameters, biochemical estimation, and serum corticosterone levels were evaluated. Levels of brain-derived neurotrophic factor (BDNF), Acetylcholinesterase were evaluated and histopathological changes were also studied. In silico Molecular docking studies carried out against proteins TrkB receptor (PDB ID: 4AT5) and Human Acetylcholinesterase (PDB ID: 4EY7). Molecular dynamics studies carried out to study ligand-protein interaction stability. Treatment with bakuchiol and 17-β estradiol (E2) significantly restores the pathological changes towards normal levels. However, the protective effect of bakuchiol was completely abolished when administered in the presence of Fulvestrant in OVX + CUMS groups of rats. The in-silico results further corroborate the observed in vitro results. Bakuchiol showed binding affinities of -6.052 kcal/mol and -5.493 kcal/mol toward BDNF-TrkB and AChE, respectively showing its neurotrophic and antidepressant effects. Molecular dynamics studies also supported these results via showing stable and energetically favoured interactions of Bakuchiol with BDNF-TrkB and acetylcholinesterase. Our current study shows that Bakuchiol at doses of 20 & 40 mg/kg dose dependently possess the potential to alleviate the neurological disorder in estrogen deficient chronic stress conditions."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42982301/",
-   "doi": "https://doi.org/10.1016/j.ejphar.2026.179507",
-   "data": "2026-11-04T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-05T21:02:06.788010+00:00"
-  },
-  {
-   "id": "pmid-42981756",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Exposure, constraint, and repair: How child abuse pediatrics fellows navigate strain and restore purpose",
-   "revista": "Child Abuse Negl",
-   "autores": "Benavides JL, Parmenter S, Nurre OM et al.",
-   "tipo_estudo": "",
-   "destaque": "Fellows linked strain and restoration to exposure, supervision, and opportunities for recovery. Their accounts identify workload organization and supervisory support as areas for evaluation alongside individual coping.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "Child Abuse Pediatrics (CAP) fellows train in a subspecialty marked by repeated exposure to child maltreatment and high-stakes clinical and legal demands."
-    },
-    {
-     "rotulo": "Objective",
-     "texto": "This qualitative study examined how CAP fellows describe and make meaning of emotional strain and restorative experiences during training."
-    },
-    {
-     "rotulo": "Participants And Setting",
-     "texto": "Participants were 13 fellows enrolled in U.S. CAP fellowship programs, all practicing in urban settings."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "Semi-structured interviews were conducted via Zoom between May and August 2024 and analyzed using reflexive thematic analysis. Vicarious resilience sensitized the analysis to restorative experiences; the job demands-resources model informed interpretation after themes were constructed."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Three themes were constructed. Carrying What Cannot Be Left Behind described secondary traumatic stress as an accumulating presence that affected relationships and prompted protective silence. Procedural Continuity, Eroding Presence captured accounts of emotional numbing, constrained agency, and cumulative exposure that strained emotional presence even as fellows described continuing clinical tasks. When the Work Gives Back described how children's recovery, family recognition, and perceived accountability renewed meaning."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "Fellows linked strain and restoration to exposure, supervision, and opportunities for recovery. Their accounts identify workload organization and supervisory support as areas for evaluation alongside individual coping."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42981756/",
-   "doi": "https://doi.org/10.1016/j.chiabu.2026.108396",
-   "data": "2026-11-04T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-05T21:02:06.788010+00:00"
-  },
-  {
-   "id": "pmid-42981703",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Beyond diagnostics: a scoping review of generative artificial intelligence for clinical documentation and client communication in veterinary practice",
-   "revista": "J Am Vet Med Assoc",
-   "autores": "Bava R, Ruga S, Palma E et al.",
-   "tipo_estudo": "",
-   "destaque": "GenAI demonstrates substantial technical promise for automating veterinary documentation and client communication tasks, yet the evidence base is characterized by a pronounced validation gap: operational and human-centric outcomes remain virtually unquantified.",
-   "resumo": [
-    {
-     "rotulo": "Objective",
-     "texto": "To systematically map the current landscape of generative AI (GenAI) and large language model applications for clinical documentation and client communication in veterinary medicine, critically appraise validation depth, and identify barriers to real-world adoption."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "Following Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for scoping reviews guidelines, PubMed, Scopus, CAB Abstracts, and IEEE Xplore were searched for original research published between January 2020 and June 2026. Two reviewers independently screened records and extracted data using a 4-dimensional validation matrix (technical accuracy, clinical quality and safety, operational impact, and human-centric impact). Synthesis was conceptually grounded in the job demands-resources model."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "10 studies met the inclusion criteria: 6 addressed clinical documentation (automated clinical coding, information extraction, and generation of subjective, objective, assessment, and plan [ie, SOAP] notes), and 4 addressed client communication (veterinary triage and automated query responses). While technical accuracy was frequently assessed, operational impact was evaluated in only 1 study, and no study employed validated psychometric instruments to measure burnout. Key barriers included clinical hallucinations, data privacy concerns, poor interoperability with practice information management systems, and absence of veterinary-specific fine-tuning."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "GenAI demonstrates substantial technical promise for automating veterinary documentation and client communication tasks, yet the evidence base is characterized by a pronounced validation gap: operational and human-centric outcomes remain virtually unquantified."
-    },
-    {
-     "rotulo": "Clinical Relevance",
-     "texto": "Until rigorous evidence emerges, veterinarians should approach commercially available AI tools with cautious optimism. Future research must prioritize pragmatic, multicenter prospective trials employing multidimensional validation frameworks to generate evidence supporting safe clinical deployment."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42981703/",
-   "doi": "https://doi.org/10.2460/javma.26.08.0633",
-   "data": "2026-11-04T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-05T21:02:06.788010+00:00"
-  },
-  {
-   "id": "pmid-42981137",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Impact of Ambient Scribes on Primary Care Communication Pathways: Qualitative Observation and Interview Study",
-   "revista": "JMIR Med Inform",
-   "autores": "Huang N, Jelich K, Truong K et al.",
-   "tipo_estudo": "",
-   "destaque": "Integrating ambient scribes introduces a triadic interactional dynamic into traditionally dyadic patient consultations. Clinicians must continuously navigate the boundaries between patient-facing empathy and scribe-facing precision, deciding when to articulate clinical reasoning aloud and when to exercise verbal discretion regarding sensitive disclosures. While ambient scribes effectively reduce in-encounter computer screen time, they do not eliminate documentation overhead-they redistribute it from real-time typing to postencounter cognitive recall and verbal note curation. To prevent delayed cognitive fatigue from postencounter error verification, we suggest that future ambient scribes should move beyond passive transcription to incorporate interactive recall scaffolding and context-aware error prevention.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "The administrative burden of manual documentation has been a primary driver of physician burnout and a barrier to patient-centered care. Ambient scribes have emerged as a promising solution that uses passive audio capture and natural language processing to automate clinical note-taking. While their impact on clinical efficiency is frequently studied, there is a lack of research on how these tools have impacted interpersonal communication during clinical encounters."
-    },
-    {
-     "rotulo": "Objective",
-     "texto": "This study investigates the communication pathways and interactional shifts that occur when ambient scribes are integrated into primary care, with a focus on how physicians adapt their behavior to accommodate an ambient digital listener."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "We conducted a qualitative study with 17 licensed family practice physicians in the Greater Toronto Area who use ambient scribes in their daily practice. Data collection included observations from in-person clinical shadowing (n=5) and think-aloud walk-throughs (n=12), each followed by semistructured interviews; reported findings are predominantly drawn from interview data. We analyzed the combined dataset using iterative thematic analysis and open coding to identify affordances and constraints along 3 communication pathways: physician-to-patient, physician-to-patient-and-scribe, and physician-to-note."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Along the physician-to-patient pathway, participants reported that ambient scribes increased their capacity to demonstrate active listening, with some reporting greater attentiveness to nonverbal cues, yet introducing the technology to patients to obtain consent consumed limited consultation time, particularly when addressing sensitive health concerns. Along the physician-to-patient-and-scribe pathway, participants appreciated how ambient scribes acted as a forcing function for physicians to verbalize their clinical reasoning to enhance patient comprehension, as well as their scribes' ability to follow and organize nonlinear conversations. However, they reported that scribes frequently omitted implicit information (eg, deictic gestures) or created unintended documentation artifacts (eg, casual remarks about family members) that required post hoc corrections. Along the physician-to-note pathway, participants reported that scribes optimized their note-taking workflows and enabled note manipulation via spoken words for some physicians but recalling patient information to fix transcription errors and support patient follow-ups proved challenging."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "Integrating ambient scribes introduces a triadic interactional dynamic into traditionally dyadic patient consultations. Clinicians must continuously navigate the boundaries between patient-facing empathy and scribe-facing precision, deciding when to articulate clinical reasoning aloud and when to exercise verbal discretion regarding sensitive disclosures. While ambient scribes effectively reduce in-encounter computer screen time, they do not eliminate documentation overhead-they redistribute it from real-time typing to postencounter cognitive recall and verbal note curation. To prevent delayed cognitive fatigue from postencounter error verification, we suggest that future ambient scribes should move beyond passive transcription to incorporate interactive recall scaffolding and context-aware error prevention."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42981137/",
-   "doi": "https://doi.org/10.2196/104647",
    "data": "2026-11-04T00:00:00+00:00",
    "temas": [
     "estresse"
