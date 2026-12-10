@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-09T11:37:22.850192+00:00",
+ "atualizado_em": "2026-12-10T11:38:18.973150+00:00",
  "titulo": "Feed Científico Cabeça de Dona",
  "subtitulo": "Ciência nova, todo dia, sobre o que move a sua saúde",
  "temas": [
@@ -30,6 +30,289 @@
   }
  ],
  "artigos": [
+  {
+   "id": "pmid-43162110",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "The continuing debate about protein requirements for skeletal muscle health in older adults",
+   "revista": "Curr Opin Clin Nutr Metab Care",
+   "autores": "Ladouceur R, Tinline-Goodfellow CT, Lim C et al.",
+   "tipo_estudo": "",
+   "destaque": "Older adults should aim to exceed the current RDA (~1.2 to 1.6 g/kg per day), prioritizing high-quality sources. Age-stratified, activity-stratified, and frailty-status-stratified trials, with functional endpoints, are needed to define requirements in clinical populations and during pharmacological weight loss.",
+   "resumo": [
+    {
+     "rotulo": "Purpose Of Review",
+     "texto": "Sarcopenia widens the gap between lifespan and healthspan, and dietary protein is a key modifiable countermeasure. Whether older adults require more protein than current recommendations remains debated. We examine recent evidence on protein quantity, source, timing, and requirements in older adults."
+    },
+    {
+     "rotulo": "Recent Findings",
+     "texto": "Amino acid oxidation and whole-body protein balance studies suggest older adults, especially those with sarcopenia, need more protein than the current recommended dietary allowance (RDA): 0.8 g/kg per day. Anabolism depends on the specific protein source (e.g. pea or corn vs. collagen) rather than whether it is animal-based or plant-based; however, plant-based diets often reduce both protein quantity and quality. Total daily intake, rather than distribution, is the primary determinant of protein balance, although an even distribution may help older adults with reduced appetites consume adequate protein at each meal. Current evidence is weakest where requirements likely matter most: the oldest old, highly active older adults, those with illness or frailty, and users of incretin-based therapies."
+    },
+    {
+     "rotulo": "Summary",
+     "texto": "Older adults should aim to exceed the current RDA (~1.2 to 1.6 g/kg per day), prioritizing high-quality sources. Age-stratified, activity-stratified, and frailty-status-stratified trials, with functional endpoints, are needed to define requirements in clinical populations and during pharmacological weight loss."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43162110/",
+   "doi": "https://doi.org/10.1097/MCO.0000000000001287",
+   "data": "2026-12-10T00:00:00+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
+  },
+  {
+   "id": "pmid-43161506",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Caregiver's burden and quality of life in mitochondrial disease: A national survey in China",
+   "revista": "Eur J Pediatr",
+   "autores": "Xu C, Zhao D, Li T et al.",
+   "tipo_estudo": "",
+   "destaque": "Caregivers of patients with MDs in China experience substantial burden and impaired QoL. Disease-related care needs, household income, and caregiver resources are key associated factors, highlighting the need for targeted clinical, financial, and social support.",
+   "resumo": [
+    {
+     "rotulo": "Unlabelled",
+     "texto": "Mitochondrial diseases (MDs) are chronic, progressive disorders that impose substantial physical, psychological and caregiving burden. Evidence on caregiver burden and quality of life (QoL) in China remains limited. This study assessed caregiver burden and QoL among caregivers of patients with MDs and identified associated factors to inform targeted support strategies. This nationwide, multicentre, cross-sectional study recruited included genetically confirmed patients with MDs diagnosed between January 2012 and January 2026 and their primary caregivers. Caregivers completed an online questionnaire in March-April 2026. Caregiver burden and QoL were assessed using the Zarit Burden Interview (ZBI) and Assessment of Quality of Life 8-Dimension (AQoL-8D), respectively. Associated factors were examined using univariate and multivariable analyses. Overall, 403 patients-caregiver pairs were included. The mean patient age was 9.33 ± 5.77 years. The mean ZBI score was 50.40 ± 19.92, and 67.5% of caregivers had moderate-to-severe or severe burden. The mean AQoL-8D utility value was 0.494 ± 0.214, significantly below the normative value of 0.799 ± 0.185 (P < 0.0001). Annual hospital admissions, feeding methods, annual family income, and caregiver work status were independently associated with caregiver burden. Educational level, annual family income, caregiver work status, and number of caregivers were independently associated with QoL."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "Caregivers of patients with MDs in China experience substantial burden and impaired QoL. Disease-related care needs, household income, and caregiver resources are key associated factors, highlighting the need for targeted clinical, financial, and social support."
+    },
+    {
+     "rotulo": "What Is Known",
+     "texto": "• Mitochondrial diseases (MDs) are severe chronic progressive disorders associated with heavy family care burden. • Caregivers of patients with rare diseases commonly suffer impaired quality of life (QoL). Data on caregiver burden among MD families are limited, especially from China."
+    },
+    {
+     "rotulo": "What Is New",
+     "texto": "• This first nationwide multicenter survey in China revealed substantial burden and poor QoL among 403 caregivers of genetically confirmed MD patients. • Higher hospital admission frequency, assisted feeding, low family income and caregiver work cessation were key risk factors for increased burden. • Caregiver educational level was an independent protective factor for caregiver QoL; shared family care could alleviate care pressure."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43161506/",
+   "doi": "https://doi.org/10.1007/s00431-026-07729-1",
+   "data": "2026-12-10T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
+  },
+  {
+   "id": "pmid-43161565",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Predictive Factors for the Effectiveness of Intramuscular Injections With Botulinum Toxin A for Chronic Orofacial Myalgia-An Exploratory Study",
+   "revista": "J Oral Rehabil",
+   "autores": "Lennartsson C, Saghafi E, Malekzadeh BÖ et al.",
+   "tipo_estudo": "",
+   "destaque": "Among the potentially predictive baseline factors included were validated psychosocial screening questions, as well as unvalidated self-reported symptoms of psychological distress, such as feeling down, depressed, post-traumatic stress, or clinical burnout. Patients with self-reported psychological distress seemed more likely to experience pain reduction when treated with BTX-A, although this finding should be interpreted with caution given the exploratory nature of the study.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Previous studies have examined predictive factors for treatment outcomes across different diagnoses of temporomandibular disorders (TMDs) and treatment modalities. However, studies have yet to explore factors associated with treatment outcomes following injections with botulinum toxin A (BTX-A)."
+    },
+    {
+     "rotulo": "Objective",
+     "texto": "This secondary exploratory analysis of a previously conducted randomised controlled trial (RCT) evaluated possible baseline predictors of pain improvement in patients with chronic orofacial myalgia who received injections with BTX-A."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "Thirty-six patients were randomly allocated to receive BTX-A in a double-blind RCT. Twenty-six baseline factors were analysed to identify characteristics that could potentially predict treatment outcome. Associations between possible predictors and percentage improvement in pain on a visual analogue scale at four months were examined using uni- and multivariable linear regression analyses with forward selection."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Self-reported psychological distress was the only variable associated with greater pain improvement in the multivariable regression analysis (β = 41.7, 95% CI 16.9-66.5, p = 0.002)."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "Among the potentially predictive baseline factors included were validated psychosocial screening questions, as well as unvalidated self-reported symptoms of psychological distress, such as feeling down, depressed, post-traumatic stress, or clinical burnout. Patients with self-reported psychological distress seemed more likely to experience pain reduction when treated with BTX-A, although this finding should be interpreted with caution given the exploratory nature of the study."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43161565/",
+   "doi": "https://doi.org/10.1111/joor.70403",
+   "data": "2026-12-10T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
+  },
+  {
+   "id": "pmid-43161682",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Emerging therapies for synaptic dysfunction in Alzheimer's disease: clinical trials, biomarkers, agents in nonclinical development",
+   "revista": "Transl Neurodegener",
+   "autores": "Ortiz AA, Mugosa MN, Omidiji LO et al.",
+   "tipo_estudo": "Revisão",
+   "destaque": "Synapse-targeting therapies have a variety of mechanisms addressing intrasynaptic, presynaptic, and postsynaptic physiology. Rational drug development for synaptic plasticity agents demonstrates the critical role of mechanistic understanding, biomarkers, and clinical evaluation in advancing next-generation treatments.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Alzheimer's disease (AD) is increasingly viewed as a synaptopathy, with early and progressive synaptic dysfunction driving cognitive decline. This structured narrative review examines investigational approaches aimed at preserving or restoring synaptic structure and function, integrating nonclinical findings from animal models with clinical trial data. Agents are identified as having synaptic plasticity targets based on The Common Alzheimer's Disease Research Ontology (CADRO) framework. Synaptic-focused agents are classified as direct synaptic modulators or indirect modulators. Mechanisms underlying the synaptic effects were derived from nonclinical behavioral assays, electrophysiology studies, molecular biomarker measures (from blood or cerebrospinal fluid), and imaging studies. Biomarkers such as SNAP-25, GAP-43, and neurogranin are useful in monitoring synaptic function and tracking therapeutic effects. Synapse-targeting therapies have a variety of mechanisms addressing intrasynaptic, presynaptic, and postsynaptic physiology. Rational drug development for synaptic plasticity agents demonstrates the critical role of mechanistic understanding, biomarkers, and clinical evaluation in advancing next-generation treatments."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43161682/",
+   "doi": "https://doi.org/10.1186/s40035-026-00599-5",
+   "data": "2026-12-10T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
+  },
+  {
+   "id": "pmid-43162272",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Accelerated intermittent theta-burst stimulation of the cerebellum and dorsolateral prefrontal cortex reduces suicidal ideation in adolescents with bipolar depression: a randomized clinical trial",
+   "revista": "J Child Psychol Psychiatry",
+   "autores": "Zhong S, Huang D, Zhang Y et al.",
+   "tipo_estudo": "",
+   "destaque": "The study indicates that the antisuicidal and antidepressant effects of aiTBS, when combined with stimulation of the cerebellum and DLPFC, are superior to those achieved with DLPFC stimulation alone in adolescents with BD. The cerebellum may serve as an optimal target for aiTBS to rapidly alleviate suicidal ideation in adolescent BD patients experiencing such ideation.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Accelerated intermittent theta-burst stimulation (aiTBS) has gained prominence as a focal point of research for suicide treatment. This study examines whether combining aiTBS on the dorsolateral prefrontal cortex (DLPFC) and cerebellum offers greater antisuicidal therapeutic effects than stimulating only the left DLPFC in adolescents with bipolar disorder (BD)."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "A randomized controlled trial was conducted with 60 adolescents with BD (50 females and 10 males, 16.67% male), who were randomly assigned to two groups. The active group received 4 days of aiTBS targeting the left DLPFC and cerebellum, while the sham group underwent aiTBS targeting the left DLPFC and sham stimulation on the cerebellum. Suicidal ideation severity was assessed using the Beck Scale for Suicidal Ideation (SSI-Beck) and the Columbia-Suicide Severity Rating Scale (C-SSRS). Depression severity was assessed with the Montgomery-Asberg Depression Rating Scale (MADRS). A linear mixed-effects model with a random participant intercept was used."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "The findings indicated a notable interaction effect between the treatment group and time on SSI-Beck scores. Following the 4-day aiTBS treatment, both the active and sham groups exhibited a marked reduction in suicide scores, with the active group experiencing a significantly greater decrease. Furthermore, the active group demonstrated higher response and remission rates in SSI-Beck scores than the sham group following the 4-day aiTBS intervention. An interaction effect between the treatment group and time was noted, showing a significantly greater reduction in MADRS scores for the active group compared to the sham group."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "The study indicates that the antisuicidal and antidepressant effects of aiTBS, when combined with stimulation of the cerebellum and DLPFC, are superior to those achieved with DLPFC stimulation alone in adolescents with BD. The cerebellum may serve as an optimal target for aiTBS to rapidly alleviate suicidal ideation in adolescent BD patients experiencing such ideation."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43162272/",
+   "doi": "https://doi.org/10.1111/jcpp.70279",
+   "data": "2026-12-10T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
+  },
+  {
+   "id": "pmid-43161974",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "The effects of outdoor versus indoor aerobic exercise on executive functions in older adults with mild cognitive impairment: A proof-of-concept randomized controlled trial",
+   "revista": "J Gerontol A Biol Sci Med Sci",
+   "autores": "Noseworthy M, Wei N, Grant S et al.",
+   "tipo_estudo": "",
+   "destaque": "Aerobic exercise performed outdoors in nature, compared with indoor aerobic exercise, may benefit specific executive functions among older adults with MCI. More research is needed to verify and extend these findings.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "It is unknown whether the physical environment moderates the cognitive benefits of aerobic exercise. We compared the effect of aerobic exercise performed outdoors in nature (i.e., green exercise) versus indoors on executive functions among older adults with mild cognitive impairment (MCI)."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "This was a two-arm, parallel, single-blinded, 12-week proof-of-concept randomized controlled trial. Seventy-two community-dwelling adults aged 65-80 years with MCI were randomized to either group-based outdoor forest walking (n = 35) or group-based indoor treadmill walking and stationary cycling (n = 37). The primary outcome was working memory. Secondary outcomes were set shifting, response inhibition, functional capacity, self-reported physical activity, and exercise enjoyment."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "At 12 weeks, compared with the indoor group, the outdoor group did not improve working memory, but improved both set shifting (estimated mean difference in T-scores: 7.06; 95% CI: [1.77, 12.3]; p = 0.01) and response inhibition (estimated mean difference in T-scores: 4.25; 95% CI: [0.58, 7.93]; p = 0.02). Compared with the indoor group, participants of the outdoor program also increased self-reported physical activity (estimated mean difference: 30.3; 95% CI: [9.94, 50.7], p = 0.004) and reported higher exercise enjoyment (estimated mean difference: 1.30; 95% CI: [0.89, 1.72]; p < 0.001). Changes in functional capacity did not differ between groups (estimated mean difference: 18.8 m; 95% CI: -8.41, 46.0], p = 0.17)."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "Aerobic exercise performed outdoors in nature, compared with indoor aerobic exercise, may benefit specific executive functions among older adults with MCI. More research is needed to verify and extend these findings."
+    },
+    {
+     "rotulo": "Clinical Trial Registration",
+     "texto": "The trial was registered with ClinicalTrials.gov (NCT05036304) on September 1, 2021."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43161974/",
+   "doi": "https://doi.org/10.1093/gerona/glag276",
+   "data": "2026-12-10T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
+  },
+  {
+   "id": "pmid-43161840",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Adult learners' perceptions of the shift from rote learning to reflective learning in a master's program in midwifery",
+   "revista": "BMC Med Educ",
+   "autores": "Pappu NI, Byrskog U, Erlandsson K et al.",
+   "tipo_estudo": "",
+   "destaque": "The findings demonstrate that the master's programme enhanced a shift from rote to reflective learning practices among Bangladeshi midwifery educators. These outcomes underscore the importance of linking adult learning with broader societal efforts to promote quality in education.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Exploring how adult learners internalise innovative pedagogical approaches provides insights that can support evidence-based educational reform and strengthen midwifery leadership, professional identity, and gender equity. This study explored how adult learners perceive a shift from rote learning to reflective learning perspective through their participation in a master's programme in midwifery."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "Semi-Structured interviews were analysed with content analysis."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "The study identified one overarching category, 'Think Outside the Box', comprising four sub-categories: challenging assumptions, reframing a problem, exploring multiple perspectives, trying things that might fail, and, illustrating a shift from rote-based learning to active, reflective, and autonomous engagement among midwifery educators, facilitated by their participation in a MSc program supporting adult learning."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "The findings demonstrate that the master's programme enhanced a shift from rote to reflective learning practices among Bangladeshi midwifery educators. These outcomes underscore the importance of linking adult learning with broader societal efforts to promote quality in education."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43161840/",
+   "doi": "https://doi.org/10.1186/s12909-026-10975-4",
+   "data": "2026-12-10T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
+  },
+  {
+   "id": "pmid-43161438",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Accelerated post-hypertension cognitive decline in middle-aged and older Chinese adults: evidence from the CHARLS",
+   "revista": "Hypertens Res",
+   "autores": "Pan G, Teng J, Pan X et al.",
+   "tipo_estudo": "",
+   "destaque": "In conclusion, hypertension is associated with accelerated cognitive decline among middle-aged and older Chinese adults, with potential heterogeneity across subgroups. These exploratory findings may help inform future studies of hypertension management and cognitive impairment prevention strategies in China, although further confirmatory studies are needed.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Hypertension is a well-established risk factor for cognitive decline; however, its specific impact on longitudinal cognitive trajectories in middle-aged and older Chinese adults remains unclear. This prospective longitudinal cohort study utilized data from the China Health and Retirement Longitudinal Study (CHARLS). Participants free of hypertension at baseline were followed to observe cognitive changes before and after hypertension onset. Among 7,703 participants (mean age 56.8 ± 8.6 years; 48.0% male), 2,483 developed incident hypertension during follow-up. Linear mixed-effects models were employed to assess temporal trends in cognitive performance. Following hypertension onset, cognitive decline accelerated, particularly in global cognition (-0.016 SD/year; p = 0.021) and attention/calculation (-0.026 SD/year; p < 0.001). Subgroup analyses suggested that post‑hypertension cognitive decline may be more pronounced among individuals diagnosed at ages 55-64 years, males, urban residents, those with higher education, and current smokers, although these findings are exploratory and should be interpreted with caution. In conclusion, hypertension is associated with accelerated cognitive decline among middle-aged and older Chinese adults, with potential heterogeneity across subgroups. These exploratory findings may help inform future studies of hypertension management and cognitive impairment prevention strategies in China, although further confirmatory studies are needed."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43161438/",
+   "doi": "https://doi.org/10.1038/s41440-026-02895-z",
+   "data": "2026-12-10T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
+  },
+  {
+   "id": "pmid-43161428",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Angiotensin II-induced hypertension induces innate immune memory and promotes atherosclerosis progression",
+   "revista": "Nat Cardiovasc Res",
+   "autores": "Dungan MM, Hope E, Bracken RC et al.",
+   "tipo_estudo": "",
+   "destaque": "This inflammatory program was not prevented by angiotensin receptor blockade but was abrogated by genetic deletion or antibody-mediated inhibition of dectin-1. These findings identify dectin-1 as a noncanonical mediator of Ang II-induced trained immunity and establish a blood-pressure-independent mechanism linking hypertension to persistent myeloid activation and long-term ASCVD risk.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Hypertension confers substantial residual risk of atherosclerotic cardiovascular disease (ASCVD) even after blood pressure is controlled, suggesting that hypertensive signaling leaves a persistent pathogenic program. Here we show that angiotensin II (Ang II) induces trained immunity in hematopoietic progenitors, generating monocyte progeny with enhanced inflammatory cytokine production and metabolic rewiring. Bone marrow from Ang II-treated mice accelerated atherosclerosis after transplantation into Ldlr-/- recipients, despite the absence of continued Ang II exposure, demonstrating durable and transferable reprogramming of the hematopoietic system. Monocytes from recipient mice retained transcriptional features of innate immune memory for up to 14 weeks. This inflammatory program was not prevented by angiotensin receptor blockade but was abrogated by genetic deletion or antibody-mediated inhibition of dectin-1. These findings identify dectin-1 as a noncanonical mediator of Ang II-induced trained immunity and establish a blood-pressure-independent mechanism linking hypertension to persistent myeloid activation and long-term ASCVD risk."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43161428/",
+   "doi": "https://doi.org/10.1038/s44161-026-00915-2",
+   "data": "2026-12-10T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
+  },
   {
    "id": "pmid-43155406",
    "fonte": "PubMed",
@@ -494,6 +777,535 @@
     "cognicao"
    ],
    "visto_em": "2026-12-09T11:37:22.850192+00:00"
+  },
+  {
+   "id": "pmid-43161052",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Effects of laparoscopic sleeve gastrectomy on metabolic dysfunction-associated steatotic liver disease and associated laboratory parameters",
+   "revista": "Can J Surg",
+   "autores": "Lester KK, Gregory DM, Midodzi WK et al.",
+   "tipo_estudo": "",
+   "destaque": "Laparoscopic sleeve gastrectomy resulted in significant weight loss and improvements in laboratory parameters associated with MASLD, but only 40% of patients had improvement or resolution of MASLD. The condition is underdiagnosed and requires greater awareness among health professionals, patient education, and proactive management.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Metabolic dysfunction-associated steatotic liver disease (MASLD) is the most common liver disease globally, affecting 50% to 90% of people with obesity. We sought to evaluate laboratory parameters associated with MASLD before and after laparoscopic sleeve gastrectomy and assess MASLD prevalence and changes using the fatty liver index."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "From May 2011 to May 2014, we prospectively enrolled patients undergoing laparoscopic sleeve gastrectomy in the cohort study. We collected results from laboratory tests before surgery and 6, 12, 18, and 24 months after surgery. We measured risk of cardiovascular disease (CVD) using the Framingham Risk Score. The fatty liver index was calculated at all time points."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "We included 201 patients. Pre-surgery data were available for 144 to 201 patients, and follow-up data were available for 83.6%, 73.1%, 59.7%, and 46.8% of patients at 6, 12, 18, and 24 months, respectively. Patients were predominantly female (81.6%) with an average body mass index of 48.8 (standard deviation [SD] 6.8) and age of 44 (SD 9.6) years. Percent excess weight loss was 53.1% and 52.6% at 12 and 24 months, respectively. Laboratory parameters (alkaline phosphatase, alanine aminotransferase, glycated hemoglobin, fasting glucose, γ-glutamyltransferase, triglycerides, and high-density lipoprotein cholesterol) showed significant improvements at 24 months after surgery (p < 0.05), and CVD risk improved. Using the fatty liver index, 100% of patients had MASLD before surgery, while 60% had MASLD 18 months after surgery (p = 0.003)."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "Laparoscopic sleeve gastrectomy resulted in significant weight loss and improvements in laboratory parameters associated with MASLD, but only 40% of patients had improvement or resolution of MASLD. The condition is underdiagnosed and requires greater awareness among health professionals, patient education, and proactive management."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43161052/",
+   "doi": "https://doi.org/10.1503/cjs.022625",
+   "data": "2026-12-09T00:00:00+00:00",
+   "temas": [
+    "obesidade"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
+  },
+  {
+   "id": "pmid-43158394",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Methodological quality of systematic reviews on glucagon-like peptide-1 receptor agonists for overweight or obesity management in non-diabetic adults: overview of systematic reviews",
+   "revista": "Arch Endocrinol Metab",
+   "autores": "Albertini LN, Aguiar BDP, Rossi G et al.",
+   "tipo_estudo": "Revisão sistemática",
+   "destaque": "Most included reviews were of critically low methodological quality, with substantial overlap across studies, reducing the reliability of synthesized evidence. Although primary studies indicate clinically meaningful weight loss with GLP-1 RAs, including tirzepatide, interpretation is constrained by methodological weaknesses and limited certainty assessment in existing reviews. High-quality, transparently conducted systematic reviews are needed to better support clinical and policy decision-making.",
+   "resumo": [
+    {
+     "rotulo": "Objective",
+     "texto": "To systematically identify and critically appraise the methodological quality and redundancy of existing systematic reviews on glucagon-like peptide-1 receptor agonists (GLP-1 RAs) in non-diabetic adults, with a secondary synthesis of their reported clinical findings."
+    },
+    {
+     "rotulo": "Materials And Methods",
+     "texto": "We conducted an overview of systematic reviews following Cochrane and PRIOR guidance (PROSPERO CRD42024513756). Searches were performed through May 2025 across major databases. Methodological quality was assessed using AMSTAR-2, and redundancy of primary studies was quantified using the Corrected Covered Area (CCA)."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Fourteen systematic reviews were included; 78.6% were rated as critically low quality. Across reviews, consistent reductions in body weight, BMI, and waist circumference were reported, along with improvements in cardiometabolic outcomes. Gastrointestinal adverse events were common. Primary-study overlap was high (CCA 14.8%), indicating substantial redundancy across reviews."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "Most included reviews were of critically low methodological quality, with substantial overlap across studies, reducing the reliability of synthesized evidence. Although primary studies indicate clinically meaningful weight loss with GLP-1 RAs, including tirzepatide, interpretation is constrained by methodological weaknesses and limited certainty assessment in existing reviews. High-quality, transparently conducted systematic reviews are needed to better support clinical and policy decision-making."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43158394/",
+   "doi": "https://doi.org/10.20945/2359-4292-2026-0143",
+   "data": "2026-12-09T00:00:00+00:00",
+   "temas": [
+    "obesidade",
+    "tirzepatida"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
+  },
+  {
+   "id": "pmid-43158381",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "ECCO Topical Review on Extremes of Body Mass Index in Inflammatory Bowel Disease: Assessment and Management",
+   "revista": "J Crohns Colitis",
+   "autores": "Sarbagili-Shabat C, Verstockt B, Gerasimidis K et al.",
+   "tipo_estudo": "Revisão",
+   "destaque": "Extremes of BMI and altered body composition are prevalent in some people with IBD and may influence disease course, treatment response, surgical outcomes, and quality of life. Assessment beyond BMI alone, with timely nutritional screening, dietitian-led support, and multidisciplinary management, should be integrated into IBD care pathways.",
+   "resumo": [
+    {
+     "rotulo": "Background And Aims",
+     "texto": "Body mass index (BMI) is widely used in clinical practice as a measure of nutrition and body composition, despite its inherent limitations. Inflammatory bowel disease (IBD) has traditionally been associated with being underweight. It is now recognized that extremes of BMI, representing undernutrition, obesity, and sarcopenia (alone or in combination) occur in those living with IBD. This topical review examines how extremes of body mass affect the disease course and treatment of IBD."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "An expert panel was formed by the European Crohn's and Colitis Organisation. Comprehensive literature searches were performed and critically reviewed by four separate work groups that drafted practice positions. Practice positions underwent an e-Delphi process over two rounds of voting and were included in the final manuscript if they reached at least 80% agreement."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "A total of 19 current practice positions were developed, addressing the epidemiology, underlying mechanisms, and management of extremes of BMI in IBD. Topics included the increasing prevalence of overweight and obesity, persistence of undernutrition, limitations of BMI alone, body composition assessment, nutritional screening, dietitian-led nutritional care, lifestyle interventions, and medical and surgical approaches to obesity management in IBD."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "Extremes of BMI and altered body composition are prevalent in some people with IBD and may influence disease course, treatment response, surgical outcomes, and quality of life. Assessment beyond BMI alone, with timely nutritional screening, dietitian-led support, and multidisciplinary management, should be integrated into IBD care pathways."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43158381/",
+   "doi": "https://doi.org/10.1093/ecco-jcc/jjag176",
+   "data": "2026-12-09T00:00:00+00:00",
+   "temas": [
+    "obesidade",
+    "sarcopenia"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
+  },
+  {
+   "id": "pmid-43157860",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Practical aspects of CV risk reduction in obesity",
+   "revista": "Eur Heart J Suppl",
+   "autores": "Blüher M",
+   "tipo_estudo": "",
+   "destaque": "Obesity should be considered a modifiable therapeutic target in CVD prevention. Integrated, multidisciplinary strategies combining lifestyle, cardiometabolic risk-factor optimization, and evidence-based weight-loss therapies are needed to reduce cardiovascular morbidity and mortality.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Obesity is a major risk factor for cardiovascular diseases. Rather than increased fat alone, abdominal visceral fat distribution, adipose tissue dysfunction, inflammation, insulin resistance, and endothelial dysfunction contribute to increased cardiovascular risk in many people living with obesity. Despite the high public attention for obesity, in clinical practice the disease remains under-recognized and undertreated not only in the context of cardiovascular disease (CVD) prevention. This review focuses on practical aspects of assessing and therapeutically addressing cardiovascular risk in patients with obesity, integrating evidence-based interventions into routine cardiovascular practice. Cardiovascular assessment in people with obesity should extend beyond body mass index to include fat distribution, established CVD, hypertension, dyslipidaemia, diabetes, chronic kidney disease, heart failure, atrial fibrillation, sleep apnoea, and metabolic dysfunction-associated steatotic liver disease. Obesity management combines lifestyle intervention with guideline-directed therapies for blood pressure, lipids, and glucose metabolism. Obesity treatment can improve cardiovascular outcomes, including reduced major adverse cardiovascular events as shown for the treatment with semaglutide in adults with overweight or obesity and established CVD even without diabetes. In obesity-related heart failure with preserved ejection fraction, incretin-based therapies improve symptoms, functional capacity, and quality of life, with emerging evidence for reductions in heart failure events. Metabolic surgery remains an effective option for patients with severe obesity. Obesity should be considered a modifiable therapeutic target in CVD prevention. Integrated, multidisciplinary strategies combining lifestyle, cardiometabolic risk-factor optimization, and evidence-based weight-loss therapies are needed to reduce cardiovascular morbidity and mortality."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43157860/",
+   "doi": "https://doi.org/10.1093/eurheartjsupp/suag118",
+   "data": "2026-12-09T00:00:00+00:00",
+   "temas": [
+    "obesidade"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
+  },
+  {
+   "id": "pmid-43157818",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Obesity management strategies: from lifestyle and pharmacotherapy to surgery",
+   "revista": "Eur Heart J Suppl",
+   "autores": "Van Gaal LF, Dirinck EL",
+   "tipo_estudo": "",
+   "destaque": "Despite these advances, long-term success requires integration of pharmacological and procedural therapies with comprehensive lifestyle management. Obesity should be managed as a chronic cardio-metabolic disease requiring sustained, individualized, and multidisciplinary care.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Obesity is a chronic, multifactorial disease and a major driver of cardiovascular disease (CVD) through complex interactions involving excess adiposity, metabolic dysfunction, inflammation, and adverse cardiac remodelling. Effective obesity management is increasingly recognized as a cornerstone of CV prevention and treatment. This review summarizes current evidence on lifestyle interventions, pharmacotherapy, metabolic surgery, and emerging therapies, with a focus on CV outcomes. Lifestyle modification, including dietary intervention, physical activity, behavioural support, and optimization of sleep and other health behaviours, remains the foundation of obesity management. While improvements in cardiometabolic risk factors are consistently observed, substantial and sustained weight loss (>10%) appears necessary to achieve meaningful reductions in CV events. Mediterranean dietary patterns and structured exercise programmes demonstrate favourable effects on CV risk profiles and body composition. Recent advances in incretin-based therapies have transformed obesity treatment. Semaglutide and tirzepatide achieve average weight reductions of ∼15-23%, accompanied by improvements in blood pressure, glycaemia, lipid profiles, and inflammatory markers. Importantly, the SELECT trial demonstrated that semaglutide reduced major adverse CV events by 20% in individuals with overweight or obesity and established CVD with or without diabetes. Emerging evidence also supports beneficial effects on heart failure with preserved ejection fraction and chronic kidney disease. Metabolic surgery remains the most effective intervention for severe obesity, producing durable weight loss and substantial reductions in CV morbidity and mortality. Future therapeutic strategies include oral incretin agents and multi-agonist compounds targeting multiple metabolic pathways, with weight loss approaching that achieved by metabolic surgery. Despite these advances, long-term success requires integration of pharmacological and procedural therapies with comprehensive lifestyle management. Obesity should be managed as a chronic cardio-metabolic disease requiring sustained, individualized, and multidisciplinary care."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43157818/",
+   "doi": "https://doi.org/10.1093/eurheartjsupp/suag090",
+   "data": "2026-12-09T00:00:00+00:00",
+   "temas": [
+    "obesidade",
+    "tirzepatida"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
+  },
+  {
+   "id": "pmid-43160530",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Sarcopenia in South Asia: Prevalence, Associated Factors, Diagnosis, and Management-A Scoping Review",
+   "revista": "Clin Nutr ESPEN",
+   "autores": "Rafeek F, Somaratne G, Maithreepala SD et al.",
+   "tipo_estudo": "Revisão",
+   "destaque": "The findings highlight the need for greater research representation across South Asia, validation of population-appropriate diagnostic criteria, and well-designed intervention studies to establish effective prevention and management strategies. Emerging biomarker-based diagnostic approaches warrant further investigation to determine their clinical applicability among older adults in the region.",
+   "resumo": [
+    {
+     "rotulo": "Background And Aims",
+     "texto": "Sarcopenia is an emerging public health concern among ageing populations; however, evidence regarding its prevalence, associated factors, diagnosis, and management in South Asia remains fragmented. This scoping review aimed to map the prevalence, associated factors, diagnostic approaches, and management strategies of sarcopenia among older adults in South Asia."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "The review followed PRISMA-ScR guidelines. Searches were conducted in CINAHL, Cochrane Library, PubMed, Scopus, Web of Science, and Google Scholar for studies published between January 2000 and September 2026. Original studies involving adults aged ≥60 years were included."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Of the 58 included studies, most were cross-sectional, with 39 (67.2%) conducted in India, 15 (25.9%) in Pakistan, and four (6.9%) in Sri Lanka. No eligible studies were identified from the remaining five South Asian countries, highlighting geographical gaps in the evidence. Research activity increased after 2018. Reported sarcopenia prevalence varied considerably across populations and settings, with generally higher estimates in clinical and disease-specific populations. Differences in diagnostic criteria, assessment methods, and cut-off values limited comparability across studies. Commonly reported associated factors included advancing age, chronic diseases, malnutrition, physical inactivity, and socioeconomic disadvantage. Evidence on management strategies remained limited, although nutritional and exercise-based interventions showed promising findings."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "The findings highlight the need for greater research representation across South Asia, validation of population-appropriate diagnostic criteria, and well-designed intervention studies to establish effective prevention and management strategies. Emerging biomarker-based diagnostic approaches warrant further investigation to determine their clinical applicability among older adults in the region."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43160530/",
+   "doi": "https://doi.org/10.1016/j.clnesp.2026.105268",
+   "data": "2026-12-09T00:00:00+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
+  },
+  {
+   "id": "pmid-43160528",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "The Combined Association of Sarcopenia and Malnutrition with Postoperative Acute Kidney Injury in Abdominal Surgery Patients: A Retrospective Cohort Study",
+   "revista": "Clin Nutr ESPEN",
+   "autores": "Deng HL, Yan YF, Zhang Z et al.",
+   "tipo_estudo": "",
+   "destaque": "Both sarcopenia and malnutrition are independent risk factors for postoperative AKI following abdominal surgery, with the greatest risk observed in patients presenting with both conditions. Preoperative combined screening and targeted interventions in high-risk populations should be the subject of future interventional trials, aiming to reduce the risk of postoperative AKI.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Both malnutrition and sarcopenia are independent risk factors for postoperative acute kidney injury (AKI), yet their potential combined effects remain unclear. This study aims to evaluate the predictive value of their combined influence on postoperative AKI following abdominal surgery."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "This study included 1,188 abdominal surgery patients from the Department of General Surgery, Affiliated Hospital of Guangdong Medical University. Patient stratification was based on the serum creatinine to cystatin C (Scr/CysC) ratio for sarcopenia and the preoperative Controlling Nutritional Status (CONUT) score for malnutrition, resulting in four groups: group 1 (Higher Scr/CysC without malnutrition; n = 416), group 2 (Higher Scr/CysC with Malnutrition; n = 178), group 3 (Lower Scr/CysC without malnutrition; n = 403), and group 4 (Lower Scr/CysC with Malnutrition; n = 191). Variable screening was performed via least absolute shrinkage and selection operator (LASSO) regression, and the risk factors for postoperative AKI were identified using logistic regression analysis."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "The incidence of postoperative AKI was 3.6% in Group 1, 13.5% in Group 2, 8.2% in Group 3, and 14.1% in Group 4. Significant intergroup differences were observed in several postoperative outcomes, including the need for mechanical ventilation, length of hospital stay, mortality, and AKI incidence (all P < 0.05). After adjustment for variables selected by LASSO regression, multivariable analysis showed that, compared with Group 1, the odds ratios for AKI were significantly elevated in Group 2 (2.54; 95% CI: 1.19-5.41; P = 0.016), Group 3 (2.27; 95% CI: 1.17-4.56; P = 0.018), and Group 4 (3.00; 95% CI: 1.37-6.71; P = 0.006)."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "Both sarcopenia and malnutrition are independent risk factors for postoperative AKI following abdominal surgery, with the greatest risk observed in patients presenting with both conditions. Preoperative combined screening and targeted interventions in high-risk populations should be the subject of future interventional trials, aiming to reduce the risk of postoperative AKI."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43160528/",
+   "doi": "https://doi.org/10.1016/j.clnesp.2026.105276",
+   "data": "2026-12-09T00:00:00+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
+  },
+  {
+   "id": "pmid-43159215",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "MetAR: A semi-automated meta-analysis of skeletal muscle androgen receptors association with age",
+   "revista": "Physiol Genomics",
+   "autores": "Williams RM, Engman V, Soria M et al.",
+   "tipo_estudo": "",
+   "destaque": "Age was associated with a reduction in expression of regulators of AR stability, transcriptional activity and nuclear transport, as well as downstream regulators relevant to AR signalling. These findings suggest multi-faceted age-associated remodelling of AR expression, signalling and nuclear transport, potentially explaining a component of age-associated muscle loss.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Ageing is associated with reduced skeletal muscle mass and function. Testosterone, the main androgenic hormone, exerts its anabolic effects in muscle through androgen receptor (AR) mediated pathways, with evidence suggesting that AR availability may represent a rate-limiting factor in androgen signalling. Rodent studies report age-related reductions in AR expression, however findings in human muscle are inconclusive. This study aimed to characterise age-related changes in AR expression and its upstream and downstream regulators in human skeletal muscle. To this end, we developed a novel R-based pipeline, MetAR, for reproducible meta-analyses of publicly available RNA sequencing (RNA-seq) datasets, to investigate associations between target gene expression and variables of interest. Eligible datasets included skeletal muscle samples from healthy adult males aged ≥18 years, with an age range of ≥ 10 years and sample size ≥ 6. Raw counts data were downloaded, appraised and trimmed mean of M-values (TMM) normalised. Dataset-level associations between age and target gene expression were modelled and random-effects meta-analyses performed. Sixteen RNA-seq datasets (n = 364; age 18-92 years) were included. AR expression was negatively associated with age (β = -0.006 log2 TMM-Counts Per Million (CPM) per year, p < 0.001, 4.4% decline per decade, I-squared=53.8%, 95% prediction interval [-0.0143 to +0.0014]). Age was associated with a reduction in expression of regulators of AR stability, transcriptional activity and nuclear transport, as well as downstream regulators relevant to AR signalling. These findings suggest multi-faceted age-associated remodelling of AR expression, signalling and nuclear transport, potentially explaining a component of age-associated muscle loss."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159215/",
+   "doi": "https://doi.org/10.1152/physiolgenomics.90071.2026",
+   "data": "2026-12-09T00:00:00+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
+  },
+  {
+   "id": "pmid-43158866",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "CT-derived reference values and predictive formulas for skeletal muscle at multiple vertebral levels in children",
+   "revista": "Skeletal Radiol",
+   "autores": "Wei W, Wu X, Deng M et al.",
+   "tipo_estudo": "",
+   "destaque": "These hospital-based CT-derived reference values and L3-SMA formulas may provide an exploratory approach for estimating pediatric skeletal muscle via routine thoracic CT, avoiding additional abdominal CT radiation and expanding pediatric sarcopenia research.",
+   "resumo": [
+    {
+     "rotulo": "Objective",
+     "texto": "Computed tomography (CT)-derived skeletal muscle values measured on the third lumbar vertebra (L3) are associated with whole-body skeletal muscle mass, whereas thoracic CT is more commonly performed in pediatric populations. This study aimed to establish reference values for skeletal muscle area (SMA) and skeletal muscle index (SMI) at multiple vertebral levels and develop L3-SMA predictive formulas."
+    },
+    {
+     "rotulo": "Materials And Methods",
+     "texto": "This retrospective study included pediatric patients who underwent non-contrast thoracoabdominal CT examinations. Individuals with chronic wasting diseases or impaired muscle morphology were excluded. SMA was measured via SliceOmatic software, and SMI was calculated as SMA divided by height squared. Age- and sex-specific quantile curves for SMA and SMI were modeled using quantile regression. Correlations among SMA, SMI, and anthropometric indices were assessed, and L3-SMA predictive formulas were developed by five-fold cross-validated multiple linear regression."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "We analyzed thoracoabdominal CT images of 1000 children (565 boys, 435 girls) and generated age- and sex-specific quantile curves of SMA and SMI at T5, T8, T12, and L3. SMA showed moderate to strong with anthropometric indices (boys: 0.53-0.96; girls: 0.56-0.96), while SMI showed a weak-to-moderate correlation (boys: 0.01-0.52; girls: 0.24-0.65). T12 and L3 had the strongest inter-level correlations for both SMA and SMI. The three predictive formulas showed excellent consistency between predicted and measured L3-SMA (r = 0.975-0.984, ICC = 0.975-0.983)."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "These hospital-based CT-derived reference values and L3-SMA formulas may provide an exploratory approach for estimating pediatric skeletal muscle via routine thoracic CT, avoiding additional abdominal CT radiation and expanding pediatric sarcopenia research."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43158866/",
+   "doi": "https://doi.org/10.1007/s00256-026-05458-y",
+   "data": "2026-12-09T00:00:00+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
+  },
+  {
+   "id": "pmid-43157888",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Adiposity and atrial fibrillation: a narrative review",
+   "revista": "Eur Heart J Suppl",
+   "autores": "Camm CF, Wijesurendra R",
+   "tipo_estudo": "",
+   "destaque": "Although observational studies suggest that weight reduction may lessen AF burden and improve symptoms, randomized trial data have produced inconsistent findings regarding beneficial effects of weight loss on AF-related outcomes. Obesity should be regarded as a central component of AF risk assessment and treatment planning, while further studies are needed to clarify the mechanistic and therapeutic implications of targeted weight modification.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Atrial fibrillation (AF) and obesity are highly prevalent global health challenges that are increasing in parallel and contribute substantially to cardiovascular morbidity and healthcare burden. However, obesity is a complex and heterogeneous condition, which is not fully characterized by measurement of body mass index (BMI) alone. This review examines the epidemiological evidence demonstrating a consistent association between greater body size and increased AF risk, and evidence supporting roles for fat mass, lean mass, waist circumference, and ectopic adipose depots in determining AF risk. This evidence suggests that both overall adiposity and body fat distribution are relevant determinants of arrhythmic risk. Sex-related differences in body composition may modify these associations, although current evidence suggests broadly similar effects across men and women. Despite obesity being associated with higher risk of AF, a paradoxically lower mortality has been reported in overweight and obese individuals with AF, and the mechanisms underlying this observation remain uncertain. Importantly, elevated BMI is associated with reduced efficacy of several rhythm control strategies, including antiarrhythmic drug therapy and catheter ablation, whereas current evidence suggests that anticoagulant effectiveness is largely preserved across BMI categories. Although observational studies suggest that weight reduction may lessen AF burden and improve symptoms, randomized trial data have produced inconsistent findings regarding beneficial effects of weight loss on AF-related outcomes. Obesity should be regarded as a central component of AF risk assessment and treatment planning, while further studies are needed to clarify the mechanistic and therapeutic implications of targeted weight modification."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43157888/",
+   "doi": "https://doi.org/10.1093/eurheartjsupp/suag078",
+   "data": "2026-12-09T00:00:00+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
+  },
+  {
+   "id": "pmid-43157879",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Obesity and atherosclerotic cardiovascular disease: from lipid storage disorder to systemic immunometabolic disease",
+   "revista": "Eur Heart J Suppl",
+   "autores": "Vrints CJM",
+   "tipo_estudo": "",
+   "destaque": "Translating this framework into clinical practice requires moving beyond BMI towards fat distribution-based risk stratification, incorporating quantification of VAT by CT or MRI, and leveraging emerging imaging tools, including the pericoronary fat attenuation index and artificial intelligence-enabled coronary CT angiography, that capture the inflammatory biology of the coronary microenvironment. Contemporary pharmacological therapies, centered on GLP-1 receptor agonists, tirzepatide, and SGLT2 inhibitors, target visceral and epicardial adipose tissue reduction and inflammation suppression, providing genuine disease-modifying potential in this high-risk population.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Obesity is a major and growing driver of atherosclerotic cardiovascular disease (ASCVD), yet the mechanisms linking excess adiposity to coronary risk extend far beyond the traditional risk factors that obesity promotes. This review reframes obesity-related ASCVD as a systemic immunometabolic disease in which dysfunctional visceral adipose tissue (VAT) and its epicardial and perivascular extensions (EAT/PVAT) are the central pathophysiological actors, rather than generalized excess body weight as captured by body mass index (BMI). Excess VAT drives chronic low-grade systemic inflammation through adipokine and cytokine spillover, generates atherogenic dyslipidaemia via portal free fatty acid (FFA) flux, promotes insulin resistance and endothelial dysfunction, and accelerates coronary plaque progression and vulnerability. EAT and coronary PVAT amplify these effects locally through direct paracrine and vasocrine signalling to the adjacent coronary vasculature, operating through bidirectional inside-out and outside-in pathways. These mechanisms extend beyond obstructive atherosclerosis to coronary microvascular dysfunction and, through adipokine-driven myocardial fibrosis and haemodynamic loading, to heart failure with preserved ejection fraction. Translating this framework into clinical practice requires moving beyond BMI towards fat distribution-based risk stratification, incorporating quantification of VAT by CT or MRI, and leveraging emerging imaging tools, including the pericoronary fat attenuation index and artificial intelligence-enabled coronary CT angiography, that capture the inflammatory biology of the coronary microenvironment. Contemporary pharmacological therapies, centered on GLP-1 receptor agonists, tirzepatide, and SGLT2 inhibitors, target visceral and epicardial adipose tissue reduction and inflammation suppression, providing genuine disease-modifying potential in this high-risk population."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43157879/",
+   "doi": "https://doi.org/10.1093/eurheartjsupp/suag077",
+   "data": "2026-12-09T00:00:00+00:00",
+   "temas": [
+    "tirzepatida"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
+  },
+  {
+   "id": "pmid-43157808",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Obesity in heart failure with preserved and reduced ejection fraction: distinct roles and differing therapeutic evidence",
+   "revista": "Eur Heart J Suppl",
+   "autores": "Tokcan M, Girerd N, Kessler T et al.",
+   "tipo_estudo": "",
+   "destaque": "Maintaining muscle mass and monitoring kidney function, blood pressure, and nutritional status are essential. Ultimately, treatment success should be measured by function, congestion, and quality of life-not weight alone.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Obesity is more than a comorbidity of heart failure (HF). In heart failure with preserved ejection fraction (HFpEF), it acts as a major pathophysiological driver of a distinct, potentially treatable cardiometabolic phenotype. Visceral adiposity, dysfunctional adipose tissue, inflammation, renal sodium retention, haemodynamic overload, and skeletal-muscle dysfunction interact to promote congestion and impair exercise tolerance, often despite low natriuretic peptide concentrations. Assessment should extend beyond body mass index to include fat distribution, volume status, functional reserve, and cardiometabolic and renal dysfunction. Treatment integrates guideline-directed HF therapy, non-steroidal mineralocorticoid receptor antagonists (MRA), incretin-based weight-loss therapy, decongestion, structured exercise, and nutritional support. Randomized trials now show that semaglutide improves symptoms, physical function, and body weight in obesity-related HFpEF. Tirzepatide promotes weight loss and reduces worsening HF events. Direct randomized evidence therefore supports incretin-based treatment in obesity-related HFpEF, whereas its efficacy as disease-modifying HFrEF therapy remains unestablished and its safety in advanced HFrEF requires further study. Bariatric surgery remains an option for selected patients, although evidence in established HF is limited. Maintaining muscle mass and monitoring kidney function, blood pressure, and nutritional status are essential. Ultimately, treatment success should be measured by function, congestion, and quality of life-not weight alone."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43157808/",
+   "doi": "https://doi.org/10.1093/eurheartjsupp/suag126",
+   "data": "2026-12-09T00:00:00+00:00",
+   "temas": [
+    "tirzepatida"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
+  },
+  {
+   "id": "pmid-43160797",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Effectiveness of the Mindful Compassion Care Program for healthcare professionals working in oncology and palliative care: protocol for a multicentre randomised controlled trial with an embedded qualitative study",
+   "revista": "BMJ Open",
+   "autores": "Buonaccorso L, Miccinesi G, Turola E et al.",
+   "tipo_estudo": "",
+   "destaque": "Study findings will be disseminated through peer-reviewed publications, conference presentations and professional networks to inform future strategies aimed at supporting the well-being of oncology and palliative care professionals. NCT07248111.",
+   "resumo": [
+    {
+     "rotulo": "Introduction",
+     "texto": "Healthcare professionals working in oncology and palliative care are routinely exposed to emotionally demanding situations, including patient suffering, end-of-life decision-making and repeated encounters with death and dying. Prolonged exposure to these stressors may negatively affect occupational well-being, contributing to emotional exhaustion, burnout, empathy fatigue and reduced professional quality of life. Mindfulness-based and compassion-based interventions have shown promise in improving emotional regulation, resilience and self-compassion among healthcare professionals. However, evidence regarding their effectiveness in oncology and palliative care settings remains limited. This study aims to evaluate the effectiveness of the Mindfulnes Compassion Care Programme (MCCP) in improving emotional well-being among healthcare professionals working in oncology and palliative care settings."
+    },
+    {
+     "rotulo": "Methods And Analysis",
+     "texto": "This multicentre, open-label, parallel-group randomised controlled superiority trial incorporates an embedded qualitative study. A total of 160 healthcare professionals, including physicians, nurses and nursing assistants, will be recruited from oncology and palliative care services in Italy and randomly allocated (1:1) to either the MCCP intervention or a control group receiving no intervention. The MCCP is a structured 7-week group-based programme integrating mindfulness and compassion-focused practices. Outcomes will be assessed at baseline (T0), immediately after the intervention (T1) and at 6 month follow-up (T2). The primary outcome is the change in affect balance, defined as the difference between Positive Affect and Negative Affect scores on the Positive and Negative Affect Schedule, from T0 to T1. Secondary outcomes include professional quality of life and self-compassion. Analyses will be conducted according to the intention-to-treat principle. The embedded qualitative study will involve focus groups with purposively selected participants who completed the intervention. Data will be analysed using reflexive thematic analysis to explore participants' experiences, perceived benefits, acceptability of the intervention and factors influencing implementation in routine clinical practice."
+    },
+    {
+     "rotulo": "Ethics And Dissemination",
+     "texto": "Ethical approval has been obtained from the Area Vasta Emilia Nord Ethics Committee. Written informed consent will be obtained from all participants before enrolment. Study findings will be disseminated through peer-reviewed publications, conference presentations and professional networks to inform future strategies aimed at supporting the well-being of oncology and palliative care professionals."
+    },
+    {
+     "rotulo": "Trial Registration Number",
+     "texto": "NCT07248111."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43160797/",
+   "doi": "https://doi.org/10.1136/bmjopen-2026-127139",
+   "data": "2026-12-09T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
+  },
+  {
+   "id": "pmid-43159712",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Effects of Biofeedback Interventions on Psychological, Physiological, and Pain-Related Outcomes in Employees: Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+   "revista": "J Med Internet Res",
+   "autores": "Ye X, Liang R, Liu R",
+   "tipo_estudo": "Meta-análise",
+   "destaque": "Biofeedback was associated with average reductions in perceived stress, depressive symptoms, anxiety, and respiratory rate. PIs suggested that the directions of effect may be consistent across similar settings, although magnitudes may vary. Certainty was moderate for stress, depressive symptoms, and anxiety but low or very low for other outcomes, mainly because of risk-of-bias concerns and imprecision. Longer-term studies across occupations are needed to refine intervention approaches.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Occupational stress affects employees' health. Biofeedback provides real-time physiological information to support self-regulation, but interventions vary in terms of devices, protocols, populations, and outcomes. However, these effects across psychological, physiological, and pain-related domains remain uncertain."
+    },
+    {
+     "rotulo": "Objective",
+     "texto": "This systematic review evaluated the effects of biofeedback interventions on psychological, physiological, and pain-related outcomes among employees."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "Ten databases (PubMed, PsycINFO, Embase, Web of Science, CINAHL, Cochrane Library, China National Knowledge Infrastructure, Wanfang Data, VIP Database, and SinoMed) were searched through September 27, 2026. Included randomized controlled trials enrolled employees, evaluated biofeedback as the intervention, and reported outcomes. Random-effects meta-analyses estimated Hedges g with Hartung-Knapp-Sidik-Jonkman-adjusted 95% CIs and 95% prediction intervals (PIs) calculated using the Nagashima confidence-distribution method. Risk of bias was assessed using the Cochrane Risk of Bias 2 tool, and evidence certainty was rated using the GRADE (Grading of Recommendations Assessment, Development and Evaluation) approach."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Twenty-one randomized controlled trials (1212 participants) were included; interventions ranged from 5 minutes to 3 months. Biofeedback showed average reductions in stress (g=-0.39, 95% CI -0.54 to -0.24; 95% PI -0.70 to -0.08) and depressive symptoms (g=-0.43, 95% CI -0.62 to -0.23; 95% PI -0.83 to -0.05). The average anxiety effect favored biofeedback (g=-0.19, 95% CI -0.29 to -0.09; 95% PI -0.29 to -0.09). These PIs excluded the null, suggesting that effect directions may be consistent across similar settings, although magnitudes may vary. Effects were inconclusive for psychological resilience (g=0.40, 95% CI -0.06 to 0.86; 95% PI -0.51 to 1.30) and well-being (g=0.28, 95% CI -1.12 to 1.68; 95% PI -2.91 to 3.78). The average effect favored biofeedback for respiratory rate (g=-0.56, 95% CI -0.88 to -0.25), and the 95% PI excluded the null (-1.14 to -0.01). Estimates were imprecise for heart rate variability, heart rate, and cortisol because their CIs and PIs included the null. Point estimates favored biofeedback for pain-related disability (g=-0.73, 95% CI -1.59 to 0.13; 95% PI -2.48 to 0.97) and pain intensity (g=-1.07, 95% CI -2.35 to 0.21; 95% PI -4.07 to 1.92). Both CIs and PIs included the null. Nine trials had low risk of bias, 10 raised some concerns, and 2 had high risk. Certainty was moderate for stress, depressive symptoms, and anxiety; low for psychological resilience and respiratory rate; and very low otherwise. Subgroup tests found no evidence of stress-effect differences by intervention duration or feedback modality."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "Biofeedback was associated with average reductions in perceived stress, depressive symptoms, anxiety, and respiratory rate. PIs suggested that the directions of effect may be consistent across similar settings, although magnitudes may vary. Certainty was moderate for stress, depressive symptoms, and anxiety but low or very low for other outcomes, mainly because of risk-of-bias concerns and imprecision. Longer-term studies across occupations are needed to refine intervention approaches."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159712/",
+   "doi": "https://doi.org/10.2196/92098",
+   "data": "2026-12-09T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
+  },
+  {
+   "id": "pmid-43158971",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Modified Anshen Dingzhi Prescription attenuates tourette-like stereotypies and stress-related abnormalities: Implications for synaptic plasticity and cAMP/PKA/CREB signaling",
+   "revista": "Metab Brain Dis",
+   "autores": "Zhang S, Zhang L, Li Y et al.",
+   "tipo_estudo": "",
+   "destaque": "Molecular validation demonstrated that MADP significantly upregulated protein levels of PKA and CREB, increased p-CREB protein abundance and the expression of the synaptic markers PSD95 and Synapsin I + II (P < 0.05). MADP attenuated TS-like stereotypies and stress-related abnormalities in IDPN + CRS-treated rats, with potential involvement of PFC synaptic plasticity and cAMP/PKA/CREB signaling.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Tourette Syndrome (TS) are complex neurodevelopmental conditions frequently comorbid with anxiety. Modified Anshen Dingzhi Prescription (MADP), an empirical Chinese herbal formula, was developed to address tics and associated emotional difficulties; however, its multi-component mechanisms remain to be fully elucidated. This study investigated the therapeutic efficacy of MADP on stereotypic behaviors and locomotor activity associated with TS, and explored its molecular mechanisms involving prefrontal cortex (PFC) synaptic plasticity and the cAMP/PKA/CREB signaling pathway. Rats received 3,3'-iminodipropionitrile (IDPN) and chronic restraint stress (CRS) to induce TS-like stereotypies and stress-related abnormalities. Behavioral outcomes were assessed using stereotypic behavior scores and the open field test (OFT), which evaluated locomotor and exploratory activity. PFC neuronal morphology and dendritic spine density were observed through Nissl and Golgi staining. Chemical profiling of MADP was performed via UPLC-MS/MS. Integrated network pharmacology and transcriptomics were employed to predict hub targets and pathways, followed by validation using Western blot and immunofluorescence. MADP treatment significantly attenuated stereotypic behavior scores and improved abnormal activity patterns. Pathological observations revealed that MADP significantly increasing dendritic spine density, total neurite length, and dendritic arbor complexity in the PFC. UPLC-MS/MS identified 135 bioactive constituents. Multi-omics integration indicated that the cAMP signaling pathway is a candidate pathway for further investigation. Molecular validation demonstrated that MADP significantly upregulated protein levels of PKA and CREB, increased p-CREB protein abundance and the expression of the synaptic markers PSD95 and Synapsin I + II (P < 0.05). MADP attenuated TS-like stereotypies and stress-related abnormalities in IDPN + CRS-treated rats, with potential involvement of PFC synaptic plasticity and cAMP/PKA/CREB signaling."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43158971/",
+   "doi": "https://doi.org/10.1007/s11011-026-02033-1",
+   "data": "2026-12-09T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
+  },
+  {
+   "id": "pmid-43158136",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Can gamers stay engaged at work? The effects of game brand addiction on burnout and Presenteeism",
+   "revista": "Work",
+   "autores": "Haris Ul Mahasbi M, Aziz S",
+   "tipo_estudo": "",
+   "destaque": "Supervisor support reduces the burnout associated with presenteeism but does not preserve employees' work engagement.ConclusionsThis study positions game brand addiction as a consequential non-work demand that carries into the workplace. The findings demonstrate that such addiction can intensify presenteeism, heighten burnout, and diminish work engagement, highlighting the need for organisations to address the spillover of gaming-related demands across work-nonwork boundaries.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "BackgroundDigital gaming occupies a central place in the lives of many working adults. When attachment to a particular game brand becomes addictive, performance at work can impair functioning at work. Yet the mechanisms linking game brand addiction to presenteeism, burnout, and work engagement remain unclear and lack an integrated theoretical explanation.ObjectiveThis study develops and tests an integrated framework that connects game consumption experiences with workplace outcomes through moral, workload, and boundary-related processes. It also examines whether supervisor support protects employees from the adverse consequences of presenteeism.MethodsData were collected at three time points from 498 employees in Pakistan who regularly engaged with a focal game brand. The hypothesised relationships were tested using partial least squares structural equation modelling in SmartPLS.ResultsThe findings show that consumption experiences strengthen game brand addiction, which in turn contributes to presenteeism through moral rationalisation, gaming-induced work overload, and gaming-work boundary violation. Presenteeism emerges as a central mechanism linking game brand addiction with higher burnout and lower work engagement. Supervisor support reduces the burnout associated with presenteeism but does not preserve employees' work engagement.ConclusionsThis study positions game brand addiction as a consequential non-work demand that carries into the workplace. The findings demonstrate that such addiction can intensify presenteeism, heighten burnout, and diminish work engagement, highlighting the need for organisations to address the spillover of gaming-related demands across work-nonwork boundaries."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43158136/",
+   "doi": "https://doi.org/10.1177/10519815261507705",
+   "data": "2026-12-09T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
+  },
+  {
+   "id": "pmid-43160076",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Diabetes, the psychosocial work environment and mental health: A national Australian cross-sectional study",
+   "revista": "J Psychosom Res",
+   "autores": "Tomic D, Keegel T, Adawiyah R et al.",
+   "tipo_estudo": "",
+   "destaque": "Employees with diabetes reported poorer mental health than those without. Both adverse and positive workplace conditions were associated with burnout, suggesting that the psychosocial work environment is a potentially modifiable target for supporting mental health in people with diabetes.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Diabetes is associated with poorer mental health, but little is known about how the psychosocial work environment relates to mental health among employees with diabetes."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "We analysed the 2025 Indicators of a Thriving Workplace survey of Australian employees (n = 12,214). Outcomes were burnout (Burnout Assessment Tool) and self-reported mental health conditions and mental health compensation claims in the previous 12 months. Adjusted regression models compared outcomes by diabetes status. Among employees with diabetes (n = 544), associations of five adverse workplace experiences and five thriving workplace domains with mental health were examined. Effect modification and mediation were assessed in the whole sample."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Diabetes was associated with higher burnout scores (β 0.118, 95%CI 0.058-0.177), mental health conditions (odds ratio [OR] 1.72, 95%CI 1.37-2.15) and compensation claims (OR 2.20, 95%CI 1.31-3.67). Adverse experiences were more common among employees with diabetes and statistically accounted for 37% (95%CI 19-79%) of the association with burnout. Among employees with diabetes, each standard deviation higher overall thriving workplace score was associated with lower burnout (β -0.166, 95%CI -0.226 to -0.105), while bullying, abuse of power and violence were associated with higher burnout. Apart from violence, workplace exposures were not associated with mental health conditions."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "Employees with diabetes reported poorer mental health than those without. Both adverse and positive workplace conditions were associated with burnout, suggesting that the psychosocial work environment is a potentially modifiable target for supporting mental health in people with diabetes."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43160076/",
+   "doi": "https://doi.org/10.1016/j.jpsychores.2026.113066",
+   "data": "2026-12-09T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
+  },
+  {
+   "id": "pmid-43161223",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "\"It means preserving that memory, not manufacturing new ones\": Negotiating posthumous presence in the digital age",
+   "revista": "Death Stud",
+   "autores": "Levkovich I, Balilty M, Alon L",
+   "tipo_estudo": "",
+   "destaque": "Findings highlight how the form and timing of digital encounters shape judgments about posthumous presence. Responses to conversational AI personas reflected anticipated boundaries rather than experiences of using these systems during grief.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Digital technologies are transforming what remains of a person after death and how the living relate to those remains. This study explored how adults negotiate posthumous digital presence, both their own and that of deceased loved ones. Semi-structured interviews were conducted with 25 Israeli adults aged 30 to 75 and analyzed using reflexive thematic analysis informed by continuing bonds theory and attention to digital platform features. Three themes were identified: (1) preparing the posthumous self, spanning avoidance, superstition, and the curation of what should remain or disappear; (2) algorithmic haunting, in which platforms generated unsolicited encounters with the dead through reminders, suggestions, and messages; and (3) preserving memories while questioning simulated interaction, in which participants evaluated the possibility of AI-generated replies in the likeness of the dead. Findings highlight how the form and timing of digital encounters shape judgments about posthumous presence. Responses to conversational AI personas reflected anticipated boundaries rather than experiences of using these systems during grief."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43161223/",
+   "doi": "https://doi.org/10.1080/07481187.2026.2776375",
+   "data": "2026-12-09T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
   },
   {
    "id": "rss-https-www-sciencedaily-com-releases-2026-12-261208005142-htm",
@@ -6480,6 +7292,29 @@
    "visto_em": "2026-12-07T11:07:47.439876+00:00"
   },
   {
+   "id": "pmid-43128331",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Large-scale data extraction from clinical notes reveals the lean mass fraction of weight loss in patients treated with glucagon-like peptide-1 medicines",
+   "revista": "Biol Methods Protoc",
+   "autores": "Murugadoss K, Venkatakrishnan AJ, Soundararajan V",
+   "tipo_estudo": "",
+   "destaque": "Among 465 matched pairs, the 12-month lean mass proportion of weight lost did not differ significantly (0.24 vs. 0.22; difference, 0.02; 95% CI, -0.04 to 0.09). These observational findings support scalable assessment of body composition from routine EHR notes and suggest that tirzepatide's greater LBM loss accompanies greater weight loss.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Body composition measurements are often recorded in the free text of electronic health record (EHR) notes, limiting large-scale assessment of the composition of weight change. We evaluated a large language model (LLM)-based pipeline for extracting and harmonizing these measurements and characterizing the lean mass proportion of weight change. Among 670 422 adults initiating semaglutide or tirzepatide, the pipeline yielded 158 573 harmonized lean body mass (LBM) measurements for 29 154 patients; 7965 had baseline and follow-up measurements. Manual review of a sample of 53 notes found correct values and units in all 32 notes with extracted LBM values and correct dates in 93.8%, with no missed values in 21 screened negatives. Repeat extraction showed 95%-97% agreement for values, units, and dates. Across a wider clinical note corpus, analyses of 1907 weight loss-associated medications, procedures, and conditions distinguished relatively lean-sparing loss with bariatric surgery (lean mass proportion, 0.24), semaglutide (0.27), and tirzepatide (0.26) from lean-depleting loss with catabolic illness (0.70-0.74). Analyses of 427 weight gain-associated entities distinguished fat-predominant from lean- or fluid-predominant gain. Matched comparisons generally placed incretin therapies between lifestyle counseling and bariatric surgery in weight and LBM loss. Comparing tirzepatide with semaglutide, the covariate-adjusted 12-month difference in LBM change was -1.9 percentage points (95% CI, -3.6 to -0.3), attenuating to -0.1 (95% CI, -1.6 to 1.4) after adjustment for concurrent weight change. Among 465 matched pairs, the 12-month lean mass proportion of weight lost did not differ significantly (0.24 vs. 0.22; difference, 0.02; 95% CI, -0.04 to 0.09). These observational findings support scalable assessment of body composition from routine EHR notes and suggest that tirzepatide's greater LBM loss accompanies greater weight loss."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43128331/",
+   "doi": "https://doi.org/10.1093/biomethods/bpag067",
+   "data": "2026-12-03T00:00:00+00:00",
+   "temas": [
+    "tirzepatida"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
+  },
+  {
    "id": "rss-https-www-sciencedaily-com-releases-2026-11-261128193123-htm",
    "fonte": "ScienceDaily",
    "tipo_fonte": "noticia",
@@ -7771,6 +8606,75 @@
     "cognicao"
    ],
    "visto_em": "2026-12-03T12:14:15.786649+00:00"
+  },
+  {
+   "id": "pmid-43125115",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Lactitol Alleviates High-Fat Diet-Induced Obesity and Metabolic Dysfunction Associated with Gut Microbiota Remodeling and Intestinal Barrier-Related Responses",
+   "revista": "J Agric Food Chem",
+   "autores": "Zhang Y, Cai Z, Cao G et al.",
+   "tipo_estudo": "",
+   "destaque": "Shotgun metagenomics revealed changes in CAZyme profiles and genes associated with SCFA production. Overall, lactitol-associated metabolic improvements coincided with gut microbial and SCFA-related changes.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Lactitol, a poorly absorbed disaccharide polyol with prebiotic properties, may influence metabolic health through gut microbiota interactions. We compared lactitol with erythritol, sucralose, and inulin in high-fat diet (HFD)-fed mice. Lactitol reduced terminal body weight by approximately 16%, attenuated adipose accumulation and hepatic lipid deposition, decreased serum triglycerides and colonic inflammatory indices, and increased HDL-C and improved insulin tolerance. Hepatic Western blotting provided additional protein-level observations for CPT1A and PPARα. Colonic Occludin and Claudin-1 protein abundance increased, while PAS staining and MUC2/ZO-1 immunofluorescence provided complementary histological and protein-localization evidence of barrier-related characteristics. These responses accompanied enrichment of Oscillibacter sp., depletion of Faecalibaculum rodentium, and approximately 2.0- and 2.2-fold increases in fecal propionate and butyrate, respectively. Shotgun metagenomics revealed changes in CAZyme profiles and genes associated with SCFA production. Overall, lactitol-associated metabolic improvements coincided with gut microbial and SCFA-related changes."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43125115/",
+   "doi": "https://doi.org/10.1021/acs.jafc.6c04849",
+   "data": "2026-12-02T00:00:00+00:00",
+   "temas": [
+    "obesidade"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
+  },
+  {
+   "id": "pmid-43125344",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Casein Hexapeptide YPVEPF Ameliorates Neuroinflammation and Gut-Brain Dysfunction in Chronically Stressed Mice by Modulating Neurotransmitter Systems and cAMP-PI3K/AKT/FoxO1 Signaling Pathways",
+   "revista": "J Agric Food Chem",
+   "autores": "Qian J, Huang Z, Liu Z et al.",
+   "tipo_estudo": "",
+   "destaque": "Our study demonstrated that YPVEPF could act as a potent modulator of sleep, anxiety, and gut-brain dysfunction through both direct and indirect effects on the gut-brain axis. It provided new perspectives that YPVEPF treatment is a promising therapeutic strategy for chronic stress-induced neuroinflammation and insomnia.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Casein-derived hexapeptide YPVEPF has been proven to exert strong sleep-enhancing and anxiolytic effects under chronic stress. However, the complex mechanisms of YPVEPF remain unclear. This study aims to systematically investigate the potential mechanism of YPVEPF through multiomics and its anti-inflammatory effects on chronically stressed mice. The results showed that YPVEPF significantly alleviated neuroinflammation in brain and colon tissues in a dose-dependent manner from 0.36 to 1.8 mg/kg, particularly in the targets GABA/Glu and IL-6. Moreover, the multiomics conjoint analysis and Western blot results showed that YPVEPF interactively regulated GABAergic/serotoninergic systems, PI3K/AKT/FOXO1, and cAMP-BDNF/CREB/TrκB signaling pathways, further increasing hippocampal plasticity and suppressing inflammatory damage to alleviate insomnia and anxiety/depression. Our study demonstrated that YPVEPF could act as a potent modulator of sleep, anxiety, and gut-brain dysfunction through both direct and indirect effects on the gut-brain axis. It provided new perspectives that YPVEPF treatment is a promising therapeutic strategy for chronic stress-induced neuroinflammation and insomnia."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43125344/",
+   "doi": "https://doi.org/10.1021/acs.jafc.6c08138",
+   "data": "2026-12-02T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
+  },
+  {
+   "id": "pmid-43125669",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "EEG-based cognitive load assessment for visually impaired people: a multi-wavelet and cross-frequency coupling approach",
+   "revista": "Biomed Phys Eng Express",
+   "autores": "Banerjee A, Dutta I, Halder S et al.",
+   "tipo_estudo": "",
+   "destaque": "Theta-gamma coupling tended to rise with task difficulty, although this needs statistical confirmation. Overall, multi-wavelet EEG analysis appears to be a promising foundation for adaptive assistive technologies, once validated in larger groups.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Visually impaired people (VIP) face substantial barriers in digital environments, where complex interfaces and information overload increase mental effort. Reliable cognitive load assessment in VIP is essential for developing personalized assistive technologies that enhance accessibility. Electroencephalography (EEG) can monitor cognitive load in real time, but its signals shift constantly and carry information across many scales, which a single analysis method struggles to capture. Most earlier work also relied on a single wavelet transform, studied sighted participants, and paid little attention to redundant features, testing on unseen individuals, or to how different brain rhythms interact. We recorded 16-channel EEG at 500 Hz from 12 VIP and 6 sighted controls as they completed auditory number-processing tasks at three levels of difficulty. The data were filtered, cleaned of eye and muscle artifacts using independent component analysis, and divided into non-overlapping 3-second windows. Each window was analyzed with four wavelet transforms (Discrete, Stationary, Analytic, and Empirical), yielding statistical, energy, entropy, and coefficient-based features. Random Forest-based Recursive Feature Elimination with Cross-Validation (RFECV) trimmed away redundant features. We compared several classifiers using Leave-One-Subject-Out validation, keeping all feature and parameter selection within the training data. We also examined theta-gamma phase-amplitude coupling across the task levels. Features built from wavelet coefficients consistently beat entropy-based ones. The best model, XGBoost using mean absolute value, standard deviation, and average power, reached 85.6% accuracy and an 82.5%F1-score, while RFECV greatly reduced the feature count without hurting performance. Results varied widely between individuals (roughly 30%-100% accuracy), highlighting how much brains differ from person to person. Theta-gamma coupling tended to rise with task difficulty, although this needs statistical confirmation. Overall, multi-wavelet EEG analysis appears to be a promising foundation for adaptive assistive technologies, once validated in larger groups."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43125669/",
+   "doi": "https://doi.org/10.1088/2057-1976/aec963",
+   "data": "2026-12-02T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
   },
   {
    "id": "rss-https-www-sciencedaily-com-releases-2026-11-261128193128-htm",
@@ -10400,6 +11304,52 @@
     "estresse"
    ],
    "visto_em": "2026-12-09T11:37:22.850192+00:00"
+  },
+  {
+   "id": "pmid-43110340",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Single-cell and emerging spatial omics in metabolic and bariatric surgery",
+   "revista": "Metabolism",
+   "autores": "Liu C, Wang Y, Shi J et al.",
+   "tipo_estudo": "Revisão",
+   "destaque": "Postoperative assays may instead support monitoring. Both applications require external prospective validation and demonstrated added clinical value.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Metabolic and bariatric surgery (MBS) produces substantial and durable weight loss and improves obesity-associated comorbidities. Unlike bulk measurements, single-cell, single-nucleus, and spatial omics can resolve cellular responses. In this scoping review, we mapped direct postoperative evidence following MBS across the gastrointestinal tract, pancreatic islets, liver, adipose tissue, kidney, and immune compartments, distinguishing paired human observations, experimental interventions, and exploratory findings. Human studies have reported gastric epithelial adaptation in cross-sectional comparisons, subcutaneous adipose remodeling in longitudinal cohorts, renal changes in paired samples, and variable enteroendocrine findings. Human immune evidence derives mainly from cytometry rather than single-cell transcriptomic profiling. Animal models provide most mechanistic evidence at the cellular level, including intestinal epithelial adaptation, β-cell state recovery in diabetic rodents, hepatocyte and macrophage remodeling, and immune reprogramming. Adipose tissue findings derive from both human and animal studies. Overall, these findings do not establish a uniform, surgery-specific program. Caloric restriction can improve hepatic outcomes, whereas selected experimental comparisons suggest additional or distinct responses after surgery. Most organ-specific studies lack well-matched nonsurgical controls. Functional evidence for hepatic repair dependent on triggering receptor expressed on myeloid cells 2 (TREM2) remains limited to a murine model of metabolic dysfunction-associated steatohepatitis. Across tissues, the evidence suggests overlapping periods of early metabolic adaptation, intermediate immune-mediated clearance and tissue reconstruction, and later postoperative homeostasis that may remain incomplete. These periods represent a working synthesis of studies involving different procedures, tissues, species, and sampling schedules, rather than a fixed biological sequence. Postoperative cell states are candidate markers of tissue response, not preoperative predictors of treatment benefit. Translation will require longitudinal human studies, weight-loss-matched comparators, and accessible assays that faithfully reflect defined tissue states. Preoperative treatment selection further requires evidence that markers can identify differences in treatment benefit between feasible options. Postoperative assays may instead support monitoring. Both applications require external prospective validation and demonstrated added clinical value."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43110340/",
+   "doi": "https://doi.org/10.1016/j.metabol.2026.156860",
+   "data": "2026-11-30T00:00:00+00:00",
+   "temas": [
+    "obesidade"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
+  },
+  {
+   "id": "pmid-43111144",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Context-predictive representation learning with prototype-to-semantic memory retrieval for terminology-constrained surgical report generation",
+   "revista": "Med Image Anal",
+   "autores": "Shu H, Sun G, Yuan Q et al.",
+   "tipo_estudo": "",
+   "destaque": "We further provide targeted qualitative and quantitative analyses of terminology-related errors. Code is available at https://github.com/SUN-1024/CLAMP.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Surgical report generation aims to translate intra-operative visual observations into clinically valid descriptions for documentation and decision support. Unlike general image captioning, surgical reporting is safety-critical and terminology-sensitive, requiring accurate descriptions of fine-grained tool-tissue interactions under a constrained clinical vocabulary. However, prevailing pipelines often rely on visual encoders pre-trained on natural images, which may under-model interaction-centric surgical semantics, and decode in an unconstrained text space, leading to terminological drift and hallucinations. We propose CLAMP (Context-predictive surgicaL representAtion learning with prototype-to-seMantic memory and Prototype retrieval), a clinically grounded framework that couples context-predictive representation learning with evidence-grounded, terminology-constrained composition. CLAMP pre-trains a context-predictive vision extractor via latent target prediction on surgical data, encouraging interaction-aware representations that are robust to occlusion and appearance corruption. Furthermore, CLAMP employs a coarse-to-fine retrieval strategy: a prototype stage retrieves visually consistent clinical evidence to anchor scene context, followed by candidate ranking based on cross-modal similarity. Finally, a memory-conditioned projector fuses visual evidence and retrieved clinical cues into a unified representation to guide the caption decoder toward clinically coherent reports. Extensive experiments on the EndoVis, DAISI and CholecT benchmarks demonstrate that CLAMP achieves leading overall performance and improves clinical validity. We further provide targeted qualitative and quantitative analyses of terminology-related errors. Code is available at https://github.com/SUN-1024/CLAMP."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43111144/",
+   "doi": "https://doi.org/10.1016/j.media.2026.104416",
+   "data": "2026-11-30T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-12-10T11:38:18.973150+00:00"
   },
   {
    "id": "rss-https-www-sciencedaily-com-releases-2026-11-261127203635-htm",
@@ -21899,122 +22849,6 @@
    "visto_em": "2026-11-16T11:13:33.551000+00:00"
   },
   {
-   "id": "pmid-43035110",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "How Discrimination Shapes Care-Seeking for Black Caregivers of Children With Medical Complexity",
-   "revista": "Pediatrics",
-   "autores": "Nmoh A, Fish LJ, Rodriguez J et al.",
-   "tipo_estudo": "",
-   "destaque": "Perceived racism and discrimination shaped how Black caregivers of CMC communicated with clinicians and navigated health care, underscoring the need for health care systems and clinicians to foster trusting partnerships, address structural inequities, and provide equitable, family-centered care.",
-   "resumo": [
-    {
-     "rotulo": "Objectives",
-     "texto": "Black children with medical complexity (CMC) experience a disproportionately high number of hospitalizations and emergency department (ED) visits. This disparity may reflect systemic and interpersonal racism and discrimination. Understanding Black caregivers' experiences is essential to designing programs that reduce acute care use. This study described caregivers' experiences of racism and discrimination and explored how these experiences influence care-seeking and communication among Black caregivers of CMC."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "In partnership with family advocacy organizations, we recruited Black caregivers of CMC via national advocacy groups, social media, and electronic health record messaging. Eligible caregivers had a child aged 0 to 21 years with a hospitalization or ED visit in the previous year and a score of 3 or more on the Children with Special Health Care Needs screener. Purposive sampling ensured that one-third of participants were from rural areas. Semistructured interviews, guided by Critical Race Theory, were recorded, transcribed, and analyzed thematically."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Thirty-one caregivers completed interviews. Caregivers described discrimination in health care based on race and other characteristics. Five themes emerged in caregivers' experiences of racism: dismissal, stereotyping, fear of retaliation, dehumanization, and differential access to resources. These experiences contributed to distrust, caregiver burnout, and perceived negative health outcomes. Caregivers' responses to discrimination included withholding concerns, advocating, documenting, selecting specific clinicians, managing perceptions, and staying informed."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "Perceived racism and discrimination shaped how Black caregivers of CMC communicated with clinicians and navigated health care, underscoring the need for health care systems and clinicians to foster trusting partnerships, address structural inequities, and provide equitable, family-centered care."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43035110/",
-   "doi": "https://doi.org/10.1542/peds.2026-077079",
-   "data": "2026-11-16T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-16T11:13:33.551000+00:00"
-  },
-  {
-   "id": "pmid-43035973",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Profiles of emotion regulation difficulties in the transition to menopause: a latent profile analysis",
-   "revista": "Psychol Health Med",
-   "autores": "Brandão T",
-   "tipo_estudo": "",
-   "destaque": "These findings provide initial person-centered evidence of ER heterogeneity in the menopausal transition. The Emotional Clarity Deficit profile, which was statistically associated with attachment avoidance, represents a configuration not captured by severity-based approaches; however, its clinical significance and stability remain to be established through replication in independent samples and longitudinal research.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "The menopausal transition is associated with heightened psychological vulnerability, yet individual differences in emotion regulation (ER) during this period remain poorly understood. This study applied latent profile analysis to identify distinct ER difficulty profiles in women during menopause transition and examined attachment anxiety and avoidance as predictors of profile membership. A sample of 455 women aged 40-60 years at different stages of the menopausal transition (late reproductive, perimenopausal, and postmenopausal) participated in this cross-sectional study. Four profiles were identified: High ER Difficulties (11.2%), Moderate ER Difficulties (48.1%), Emotional Clarity Deficit (11.4%), and Low ER Difficulties (29.2%). Profiles differed significantly on depression, anxiety, stress, menopause-specific somatic and psychological symptoms, and personal burnout (all p < .001, with large effects), with one key exception: the Emotional Clarity Deficit profile did not differ from the Low ER profile on any outcome despite presenting the highest lack of emotional clarity scores in the solution. Attachment anxiety and avoidance both predicted membership in the High and Moderate ER profiles, whereas only attachment avoidance uniquely predicted the Emotional Clarity Deficit profile. These findings provide initial person-centered evidence of ER heterogeneity in the menopausal transition. The Emotional Clarity Deficit profile, which was statistically associated with attachment avoidance, represents a configuration not captured by severity-based approaches; however, its clinical significance and stability remain to be established through replication in independent samples and longitudinal research."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43035973/",
-   "doi": "https://doi.org/10.1080/13548506.2026.2765017",
-   "data": "2026-11-16T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-16T11:13:33.551000+00:00"
-  },
-  {
-   "id": "pmid-43035951",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Simple human pharmacokinetic models scaled-up using cytochrome P450 3A-dependent 6β-hydroxycortisol data from humanized-liver mice can account for monitoring of cortisol administered orally to treat adrenal insufficiency",
-   "revista": "Br J Clin Pharmacol",
-   "autores": "Yamazaki H, Shimizu M",
-   "tipo_estudo": "",
-   "destaque": "When using 6β-hydroxycortisol as an endogenous biomarker for clinical treatment with exogenous agents, the dosage and timing of oral cortisol should be determined considering individual variations, such as body weight and the twofold variability in baseline normal metabolic enzyme activity.",
-   "resumo": [
-    {
-     "rotulo": "Aim",
-     "texto": "Endogenous cortisol, a stress biomarker, is used as a cytochrome P450 3A-dependent biomarker for human phenotyping. Because adrenal hypofunction is characterized by low endogenous plasma cortisol levels, exogenous cortisol is therapeutically administered orally in two or three divided daily doses. Simple pharmacokinetic models were established for cortisol monitoring following oral administration."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "One set of model input parameters was based on reported plasma cortisol values in two male Japanese volunteers (designated A and B) orally administered deuterium-labelled cortisol. Simple physiologically based pharmacokinetic (PBPK) models were also extrapolated from humanized-liver mice data and used to predict human steady-state plasma concentrations of cortisol and its 6β-hydroxylated metabolite."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Four groups of humanized-liver mice were used, each with a different human donor. The cortisol clearance values varied by a factor of two across the four groups. This variability was reflected in the in silico clearance values generated as input parameters for PBPK models. Virtual human area-under-the-curve values after oral cortisol (18 mg/day total for 1 week) administered as divided doses once, twice, or thrice daily were used to calculate the mean cortisol and 6β-hydroxycortisol concentrations. For Human A, the mean cortisol level was double that of Human B under the present simulations."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "When using 6β-hydroxycortisol as an endogenous biomarker for clinical treatment with exogenous agents, the dosage and timing of oral cortisol should be determined considering individual variations, such as body weight and the twofold variability in baseline normal metabolic enzyme activity."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43035951/",
-   "doi": "https://doi.org/10.1002/bcp.70919",
-   "data": "2026-11-16T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-16T11:13:33.551000+00:00"
-  },
-  {
-   "id": "pmid-43035799",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Multiscale neural and endocrine control of CD8⁺ T cell fate in cancer: from systemic physiology to local immune circuits",
-   "revista": "Biomark Res",
-   "autores": "Cheng T, Li X, Yang M et al.",
-   "tipo_estudo": "Revisão",
-   "destaque": "Collectively, this evidence identifies neuro-endocrine signaling as an actionable, mechanistically stratified layer of systemic immune regulation and supports its evaluation as a source of biomarkers and pharmacological targets for sensitizing tumors to ICI therapy. This framework offered here is intended to bridge cancer neuroscience, endocrine oncology, and immunotherapy, and to define the criteria by which the next generation of systems-level immune sensitizers should be evaluated.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "CD8⁺ T cells are central cytotoxic effectors of anti-tumor immunity, but tumor-infiltrating CD8⁺ populations are functionally heterogeneous and include tumor-reactive, dysfunctional, and bystander states. Although the past decade of cancer immunology has focused largely on how local interactions within the tumor microenvironment shape these states, clinical observations linking chronic stress, sleep disruption, endocrine comorbidity, and circadian timing to immune checkpoint inhibitor (ICI) outcomes indicate that CD8⁺ T cell function is also modulated far beyond the tumor itself. In this review we adopt a whole-organism perspective to examine how autonomic and sensory neural circuits and the endocrine system act across anatomical compartments to govern CD8⁺ T cell priming, trafficking, metabolism, and exhaustion. We first analyze sympathetic, parasympathetic, and sensory neural axes as systemic effectors mediated by catecholamines, acetylcholine, neuropeptides, and brainstem-driven tone. We then examine endocrine regulation through the hypothalamic-pituitary-adrenal axis, metabolic hormones, and gonadal steroids. We integrate these axes within the tumor microenvironment, where nerve-derived signals, paracrine neuropeptides, and locally amplified glucocorticoid activity form a convergent suppressive network, and at the organismal level through stress amplification loops, sex dimorphism, gut-relayed microbial signaling, and circadian timing. Collectively, this evidence identifies neuro-endocrine signaling as an actionable, mechanistically stratified layer of systemic immune regulation and supports its evaluation as a source of biomarkers and pharmacological targets for sensitizing tumors to ICI therapy. This framework offered here is intended to bridge cancer neuroscience, endocrine oncology, and immunotherapy, and to define the criteria by which the next generation of systems-level immune sensitizers should be evaluated."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43035799/",
-   "doi": "https://doi.org/10.1186/s40364-026-01040-9",
-   "data": "2026-11-16T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-16T11:13:33.551000+00:00"
-  },
-  {
    "id": "pmid-43035405",
    "fonte": "PubMed",
    "tipo_fonte": "artigo",
@@ -22266,103 +23100,6 @@
    "data": "2026-11-16T00:00:00+00:00",
    "temas": [
     "sarcopenia"
-   ],
-   "visto_em": "2026-11-17T10:56:04.219996+00:00"
-  },
-  {
-   "id": "pmid-43038093",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "The development of a trauma-informed care training and coaching series tailored to Ryan White HIV clinics using an iterative, stakeholder-led approach",
-   "revista": "HIV Res Clin Pract",
-   "autores": "Kalokhe AS, Brown TS, Hansoti SA et al.",
-   "tipo_estudo": "",
-   "destaque": "Iterative stakeholder-led development of the TIC training and facilitation process enabled relevance and fit for implementation within RWCs. Next steps involve piloting the training and coaching in RWCs to explore acceptance, feasibility, and preliminary efficacy in impacting staff burnout and patient support and care engagement.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "Trauma is common among people with HIV and associated with poor health outcomes, thus Ryan White HIV Clinics (RWCs) should be equipped to provide trauma-informed care (TIC). There exists a gap in TIC training tailored to RWC settings and facilitation support for the clinics."
-    },
-    {
-     "rotulo": "Objective",
-     "texto": "To develop and refine a TIC training and implementation facilitation program for RWCs."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "From September 2022 to August 2024, we followed a collaborative process, guided by Interactive Systems Framework: 1) consultation of a needs assessment of 46 southeastern US RWCs and review of existing TIC trainings developed for other settings to extract relevant themes, 2) development of training content relevant to RWCs, 3) theatre testing of sessions and facilitation program with two RWCs in Atlanta, Georgia, 4) confirmation of appropriateness of training content, dose, intensity, and delivery through surveys with 88 southeastern RWCs, and 5) feedback from RWCs across the country at the National RW Conference."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Six training sessions on healing-centred TIC and the facilitation process (Coach and Change Team) emerged. RWC stakeholders' feedback included adjustments to session activities to enhance relevance, omission of heavily theoretical content, expanding the facilitation guide to foster safe space for training delivery, and need for RWC administrators to protect time for staff participation. Conference feedback highlighted the need to regularly integrate TIC vision statements throughout the clinic, ensuring safe space for discussion, leadership engagement around systems-level changes, and patient engagement around changes related to fostering physical/emotional safety."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "Iterative stakeholder-led development of the TIC training and facilitation process enabled relevance and fit for implementation within RWCs. Next steps involve piloting the training and coaching in RWCs to explore acceptance, feasibility, and preliminary efficacy in impacting staff burnout and patient support and care engagement."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43038093/",
-   "doi": "https://doi.org/10.1080/25787489.2026.2761681",
-   "data": "2026-11-16T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-17T10:56:04.219996+00:00"
-  },
-  {
-   "id": "pmid-43039649",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Work satisfaction, burnout, work engagement, and working conditions of creative practitioners working in arts and disability: cognitive differability contexts",
-   "revista": "Arts Health",
-   "autores": "Rose TJ, Scanlan JN, Busby S et al.",
-   "tipo_estudo": "",
-   "destaque": "This study extends workplace wellbeing and labour research by offering preliminary insights into the distinctive labour and wellbeing experiences of an under-examined workforce of creative practitioners operating at the intersection of intellectual disability and cognitive differability, arts practice, and embodied interpersonal work.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "Globally, creative practice and disability are increasingly intersecting, yet little is known about the professionals who facilitate arts-for-art's-sake creative endeavours with and for people with cognitive disability. This paper presents findings from an Australian survey of creative arts practitioners facilitating these kinds of arts activities."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "An exploratory survey was used to map workforce characteristics, working conditions, and workplace experiences of creative practitioners in this sector. The survey included specific measures of work satisfaction, burnout (Oldenburg Burnout Inventory), work engagement (Utrecht Work Engagement Scale), and job demands and job resources. Quantitative data were analysed descriptively, and inductive qualitative content analysis with category frequencies used for open-text responses to summarise and quantify theme distribution across the sample."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Twenty-five creative practitioners completed the survey. Respondents reported relatively high work satisfaction with work engagement positively associated with work satisfaction. Value-congruent, pro-social, and creativity-based motivations appeared to support both entry and sustained satisfaction, while disability-related experience was an important secondary influence. In this small exploratory sample, work satisfaction was not significantly associated with burnout, and the individual components of burnout (disengagement and exhaustion) were not significantly correlated."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "This study extends workplace wellbeing and labour research by offering preliminary insights into the distinctive labour and wellbeing experiences of an under-examined workforce of creative practitioners operating at the intersection of intellectual disability and cognitive differability, arts practice, and embodied interpersonal work."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43039649/",
-   "doi": "https://doi.org/10.1080/17533015.2026.2762105",
-   "data": "2026-11-16T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-17T10:56:04.219996+00:00"
-  },
-  {
-   "id": "pmid-43039428",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Psychometric Evidence of the Brief ProQOL Scale's Reliability",
-   "revista": "J Nurs Meas",
-   "autores": "Gois C, Tiete J, Fantini-Hauwel C",
-   "tipo_estudo": "",
-   "destaque": "This shorter version showed good model fit and satisfactory concurrent validity, supporting the scale's reliability for both research and clinical applications. Conclusion: This shorter version showed good model fit and satisfactory concurrent validity, supporting the scale's reliability for both research and clinical applications.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Background and Purpose: Mental health represents a major public health concern among nurses, a population particularly exposed to variations in professional quality of life. The Professional Quality of Life scale is the most commonly used tool to assess compassion satisfaction, burnout, and secondary traumatic stress. However, its psychometric robustness has been repeatedly challenged in the literature. More recently, a revised and shortened version of the scale has been introduced. The present study sought to examine the psychometric properties of the Brief Professional Quality of Life Scale (Brief ProQOL) in a sample of French-speaking nurses. Methods: A cross-sectional study was conducted with 261 nurses who completed the Brief ProQOL, the Maslach Burnout Inventory, and the Secondary Traumatic Stress Scale. Results: Confirmatory factor analysis indicated an acceptable fit for the Brief ProQOL model. However, relatively low average variance extracted values for certain dimensions led to the development of a refined nine-item version. This shorter version showed good model fit and satisfactory concurrent validity, supporting the scale's reliability for both research and clinical applications. Conclusion: This shorter version showed good model fit and satisfactory concurrent validity, supporting the scale's reliability for both research and clinical applications."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43039428/",
-   "doi": "https://doi.org/10.1891/JNM-2026-0067",
-   "data": "2026-11-16T00:00:00+00:00",
-   "temas": [
-    "estresse"
    ],
    "visto_em": "2026-11-17T10:56:04.219996+00:00"
   },
@@ -25217,75 +25954,6 @@
    "visto_em": "2026-11-12T10:55:00.400978+00:00"
   },
   {
-   "id": "pmid-43014307",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "The blood-brain barrier imports diverse neuroprotective proteins through pathways impaired early in Alzheimer's disease models",
-   "revista": "Cell",
-   "autores": "Zhou H, Maynard JC, Pennacchio AJ et al.",
-   "tipo_estudo": "",
-   "destaque": "Hepatic APOA1 overexpression restores APOA1 in the 5xFAD brain, rescuing astrocytic, synaptic, and behavioral deficits. These findings recast the BBB as a selective interface that recruits neuroprotective circulatory proteins for brain health.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "The blood-brain barrier (BBB) has been defined primarily by what it excludes, yet the scale and function of physiological blood-to-brain protein transport remain largely unknown. Using bioorthogonal proteomics, we find that the healthy BBB samples 191 plasma proteins and permits 92 into the brain parenchyma. Enriched for carrier and metabolic functions, these proteins home to distinct brain cell types, such as apolipoprotein A1 (APOA1) to astrocytes and alpha-1 antitrypsin (SERPINA1) to microglia. This cell-type tropism relies on a BBB-parenchyma receptor hand-off: APOA1 crosses the BBB via SR-B1 and engages astrocytic ATP-binding cassette transporter A1 (ABCA1), a key Alzheimer's risk gene, driving cholesterol efflux that supports synapse integrity. Unlike LPS-induced nonspecific leakage, early-stage 5xFAD mice show selective BBB transport remodeling, with reduced APOA1 and increased SERPINA1 uptake. Hepatic APOA1 overexpression restores APOA1 in the 5xFAD brain, rescuing astrocytic, synaptic, and behavioral deficits. These findings recast the BBB as a selective interface that recruits neuroprotective circulatory proteins for brain health."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43014307/",
-   "doi": "https://doi.org/10.1016/j.cell.2026.10.039",
-   "data": "2026-11-11T00:00:00+00:00",
-   "temas": [
-    "cognicao"
-   ],
-   "visto_em": "2026-11-12T10:55:00.400978+00:00"
-  },
-  {
-   "id": "pmid-43013934",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Healthy aging, processing speed, and mnemonic brain state engagement",
-   "revista": "Neurobiol Aging",
-   "autores": "Buras HR, Han S, Long NM",
-   "tipo_estudo": "",
-   "destaque": "Older adults may thus recruit idiosyncratic activity patterns to compensate for difficulties engaging young adult-like mnemonic brain states. Taken together, these findings suggest that although older adults retain the ability to engage encoding and retrieval brain states, they require more processing time to both initiate and maintain goal-relevant mnemonic states.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Healthy older adults exhibit both selective impairments in episodic memory - memory for events situated within a specific time and place - and deficits in executive function, reflected by difficulty switching between different tasks and inhibiting task-irrelevant information. Prior work has shown that older adults show diminished mnemonic brain state engagement - recruitment of whole brain activity patterns that selectively support memory encoding and memory retrieval. Our hypothesis is that older adults are biased toward the retrieval state and, due to executive function deficits, cannot easily switch out of this state when task-irrelevant. Our goal was to determine the extent to which stimulus processing time impacts older adult mnemonic state engagement, with the expectation that longer processing times would enable older adults to switch out of a task-irrelevant retrieval state. We recorded scalp electroencephalography (EEG) while younger and older adult participants explicitly encoded and retrieved object stimuli under variable stimulus durations. Using a combination of multivariate decoding approaches, we find that under time constraints, older adults both under-recruit a young adult-like retrieval state when task-relevant, but over-recruit a participant-specific retrieval state when task-irrelevant. Older adults may thus recruit idiosyncratic activity patterns to compensate for difficulties engaging young adult-like mnemonic brain states. Taken together, these findings suggest that although older adults retain the ability to engage encoding and retrieval brain states, they require more processing time to both initiate and maintain goal-relevant mnemonic states."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43013934/",
-   "doi": "https://doi.org/10.1016/j.neurobiolaging.2026.10.008",
-   "data": "2026-11-11T00:00:00+00:00",
-   "temas": [
-    "cognicao"
-   ],
-   "visto_em": "2026-11-21T10:42:38.243378+00:00"
-  },
-  {
-   "id": "pmid-43014430",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Distinct impulsivity profiles in a transdiagnostic framework: Associations with diagnosis, psychopathology, cognition, and brain metrics",
-   "revista": "J Affect Disord",
-   "autores": "Zhang B, Wu H, Chen X et al.",
-   "tipo_estudo": "",
-   "destaque": "Additionally, transitions between profiles were associated with changes in some psychopathology and cognitive measures, but not in brain metrics. These findings underscore the clinical and neurobiological specificity of impulsivity profiles, advancing precision psychiatry by mapping impulsivity heterogeneity onto differential risk pathways and neurocognitive mechanisms.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Impulsivity is a heterogeneous trait linked to psychiatric vulnerability, but its clinical stratification, neurocognitive mechanisms, and developmental trajectories remain poorly understood. Using baseline and 2-year follow-up data from the Adolescent Brain Cognitive Development (ABCD) Study (N = 9078), we identified three distinct impulsivity profiles through latent profile analysis and latent transition analysis: low impulsivity (baseline: 56.1%; follow-up: 48.9%), motivational impulsivity (high urgency and sensation seeking; baseline: 33.5%; follow-up: 43.6%), and executive impulsivity (low perseverance and premeditation; baseline: 10.4%; follow-up: 7.4%). Cross-sectionally, the executive profile was associated with elevated risks for most psychiatric diagnoses and psychopathology symptoms, poorer performance on all cognitive tests, and distinct structural and functional alterations in certain brain regions at baseline. Longitudinally, this profile showed greater worsening in most psychopathology measures and some cognitive tests over two years, though not in brain metrics. In contrast, the motivational profile exhibited significant but milder effects both cross-sectionally and longitudinally. Additionally, transitions between profiles were associated with changes in some psychopathology and cognitive measures, but not in brain metrics. These findings underscore the clinical and neurobiological specificity of impulsivity profiles, advancing precision psychiatry by mapping impulsivity heterogeneity onto differential risk pathways and neurocognitive mechanisms."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43014430/",
-   "doi": "https://doi.org/10.1016/j.jad.2026.122737",
-   "data": "2026-11-11T00:00:00+00:00",
-   "temas": [
-    "cognicao"
-   ],
-   "visto_em": "2026-11-25T10:53:58.339822+00:00"
-  },
-  {
    "id": "pmid-43007835",
    "fonte": "PubMed",
    "tipo_fonte": "artigo",
@@ -25648,129 +26316,6 @@
    "data": "2026-11-10T00:00:00+00:00",
    "temas": [
     "tirzepatida"
-   ],
-   "visto_em": "2026-11-11T10:53:59.147733+00:00"
-  },
-  {
-   "id": "pmid-43009229",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Complications of Transurethral Resection of Bladder Tumors: A Contemporary Review",
-   "revista": "Urol Clin North Am",
-   "autores": "Roadman DF, Shah PV, Janakiraman S et al.",
-   "tipo_estudo": "Revisão",
-   "destaque": "This article synthesizes recent evidence on intraoperative, early postoperative, and delayed complications, emphasizing modifiable risk factors and prevention strategies. Enhanced visualization, en-bloc resection, immediate intravesical chemotherapy, enhanced recovery after surgery principles, and frailty-informed care pathways may reduce repeat anesthetic exposure and procedural burden while preserving oncologic outcomes.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Transurethral resection of bladder tumor remains the cornerstone of diagnosis and management for non-muscle invasive bladder cancer, yet it carries meaningful perioperative and cumulative risks. Beyond bleeding, perforation, and infection, contemporary morbidity increasingly reflects frailty, postoperative delirium, cognitive decline, readmissions, and financial toxicity associated with repeated procedures. This article synthesizes recent evidence on intraoperative, early postoperative, and delayed complications, emphasizing modifiable risk factors and prevention strategies. Enhanced visualization, en-bloc resection, immediate intravesical chemotherapy, enhanced recovery after surgery principles, and frailty-informed care pathways may reduce repeat anesthetic exposure and procedural burden while preserving oncologic outcomes."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43009229/",
-   "doi": "https://doi.org/10.1016/j.ucl.2026.08.003",
-   "data": "2026-11-10T00:00:00+00:00",
-   "temas": [
-    "cognicao"
-   ],
-   "visto_em": "2026-11-11T10:53:59.147733+00:00"
-  },
-  {
-   "id": "pmid-43006840",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Effects of Morning Strength and Power Priming Exercises on Afternoon Physical and Cognitive Performance in Male Rugby Union Players",
-   "revista": "Eur J Sport Sci",
-   "autores": "Knight J, Russell M, Cunningham D et al.",
-   "tipo_estudo": "Ensaio clínico randomizado",
-   "destaque": "No changes were found for cognitive assessments (p > 0.05). Morning strength and power priming exercises combining heavy-load traditional and light-load ballistic exercises effectively enhanced vertical jump and sprint performance, but not cognitive performance, in the afternoon in male rugby union players.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "The objective of this study was to assess the effect of morning strength and power priming exercises on afternoon physical and cognitive performance in male rugby union players. On two occasions in a randomised, counterbalanced design, 25 male rugby union players completed morning physical (countermovement jump, 40 m linear sprint) and cognitive (rapid visual information processing; spatial working memory; paired associates of learning) assessments. Control (passive rest) or intervention (barbell back squat, 3 × 3 repetitions at 85% of one repetition maximum and barbell squat jump, 5 × 3 repetitions at 40% one repetition maximum) trials were implemented 5.5 h before afternoon assessments. Differences between morning and afternoon assessments were found in sprinting performance following intervention for 30 m fly (-0.08 ± 0.13 s, p = 0.004, ES: 0.615) and 40 m (-0.12 ± 0.17 s, p = 0.001, ES: 0.711) relative to control (0.03 ± 0.07 s, p = 0.022, ES: -0.476; 0.01 ± 0.09 s, p = 0.740, ES: -0.065, 30 m fly and 40 m, respectively). Afternoon countermovement jump flight time improved following intervention compared with control (2% vs. 0%, p = 0.012, ES: -0.53). No changes were found for cognitive assessments (p > 0.05). Morning strength and power priming exercises combining heavy-load traditional and light-load ballistic exercises effectively enhanced vertical jump and sprint performance, but not cognitive performance, in the afternoon in male rugby union players."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43006840/",
-   "doi": "https://doi.org/10.1002/ejsc.70286",
-   "data": "2026-11-10T00:00:00+00:00",
-   "temas": [
-    "cognicao"
-   ],
-   "visto_em": "2026-11-11T10:53:59.147733+00:00"
-  },
-  {
-   "id": "pmid-43009129",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Microglial, migrasomes promote high-fat diet-induced neurotoxicity",
-   "revista": "Metabolism",
-   "autores": "Qin Q, Liu Z, Kang X et al.",
-   "tipo_estudo": "",
-   "destaque": "These results uncover a metabolic-myelin-migrasome axis as a critical driver of neuronal injury and cognitive decline, identifying the blockade of microglial migrasome biogenesis as a potential therapeutic strategy for metabolism-associated neurological dysfunction.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "Systemic metabolic abnormalities are established drivers of cognitive decline, traditionally attributed to secondary sequelae of cerebrovascular dysfunction. However, cellular events linking early metabolic stress to subsequent neuronal injury and neurodegenerative processes remain poorly defined."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Here, we demonstrate that high-fat diet (HFD) triggers microglia to release pathogenic migrasomes (long-lived organelle-like vesicles) that promote neuronal injury, during an early phase of metabolic stress, before the emergence of overt dyslipidemia, hyperglycemia, and vascular pathology. We found that HFD feeding remodels the lipid environment of myelin-rich white matter and disrupts myelin homeostasis. Upon phagocytosis of this altered myelin, microglia generate migrasomes enriched with the neurotoxic alarmin S100A9. The pathogenicity of these vesicles was supported by complementary gain- and loss-of-function studies: intracerebral injection of HFD-induced microglial migrasomes was sufficient to impair cognition and induce neuronal injury in healthy mice, whereas Tspan9 conditional knockout in Cx3cr1-CreERT2 mice markedly reduced migrasome formation and thereby attenuated HFD-induced neurotoxicity. Mechanistically, we show that S100A9 is sorted into migrasomes post-myelin phagocytosis and is a critical mediator for their neurotoxic effects."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "These results uncover a metabolic-myelin-migrasome axis as a critical driver of neuronal injury and cognitive decline, identifying the blockade of microglial migrasome biogenesis as a potential therapeutic strategy for metabolism-associated neurological dysfunction."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43009129/",
-   "doi": "https://doi.org/10.1016/j.metabol.2026.156841",
-   "data": "2026-11-10T00:00:00+00:00",
-   "temas": [
-    "cognicao"
-   ],
-   "visto_em": "2026-11-11T10:53:59.147733+00:00"
-  },
-  {
-   "id": "pmid-43009033",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Miro1 and mitochondrial dysfunction in Huntington's disease: Emerging mechanistic links and therapeutic perspectives",
-   "revista": "Mitochondrion",
-   "autores": "Gupta S, Mandal S, Dipa P et al.",
-   "tipo_estudo": "Revisão",
-   "destaque": "However, this gain-of-function rescue does not establish endogenous Miro1 deficiency or demonstrate that Miro1 dysfunction is a primary driver of HD pathology. This review critically analyses the molecular mechanisms underlying mitochondrial dysfunction in HD, particularly Miro1, its implications for HD neurodegeneration, and its therapeutic potential.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Huntington's disease (HD) is a chronic, hereditary, and ultimately fatal neurological disorder that is transmitted in an autosomal dominant manner through an abnormal expansion of trinucleotide CAG repeats in the huntingtin gene, which encodes a mutant protein with an expanded polyglutamine tract. HD occurs in approximately 5-10 individuals per 100,000 people worldwide, and is associated with increasing motor dysfunction, cognitive decline and profound neuropsychiatric disorder with a selective vulnerability of the striatal medium spiny neurons. Early and integral to HD pathogenesis is mitochondrial dysfunction, before the onset of clinical symptoms and obvious neurodegeneration. In the context of mitochondrial regulation, the atypical Rho GTPase Miro1 has emerged as a key regulator that integrates mitochondrial motility, calcium sensing, fusion/fission dynamics, and mitophagy. Mutant huntingtin interferes with the assembly of motor-adaptor complexes containing Miro1, mitochondrial transport along axons, the regulation of motility arrest by Ca2+-sensing mechanisms, and the degradation of Miro1 by PINK1/Parkin, leading to impaired mitochondrial quality control and propagation of bioenergetic stress. These converging abnormalities are linked to molecular pathology characterised by mitochondrial mislocalization, insufficient mitochondrial turnover and synaptic failure resulting in selective degeneration of HD neurons. A study using zQ175 HD model mice demonstrated that Miro1overexpression partially rescued impaired anterograde mitochondrial transport in striatal neurons. However, this gain-of-function rescue does not establish endogenous Miro1 deficiency or demonstrate that Miro1 dysfunction is a primary driver of HD pathology. This review critically analyses the molecular mechanisms underlying mitochondrial dysfunction in HD, particularly Miro1, its implications for HD neurodegeneration, and its therapeutic potential."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43009033/",
-   "doi": "https://doi.org/10.1016/j.mito.2026.102235",
-   "data": "2026-11-10T00:00:00+00:00",
-   "temas": [
-    "cognicao"
-   ],
-   "visto_em": "2026-11-11T10:53:59.147733+00:00"
-  },
-  {
-   "id": "pmid-43008987",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Kraft lignin/polyethylene glycol-based non-isocyanate polyurethane films: Composition-tunable shape memory behavior",
-   "revista": "Int J Biol Macromol",
-   "autores": "Kim DY, Heo JW, Yang JW et al.",
-   "tipo_estudo": "",
-   "destaque": "Among the tested films, the film prepared at a 50:50 KL/PEG hydroxyl-equivalent ratio showed the most favorable balance between strength and extensibility, exhibiting a tensile strength of 2.78 ± 0.16 MPa and an elongation at break of 103.29 ± 3.96%. These findings suggest that systematically controlling the KL/PEG ratio is an effective strategy for designing lignin-derived NIPU films as thermally responsive shape-memory materials.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Growing concerns regarding fossil resource dependence and isocyanate-related health hazards have driven interest in bio-based, isocyanate-free polymer materials. Kraft lignin (KL), an abundant natural aromatic biopolymer, is a promising renewable polyol feedstock. However, lignin-rich polymer networks often suffer from brittleness and restricted chain mobility. This study aimed to develop KL/polyethylene glycol (PEG)-based non-isocyanate polyurethane (NIPU) films by balancing the rigid KL aromatic domains with flexible PEG-derived ether segments. Dimethyl carbonate and hexamethylenediamine (HMDA) were used to form carbamate-related structures via an isocyanate-free carbonate-amine route, with epichlorohydrin used as a crosslinker for film formation. The KL/PEG ratio was varied across seven hydroxyl-equivalent compositions to tune the rigid-flexible segment balance. Chemical and spectroscopic analyses supported the formation of carbamate linkages and incorporation of HMDA-derived nitrogen. The KL/PEG ratio strongly affected film morphology, wettability, thermal behavior, flexibility, tensile properties, shape-fixing/recovery behavior, and antioxidant activity. Among the tested films, the film prepared at a 50:50 KL/PEG hydroxyl-equivalent ratio showed the most favorable balance between strength and extensibility, exhibiting a tensile strength of 2.78 ± 0.16 MPa and an elongation at break of 103.29 ± 3.96%. These findings suggest that systematically controlling the KL/PEG ratio is an effective strategy for designing lignin-derived NIPU films as thermally responsive shape-memory materials."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43008987/",
-   "doi": "https://doi.org/10.1016/j.ijbiomac.2026.155222",
-   "data": "2026-11-10T00:00:00+00:00",
-   "temas": [
-    "cognicao"
    ],
    "visto_em": "2026-11-11T10:53:59.147733+00:00"
   },
@@ -28980,99 +29525,6 @@
    "visto_em": "2026-11-05T21:02:06.788010+00:00"
   },
   {
-   "id": "pmid-42971383",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Investigating the Toxicological Effects of 3-Phenoxybenzoic Acid Exposure on Sarcopenia via Integrated Network Toxicology, Machine Learning, Bioinformatics, and In Vitro Validation",
-   "revista": "Chem Biol Interact",
-   "autores": "Zhao P, Lu Y, Ma Z et al.",
-   "tipo_estudo": "",
-   "destaque": "Further functional assays and MYOM3 immunofluorescence analysis showed decreased intracellular ATP levels, increased intracellular Ca2+ levels, enhanced lipid peroxidation, and an overall reduction in MYOM3-positive fluorescence and MYOM3-positive myotube-like structures following 3-PBA exposure. These findings suggest that 3-PBA exposure is associated with disturbances in cellular energy status and Ca2+ homeostasis, oxidative injury, and altered myogenic structural characteristics, providing experimental support for its potential adverse effects on skeletal muscle cells and its possible relationship with sarcopenia.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "3-Phenoxybenzoic acid (3-PBA), a widespread degradation product of pyrethroid insecticides, poses potential health risks, but its mechanistic role in sarcopenia remains unclear. We integrated network toxicology, machine learning using LASSO, Elastic Net, random forest, and SVM-RFE, SHAP analysis, molecular docking, molecular dynamics simulation, and in vitro validation to investigate its underlying effects. A total of 119 candidate genes were prioritized, and five candidate hub genes (GOT2, HDAC4, NDUFS3, ORAI1, and PLIN3) were identified. Enrichment analyses indicated associations with energy metabolism, oxidative phosphorylation, muscle contraction, oxidative stress-related processes, and mitochondrial function. Molecular docking and MD simulations supported the plausibility of interactions between 3-PBA and selected hub proteins, while revealing distinct dynamic behaviors among the simulated complexes. In differentiating C2C12 cells, 3-PBA suppressed cell viability, increased Atrogin-1 and MuRF1 expression, decreased Myog mRNA expression, and altered the transcript levels of the five candidate hub genes. Further functional assays and MYOM3 immunofluorescence analysis showed decreased intracellular ATP levels, increased intracellular Ca2+ levels, enhanced lipid peroxidation, and an overall reduction in MYOM3-positive fluorescence and MYOM3-positive myotube-like structures following 3-PBA exposure. These findings suggest that 3-PBA exposure is associated with disturbances in cellular energy status and Ca2+ homeostasis, oxidative injury, and altered myogenic structural characteristics, providing experimental support for its potential adverse effects on skeletal muscle cells and its possible relationship with sarcopenia."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42971383/",
-   "doi": "https://doi.org/10.1016/j.cbi.2026.112410",
-   "data": "2026-11-02T00:00:00+00:00",
-   "temas": [
-    "sarcopenia"
-   ],
-   "visto_em": "2026-11-05T21:02:06.788010+00:00"
-  },
-  {
-   "id": "pmid-42970044",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Disability in chronic kidney disease",
-   "revista": "Int Urol Nephrol",
-   "autores": "Parmar MS",
-   "tipo_estudo": "Revisão",
-   "destaque": "Disability in CKD is common but historically studied piecemeal through isolated literatures. Shifting the paradigm to recognize disability as a unifying, assessable construct, rather than a by-product of individual complications, may enable earlier identification. This framework supports the implementation of structured, cross-domain assessments and coordinated rehabilitation and prevention strategies in routine nephrology care.",
-   "resumo": [
-    {
-     "rotulo": "Purpose",
-     "texto": "Frailty, sarcopenia, depression, and cognitive impairment are each well documented in chronic kidney disease (CKD) and have each been the subject of detailed, single-domain reviews, but are rarely considered together as a single construct that determines whether a patient can work, self-manage, and participate in decisions about their own care. This narrative review positions these overlapping yet distinct conditions within the World Health Organization International Classification of Functioning, Disability and Health (ICF) framework, arguing for a dedicated, cross-domain assessment pathway in nephrology."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "PubMed and Google Scholar were searched for literature (2006-2026) combining \"chronic kidney disease\" with \"disability\", \"frailty\", \"sarcopenia\", \"depression\", \"cognitive impairment\", \"employment\", and \"rehabilitation\". Reference lists were hand-searched. This synthesis focuses on epidemiology, mechanisms, assessment, and management, emphasizing data from 2022 to 2026. As a narrative review without formal risk-of-bias assessment, selection bias is an acknowledged limitation."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Disability in CKD arises from five overlapping categories-the risk factors for CKD, CKD-related complications, co-existing conditions, treatment-related factors, and multifactorial contributors, such as sarcopenia and frailty. Once established, disability is perpetuated by two structurally parallel, self-reinforcing processes: a physical spiral of fatigue, symptom burden, and deconditioning, and an economic spiral of employment loss and financial hardship. Validated tools assess individual domains, but no integrated, CKD-specific disability instrument exists. Kidney replacement therapy can trigger abrupt functional decline, while kidney transplantation may improve long-term function but can temporarily worsen early post-operative frailty. The ICF-derived WHODAS 2.0 remains underutilized in nephrology."
-    },
-    {
-     "rotulo": "Conclusion",
-     "texto": "Disability in CKD is common but historically studied piecemeal through isolated literatures. Shifting the paradigm to recognize disability as a unifying, assessable construct, rather than a by-product of individual complications, may enable earlier identification. This framework supports the implementation of structured, cross-domain assessments and coordinated rehabilitation and prevention strategies in routine nephrology care."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42970044/",
-   "doi": "https://doi.org/10.1007/s11255-026-05465-x",
-   "data": "2026-11-02T00:00:00+00:00",
-   "temas": [
-    "sarcopenia"
-   ],
-   "visto_em": "2026-11-05T21:02:06.788010+00:00"
-  },
-  {
-   "id": "pmid-42968444",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Height, Weight, and BMI Muscle Mass Adjustment for Sarcopenic Obesity: Differential Associations with Functional Outcomes among Healthy Asian Older Adults",
-   "revista": "Ann Geriatr Med Res",
-   "autores": "Koh JEJ, Lim JP, Chia JQ et al.",
-   "tipo_estudo": "",
-   "destaque": "ALM adjustment methods identify overlapping but not identical SO phenotypes and show different patterns of association with functional outcomes. These exploratory findings suggest that ALM adjustment may influence the clinical phenotype identified as SO, but do not establish the superiority of any single method and require confirmation in larger longitudinal studies.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "The optimal method of adjusting appendicular lean mass (ALM) for sarcopenic obesity (SO) remains uncertain. Height²-adjusted ALM reflects absolute muscle deficit, whereas weight- and body mass index (BMI)-adjusted approaches capture relative muscle insufficiency in the context of adiposity. We examined whether associations between SO and functional outcomes differ according to ALM adjustment method."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "We conducted a cross-sectional analysis of 300 community-dwelling older adults from the GeriLABS-2 cohort in Singapore (mean age 67.4±7.1 years; 68.7% female). Body composition was assessed using dual-energy X-ray absorptiometry. SO was defined using ALM adjusted by height², weight, and BMI (Foundation for the National Institutes of Health [FNIH] and Asian Working Group for Sarcopenia 2025 cutoffs). Exploratory multivariable logistic regression evaluated associations with Short Physical Performance Battery (SPPB), gait speed, falls risk, social activity, and self-rated health."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "SO prevalence ranged from 5.3% to 7.3% across definitions. Overall four-group agreement was very good (κ=0.87-0.95), although SO-specific agreement was lower (κ=0.61-0.90). SO was associated with low SPPB across all definitions. Slower gait speed was associated with SO for height² and BMI-FNIH definitions. Increased falls risk was observed only with BMI-based definitions (FNIH: OR=3.54, 95% CI:1.05-11.90; AWGS: OR=3.34, 95% CI: 1.02-10.97)."
-    },
-    {
-     "rotulo": "Conclusion",
-     "texto": "ALM adjustment methods identify overlapping but not identical SO phenotypes and show different patterns of association with functional outcomes. These exploratory findings suggest that ALM adjustment may influence the clinical phenotype identified as SO, but do not establish the superiority of any single method and require confirmation in larger longitudinal studies."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42968444/",
-   "doi": "https://doi.org/10.4235/agmr.26.0100",
-   "data": "2026-11-02T00:00:00+00:00",
-   "temas": [
-    "sarcopenia"
-   ],
-   "visto_em": "2026-11-05T21:02:06.788010+00:00"
-  },
-  {
    "id": "pmid-42968811",
    "fonte": "PubMed",
    "tipo_fonte": "artigo",
@@ -29220,41 +29672,6 @@
    "visto_em": "2026-11-05T21:02:06.788010+00:00"
   },
   {
-   "id": "pmid-42967254",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Osteoporosis, sarcopenia, locomotive syndrome, and frailty in age-related spinal kyphosis",
-   "revista": "J Bone Miner Metab",
-   "autores": "Tanishima S, Wada T, Nagashima H",
-   "tipo_estudo": "Revisão",
-   "destaque": "Assessment should include bone mineral density, vertebral fracture status, regional and global sagittal alignment, trunk muscle function, and mobility. Management should combine appropriate osteoporosis treatment, trunk-focused exercise, posture training, and nutritional support. Further longitudinal and interventional studies are needed to clarify causal relationships and determine whether treatment preserves mobility and independence.",
-   "resumo": [
-    {
-     "rotulo": "Introduction",
-     "texto": "Age-related kyphosis is a common manifestation of musculoskeletal aging associated with falls, mobility decline, reduced participation, and respiratory compromise in severe cases. This narrative review summarizes its relationships with osteoporosis, sarcopenia, locomotive syndrome, and frailty."
-    },
-    {
-     "rotulo": "Materials And Methods",
-     "texto": "PubMed/MEDLINE was searched for English-language publications from database inception through December 31, 2025. Relevant evidence was reviewed narratively."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Observational studies indicate that osteoporosis-associated vertebral fragility is an important structural contributor to kyphotic progression through clinically apparent or unrecognized vertebral fractures and progressive vertebral deformity. Degenerative disc changes and local trunk muscle dysfunction may also contribute through altered spinal loading and reduced active postural support. Evidence linking generalized sarcopenia to kyphosis remains inconsistent, whereas local trunk muscle dysfunction and poor paraspinal muscle quality may be more directly relevant. Kyphosis may coexist with locomotive syndrome and physical frailty, but these associations do not establish causality."
-    },
-    {
-     "rotulo": "Conclusion",
-     "texto": "Assessment should include bone mineral density, vertebral fracture status, regional and global sagittal alignment, trunk muscle function, and mobility. Management should combine appropriate osteoporosis treatment, trunk-focused exercise, posture training, and nutritional support. Further longitudinal and interventional studies are needed to clarify causal relationships and determine whether treatment preserves mobility and independence."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42967254/",
-   "doi": "https://doi.org/10.1007/s00774-026-01774-4",
-   "data": "2026-11-01T00:00:00+00:00",
-   "temas": [
-    "sarcopenia"
-   ],
-   "visto_em": "2026-11-05T21:02:06.788010+00:00"
-  },
-  {
    "id": "pmid-42966498",
    "fonte": "PubMed",
    "tipo_fonte": "artigo",
@@ -29326,84 +29743,6 @@
    "data": "2026-10-31T00:00:00+00:00",
    "temas": [
     "obesidade"
-   ],
-   "visto_em": "2026-11-05T21:02:06.788010+00:00"
-  },
-  {
-   "id": "pmid-42964780",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Inflammation factors mediate association of muscle mass and erectile dysfunction: NHANES 2001-2004",
-   "revista": "Sex Med",
-   "autores": "Wang Z, Zheng X, Wang H et al.",
-   "tipo_estudo": "",
-   "destaque": "Current research suggests that increased muscle mass is associated with a reduced risk of ED, and that systemic inflammation mediates this relationship to some extent.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "Erectile dysfunction (ED) constitutes a global male health issue. Current evidence indicates that low muscle mass may exacerbate insulin resistance and vascular endothelial damage via inflammatory cascades, both of which are established determinants of ED. The relationship between muscle distribution and its effect on ED remains unclear."
-    },
-    {
-     "rotulo": "Aim",
-     "texto": "This study aimed to examine the association between muscle mass and ED prevalence and evaluate potential mediation by inflammatory biomarkers."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "The study analyzed data from 2217 participants in the National Health and Nutrition Examination Survey (NHANES). Appendicular lean mass (ALM) is the total lean mass of the limbs. The Appendicular Skeletal Mass Index (ASMI) is calculated as ALM divided by height in meters squared. The association between ASMI and ED prevalence was evaluated through weighted logistic regression and subgroup analyses. Mediation analyses were conducted to examine the potential mediating roles of inflammatory markers in the relationship between ASMI and ED prevalence."
-    },
-    {
-     "rotulo": "Outcomes",
-     "texto": "Compared with the non-ED group, patients with ED exhibited significantly lower ASMI; Monocytes mediated the association between ASMI, vigorous activity, and ED."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Patients diagnosed with ED exhibited significantly lower ALM compared to those in the non-ED group (25.27 ± 4.87 kg vs 27.35 ± 4.52 kg, P < .001). Participants in the highest ASMI tertile (Q3) had a 39.6% lower ED risk compared with those in Q1 (OR = 0.606, 95% CI, 0.396-0.925, P = .033). Restricted cubic spline analysis showed that there was a nonlinear relationship between ASMI and ED in the fully adjusted model 3 (P = .047). Except for drinking status, no statistically significant interactions were observed in any subgroup (P > .05). Vigorous activity showed a significant negative correlation with ED prevalence (OR = 0.604, 95% CI, 0.418-0.873, P = .013). Monocytes mediated 1.76% and 2.01% of the association between ASMI, vigorous activity, and ED, respectively."
-    },
-    {
-     "rotulo": "Clinical Implications",
-     "texto": "Early screening for sarcopenia and ED, followed by resistance training and anti-inflammatory interventions, may provide a comprehensive approach to protecting muscle mass and erectile health."
-    },
-    {
-     "rotulo": "Strengths And Limitations",
-     "texto": "Studies utilizing nationally representative databases to investigate the association between muscle mass and ED remain insufficiently explored, a gap that this research aims to fill. The diagnosis of ED relied on participant self-report via questionnaire, which may lead to underreporting or misclassification bias due to psychological factors."
-    },
-    {
-     "rotulo": "Conclusion",
-     "texto": "Current research suggests that increased muscle mass is associated with a reduced risk of ED, and that systemic inflammation mediates this relationship to some extent."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42964780/",
-   "doi": "https://doi.org/10.1093/sexmed/qfag017",
-   "data": "2026-10-31T00:00:00+00:00",
-   "temas": [
-    "sarcopenia"
-   ],
-   "visto_em": "2026-11-05T21:02:06.788010+00:00"
-  },
-  {
-   "id": "pmid-42964394",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Macrophage reprogramming in degenerative musculoskeletal diseases: From tissue-niche biology to therapeutic translation",
-   "revista": "J Orthop Translat",
-   "autores": "Wang C, Chen Y, Ren D et al.",
-   "tipo_estudo": "Revisão",
-   "destaque": "This Review provides a disease-niche-adapted framework for evaluating macrophage reprogramming in degenerative musculoskeletal diseases. By linking disease-specific macrophage tasks with regulatory mechanisms, therapeutic entry points, causal validation, delivery feasibility, and tissue-relevant endpoints, this framework may help guide both the design and translational assessment of macrophage-targeted interventions for musculoskeletal degeneration.",
-   "resumo": [
-    {
-     "rotulo": "Unlabelled",
-     "texto": "Degenerative musculoskeletal diseases (DMSDs), including osteoarthritis (OA), osteoporosis (OP), intervertebral disc degeneration (IVDD), and sarcopenia (SP), impose a major burden through pain, structural deterioration, mobility loss, fracture risk, and functional decline. Although these disorders are often grouped as age-related musculoskeletal conditions, they arise from distinct tissue niches and cannot be explained by a single pathogenic mechanism. Macrophages occupy a central position at the interface between degenerative stress and tissue outcome, but their functions extend far beyond a binary M1/M2 polarization model. This Review proposes a disease-niche-adapted framework for macrophage reprogramming in DMSDs. In this framework, macrophages are interpreted according to the pathological tasks they perform within each tissue environment: inflammatory amplification and pain-related synovial crosstalk in OA, osteoimmune remodeling in OP, immune-barrier disruption and macrophage-nucleus pulposus (NP) cell feedback in IVDD, and impaired regenerative support in aging muscle in SP. We discuss how macrophage functional states are shaped by transcriptional and epigenetic regulation, immunometabolic rewiring, inflammatory signaling, autophagy and organelle quality control, and local niche-derived cues. Therapeutic strategies are then evaluated according to whether they interrupt upstream niche stress, redirect inflammatory and metabolic decoding, restore quality-control capacity, or reshape macrophage-mediated tissue communication. Finally, we propose that macrophage-targeted therapy should be assessed through a hierarchy of evidence, progressing from marker changes to functional reprogramming, macrophage-causal validation, and disease-specific structural or functional improvement. This framework may help convert macrophage plasticity from a broad immunological concept into a more precise, testable, and disease-adapted therapeutic strategy for musculoskeletal degeneration."
-    },
-    {
-     "rotulo": "The Translational Potential Of This Article",
-     "texto": "This Review provides a disease-niche-adapted framework for evaluating macrophage reprogramming in degenerative musculoskeletal diseases. By linking disease-specific macrophage tasks with regulatory mechanisms, therapeutic entry points, causal validation, delivery feasibility, and tissue-relevant endpoints, this framework may help guide both the design and translational assessment of macrophage-targeted interventions for musculoskeletal degeneration."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42964394/",
-   "doi": "https://doi.org/10.1016/j.jot.2026.101244",
-   "data": "2026-10-31T00:00:00+00:00",
-   "temas": [
-    "sarcopenia"
    ],
    "visto_em": "2026-11-05T21:02:06.788010+00:00"
   },
