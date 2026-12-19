@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18T16:06:11.543518+00:00",
+ "atualizado_em": "2026-12-19T15:24:04.890460+00:00",
  "titulo": "Feed Científico Cabeça de Dona",
  "subtitulo": "Ciência nova, todo dia, sobre o que move a sua saúde",
  "temas": [
@@ -358,13 +358,565 @@
    "visto_em": "2026-12-18T16:06:11.543518+00:00"
   },
   {
+   "id": "pmid-43209280",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Discovery of Glucose-Dependent Insulinotropic Polypeptide Receptor (GIPR) Small-Molecule Antagonist Clinical Candidate PF-07976016 as a Treatment of Obesity",
+   "revista": "J Med Chem",
+   "autores": "Filipski KJ, Amar NLA, Balesano A et al.",
+   "tipo_estudo": "",
+   "destaque": "PF-07976016 also demonstrated additional body weight loss when combined with GLP-1R agonist liraglutide. In a first-in-human clinical study, PF-07976016 showed a half-life of 19-23 h, with a pharmacokinetic profile amenable to once-daily oral administration.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Antagonism of glucose-dependent insulinotropic polypeptide (GIP) receptor (GIPR) as an obesity treatment is supported by genetic loss-of-function mutation data in both mice and humans. A high throughput screen using a functional cAMP assay in GIPR-expressing cells led to the identification of a new proline-based series of GIPR antagonists. Optimization resulted in clinical candidate PF-07976016 (9). PF-07976016 demonstrated low nanomolar in vitro potency at GIPR across binding and functional assays, an insurmountable non-competitive mechanism of action, and selectivity over related GPCRs. In mice PF-07976016 showed functional antagonism of GIP's effect to acutely reduce plasma glucose in response to a glucose challenge and displayed prevention of weight gain upon chronic administration in a diet-induced obese mouse model. PF-07976016 also demonstrated additional body weight loss when combined with GLP-1R agonist liraglutide. In a first-in-human clinical study, PF-07976016 showed a half-life of 19-23 h, with a pharmacokinetic profile amenable to once-daily oral administration."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43209280/",
+   "doi": "https://doi.org/10.1021/acs.jmedchem.6c02746",
+   "data": "2026-12-18T00:00:00+00:00",
+   "temas": [
+    "obesidade"
+   ],
+   "visto_em": "2026-12-19T15:24:04.890460+00:00"
+  },
+  {
+   "id": "pmid-43212063",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Muscle Mass Loss and Body Composition Changes With GLP-1 Receptor Agonist Therapy: Evidence From DXA and MRI Studies",
+   "revista": "Clin Obes",
+   "autores": "Urbina J, Davis G, Spurbeck N et al.",
+   "tipo_estudo": "Revisão",
+   "destaque": "Limited MRI evidence shows concurrent reductions in muscle volume and fat infiltration. The clinical significance of these changes and effective strategies for preserving muscle require further investigation.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "GLP-1 receptor agonists (GLP-1RAs) are widely used for obesity and Type 2 diabetes mellitus. While their efficacy in producing weight loss is established, concerns remain about lean mass loss and its clinical relevance, particularly in patients at risk for sarcopenia. We searched five databases (January 2016-March 2026) for original studies evaluating body composition during GLP-1-based therapy using dual-energy X-ray absorptiometry (DXA) or magnetic resonance imaging (MRI). Only peer-reviewed studies in adults with obesity and/or Type 2 diabetes reporting primary body composition data were included. Exploratory quantitative synthesis was performed to summarise trends across studies. Eight studies (1,660 participants) met inclusion criteria: six DXA-based (n=1,286) and two MRI-based (n = 374). Weight loss was predominantly attributable to fat loss, with lean mass accounting for approximately 25%-40% of total weight lost in several DXA studies. Both MRI studies reported reductions in thigh muscle volume and muscle fat infiltration. Evidence on physical function was limited. Lean mass loss during GLP-1-based therapy should not be equated with skeletal muscle loss or functional impairment. Limited MRI evidence shows concurrent reductions in muscle volume and fat infiltration. The clinical significance of these changes and effective strategies for preserving muscle require further investigation."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43212063/",
+   "doi": "https://doi.org/10.1111/cob.70138",
+   "data": "2026-12-18T00:00:00+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-12-19T15:24:04.890460+00:00"
+  },
+  {
+   "id": "pmid-43211321",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Intensive care unit admission decision-making in geriatric patients: an emergency department perspective",
+   "revista": "Geriatr Nurs",
+   "autores": "Uzer B",
+   "tipo_estudo": "Revisão",
+   "destaque": "In addition, management challenges, outcomes, and the importance of early palliative care integration are discussed. A multidisciplinary, frailty-centered approach is proposed as a forward-looking framework to improve decision quality, align care with patient values, and ensure sustainable use of critical care resources in aging societies.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "The proportion of very old adults is rapidly increasing worldwide, leading to a growing number of emergency department (ED) presentations and intensive care unit (ICU) admissions. ICU decision-making in this population is complex and cannot rely on chronological age alone. Very old patients frequently present with atypical symptoms, multimorbidity, polypharmacy, and reduced physiological reserve, all of which complicate triage and prognosis. Current evidence demonstrates that frailty, baseline functional status, comorbidity burden, and sarcopenia are stronger predictors of short- and long-term outcomes than traditional ICU severity scores. This review examines ICU admission decisions for very old patients from the ED perspective, integrating clinical, functional, and ethical dimensions. The role of frailty assessment tools, prognostic markers, and goals-of-care discussions is emphasized. In addition, management challenges, outcomes, and the importance of early palliative care integration are discussed. A multidisciplinary, frailty-centered approach is proposed as a forward-looking framework to improve decision quality, align care with patient values, and ensure sustainable use of critical care resources in aging societies."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43211321/",
+   "doi": "https://doi.org/10.1016/j.gerinurse.2026.104487",
+   "data": "2026-12-18T00:00:00+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-12-19T15:24:04.890460+00:00"
+  },
+  {
+   "id": "pmid-43209871",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Marine-derived protein products for sarcopenia and their potential interaction with exercise through the gut-muscle axis",
+   "revista": "Food Funct",
+   "autores": "Chen L, Mao Y, Sun S et al.",
+   "tipo_estudo": "Revisão",
+   "destaque": "Current evidence remains insufficient to establish marine-specific clinical benefits or synergistic effects with exercise. The proposed framework organizes existing evidence and identifies priorities for product characterization, mechanistic validation, and clinical evaluation, providing a basis for assessing how marine-derived protein products might complement established nutritional and exercise strategies for sarcopenia.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Marine-derived protein products are potential nutritional adjuncts for sarcopenia management, although their clinical value and mechanisms remain uncertain. This narrative review summarizes the gastrointestinal fate of marine-derived protein products and discusses their potential actions along the gut-muscle axis and their interaction with exercise within a proposed nutritional priming-exercise sensitization framework. Nutritional priming encompasses product-related changes in nutrient availability and intestinal signaling, whereas exercise sensitization refers to enhanced muscle responsiveness to amino acids after contractile activity. Whether this responsiveness extends to gut-derived microbial or endocrine signals remains unresolved. Particular attention is given to distinguishing general protein nutrition from peptide-specific and gut-mediated actions, considering product composition, digestion, microbial biotransformation, and verified exposure. Skeletal muscle Ca2+ handling is discussed as a candidate interface linking these inputs to muscle function, with the microbiota-serotonin-Ca2+ route treated as an unvalidated subpathway. Current evidence remains insufficient to establish marine-specific clinical benefits or synergistic effects with exercise. The proposed framework organizes existing evidence and identifies priorities for product characterization, mechanistic validation, and clinical evaluation, providing a basis for assessing how marine-derived protein products might complement established nutritional and exercise strategies for sarcopenia."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43209871/",
+   "doi": "https://doi.org/10.1039/d6fo04801c",
+   "data": "2026-12-18T00:00:00+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-12-19T15:24:04.890460+00:00"
+  },
+  {
+   "id": "pmid-43210066",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "The New Treatment Landscape for Obstructive Sleep Apnea: A Review of Incretin-Based Therapy Integration Into Sleep Medicine",
+   "revista": "R I Med J (2013)",
+   "autores": "Greene RA, Feret DD, Radu O",
+   "tipo_estudo": "",
+   "destaque": "The approval of tirzepatide, a dual glucagon-like peptide 1 (GLP-1)/glucose- dependent insulinotropic polypeptide (GIP) receptor agonist, for adults with obesity and moderate to severe OSA represents a significant pharmacological advancement in the treatment of OSA and introduces new considerations for prescribing clinicians. In this review, we evaluate the evidence for incretin-based therapies in OSA, including tirzepatide and emerging agents, and provide a practical guide for clinical implementation, including candidate selection using endotyping data, contraindications, initiation and dose titration, outcome monitoring, adverse effect management, the role of multidisciplinary lifestyle intervention, and strategies to navigate treatment access barriers.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Obstructive sleep apnea (OSA) and obesity share a complex, bidirectional relationship with significant implications for morbidity and mortality. Although weight loss is a recommended therapeutic target for patients with OSA and obesity, achieving and sustaining meaningful weight reduction remains challenging. The approval of tirzepatide, a dual glucagon-like peptide 1 (GLP-1)/glucose- dependent insulinotropic polypeptide (GIP) receptor agonist, for adults with obesity and moderate to severe OSA represents a significant pharmacological advancement in the treatment of OSA and introduces new considerations for prescribing clinicians. In this review, we evaluate the evidence for incretin-based therapies in OSA, including tirzepatide and emerging agents, and provide a practical guide for clinical implementation, including candidate selection using endotyping data, contraindications, initiation and dose titration, outcome monitoring, adverse effect management, the role of multidisciplinary lifestyle intervention, and strategies to navigate treatment access barriers."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43210066/",
+   "doi": "",
+   "data": "2026-12-18T00:00:00+00:00",
+   "temas": [
+    "tirzepatida"
+   ],
+   "visto_em": "2026-12-19T15:24:04.890460+00:00"
+  },
+  {
+   "id": "pmid-43210697",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Calcium, phosphate and parathyroid hormone homeostasis during GLP-1-based pharmacotherapy: a narrative review and evidence-gap analysis",
+   "revista": "Curr Med Res Opin",
+   "autores": "Dimassi O",
+   "tipo_estudo": "Revisão",
+   "destaque": "Current evidence does not establish a consistent direct disturbance of calcium, phosphate or PTH. Risk-based biochemical assessment is a precautionary author interpretation, not a formal guideline recommendation.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Glucagon-like peptide-1 receptor agonists (GLP-1RAs) and tirzepatide are used to treat type 2 diabetes and obesity, but their effects on mineral homeostasis remain incompletely characterized. This narrative review synthesizes randomized trials, longitudinal studies, real-world cohorts, human physiological experiments and mineral-related case reports. In a 44-week randomized study, there were no significant adjusted between-group differences in fasting calcium or phosphate. A small uncontrolled cohort reported no significant changes in calcium, phosphate, PTH or 25-hydroxyvitamin D after 12 months of dulaglutide or semaglutide. A propensity-matched TriNetX analysis reported lower coded/threshold-defined hypocalcemia but higher hypercalcemia among GLP-1RA-exposed patients; unusually large associations with mortality and hospitalization raise substantial concerns about residual confounding. Additional active-comparator studies in chronic kidney disease and a target-trial emulation reported divergent associations with mineral outcomes, without establishing drug-specific causality. Human calcitonin studies have generally not shown clinically meaningful elevations with liraglutide or exenatide; recent small prospective tirzepatide cohorts observed modest increases that remained low in absolute terms. Case reports describe hypercalcemia with tirzepatide or semaglutide in the presence of renal impairment, thiazides, calcium/active-vitamin-D exposure or volume depletion, and hypomagnesemia-associated hypocalcemia during or shortly after semaglutide or liraglutide treatment. These reports do not establish causality. Acute GIP studies support biological plausibility for effects on bone turnover but cannot be extrapolated to chronic dual-receptor agonism. Current evidence does not establish a consistent direct disturbance of calcium, phosphate or PTH. Risk-based biochemical assessment is a precautionary author interpretation, not a formal guideline recommendation."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43210697/",
+   "doi": "https://doi.org/10.1080/03007995.2026.2779983",
+   "data": "2026-12-18T00:00:00+00:00",
+   "temas": [
+    "tirzepatida"
+   ],
+   "visto_em": "2026-12-19T15:24:04.890460+00:00"
+  },
+  {
+   "id": "pmid-43210071",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Pregnancy-Onset Sleep-Disordered Breathing Impacts Cortisol Regulation in Pregnancy",
+   "revista": "R I Med J (2013)",
+   "autores": "Bourjeily G, Butler R, Marsit C et al.",
+   "tipo_estudo": "",
+   "destaque": "This study demonstrates that OSA is associated with significant alterations in cortisol regulation in late pregnancy, specifically reduced maternal cortisol output and reduced DNA methylation of 11βHSD1, offering potential mechanistic pathways for adverse outcomes.",
+   "resumo": [
+    {
+     "rotulo": "Study Objectives",
+     "texto": "Maternal sleep-disordered breathing (SDB) is an independent risk factor for adverse perinatal outcomes. However, mechanistic data examining the association are scarce. We aimed to examine whether de novo maternal SDB impacts cortisol regulation in women at risk."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "Pregnant women at risk for SDB who tested negative for obstructive sleep apnea (OSA) by in-home sleep apnea testing in early pregnancy were enrolled and had repeat testing in the third trimester (3T) of pregnancy. Salivary cortisol across the day was collected at the two time points in pregnancy. A subset of consecutive women who agreed to have placental tissue collected at the time of delivery had quantitative pyrosequencing performed to assess DNA methylation of 11β-hydroxysteroid dehydrogenase-1 (11βHSD1) and 11βHSD2."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Seventy-five consecutive women with a mean BMI of 35 (SD, 5) kg/m2 and no OSA by apnea hypopnea index (AHI) criteria in the first trimester (1T) were included; 43% developed OSA by the third trimester (3T). After adjusting for maternal age, BMI, and stress symptoms, AHI-3T and oxygen desaturation index (ODI) were significantly associated with cortisol AUCg 3T (B = -2.69; P = .010) and (B = -0.32; P = .035), respectively. One-way ANOVA revealed that women with OSA displayed a significantly lower cortisol AUCg 3T (F = 4.41; P = .040). AHI-3T was significantly associated with placental 11βHSD1 methylation (B = -2.80; P = .019)."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "This study demonstrates that OSA is associated with significant alterations in cortisol regulation in late pregnancy, specifically reduced maternal cortisol output and reduced DNA methylation of 11βHSD1, offering potential mechanistic pathways for adverse outcomes."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43210071/",
+   "doi": "",
+   "data": "2026-12-18T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-19T15:24:04.890460+00:00"
+  },
+  {
+   "id": "pmid-43212158",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Effects of Singing on Mucosal Immunity and Stress Biomarkers: A Scoping Review",
+   "revista": "J Voice",
+   "autores": "Bienhold GJ, Moreira EA, Holm JR et al.",
+   "tipo_estudo": "Revisão",
+   "destaque": "Singing appears to influence stress-responsive endocrine activity in a context-dependent manner, with the most consistent evidence for cortisol reduction in low-stress settings and for sIgA elevation following active participation. Future research should incorporate adequately powered randomized designs that pair direct measures of immune-cell activity with endocrine biomarkers, with attention to diurnal sampling and performance context.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Singing is a universal human behavior that engages respiratory, laryngeal, and neuroendocrine systems simultaneously. Growing interest has positioned singing as a low-cost adjunct to clinical and preventive care, with secretory immunoglobulin A (sIgA), cortisol, and oxytocin emerging as the most frequently studied biomarkers. Prior reviews have organized this literature by population rather than by experimental contrast, leaving the mechanisms underlying biological effects unclear. The present review organizes studies primarily by experimental contrast, with subsequent broadening of this framework to incorporate relevant studies that met the inclusion criteria but extended beyond the comparative framework."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "A scoping review was conducted following PRISMA-ScR guidelines. PubMed, EBSCOhost, and Scopus were searched in April 2026 using two complementary strings targeting singing and immune-related biomarkers. Eligible studies were peer-reviewed, English-language reports involving human participants and singing as the primary intervention, with at least one immune biomarker outcome. Thirty-one studies met the inclusion criteria. Findings were synthesized narratively and organized primarily by experimental contrast."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Across the 31 included studies, salivary cortisol was the most consistently assessed biomarker and decreased following low-stress community and rehearsal-based singing, with elevations observed during live performance. Salivary sIgA increased following active singing relative to passive listening and reached its largest increase during live performance. Oxytocin responses were highly context-dependent, with increases observed in some community choir settings and decreases or null effects in elite performance contexts. Cytokine and T-cell data remained sparse, with multi-marker cytokine panels reported in only two studies and direct T-cell assessment absent from the included literature."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "Singing appears to influence stress-responsive endocrine activity in a context-dependent manner, with the most consistent evidence for cortisol reduction in low-stress settings and for sIgA elevation following active participation. Future research should incorporate adequately powered randomized designs that pair direct measures of immune-cell activity with endocrine biomarkers, with attention to diurnal sampling and performance context."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43212158/",
+   "doi": "https://doi.org/10.1016/j.jvoice.2026.10.034",
+   "data": "2026-12-18T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-19T15:24:04.890460+00:00"
+  },
+  {
+   "id": "pmid-43211743",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Understanding Factors Associated With Urologist Retirement: New Insights from the 2024 AUA Census",
+   "revista": "Urology",
+   "autores": "Patel TH, Glick HR, Nam CS et al.",
+   "tipo_estudo": "",
+   "destaque": "To our knowledge, this is the first study to highlight that retirement planning differs across generations and gender. Younger and female urologists were more likely to identify personal factors as influences on earlier retirement, while older urologists more frequently cited call and administrative burden. These findings identify potentially modifiable factors that may inform targeted retention strategies and workforce planning.",
+   "resumo": [
+    {
+     "rotulo": "Objectives",
+     "texto": "To evaluate and provide updated insight on factors associated with early versus delayed retirement among practicing US urologists. Prior studies examining retirement planning among urologists rely on older AUA Census data that may not reflect contemporary practice patterns, physician burnout, or evolving expectations regarding work-life balance."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "Responses from the 2024 AUA Census were weighted using post-stratification techniques to account for non-response bias by gender, location, certification status, and years since certification. Chi-square analyses were performed to identify demographic and practice characteristics associated with retirement intentions."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "1,729 urologists completed the 2024 AUA Census. Mean planned retirement age was 67.1 years, with 50.8% planning to retire at 66 or older. The most common motivations to practice beyond age 65 included enjoyment of practicing medicine (50.7%), financial considerations (24.8%), and mental stimulation (14%). Younger urologists (<45) identified personal choice, fulfillment, and family considerations as influences on retirement before age 65 (73.7%); this was especially common among young women (85.8%). Older urologists (≥45) cited call and administrative burden as most influential for early retirement."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "To our knowledge, this is the first study to highlight that retirement planning differs across generations and gender. Younger and female urologists were more likely to identify personal factors as influences on earlier retirement, while older urologists more frequently cited call and administrative burden. These findings identify potentially modifiable factors that may inform targeted retention strategies and workforce planning."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43211743/",
+   "doi": "https://doi.org/10.1016/j.urology.2026.12.009",
+   "data": "2026-12-18T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-19T15:24:04.890460+00:00"
+  },
+  {
+   "id": "pmid-43211559",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "When work loses meaning: Examining alienation, burnout, and job performance in universities",
+   "revista": "Acta Psychol (Amst)",
+   "autores": "Ashraf MA, Atiq H, Saleem K et al.",
+   "tipo_estudo": "",
+   "destaque": "Multi-group analysis further showed stronger indirect effects among females than males for powerlessness (B = -0.29 vs. -0.11, z = 2.23, p < .05) and meaninglessness (B = -0.27 vs. -0.10, z = 2.10, p < .05). The results emphasize the need for a supportive working climate, managing burnout, and creating gender-inclusive institutional policies as strategies to enhance employee well-being and organizational performance in higher educational institutions.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "This study examines the relationships between work alienation and job performance, including the indirect role of job burnout and the moderating role of gender in higher education institutions. The study adopts the Job Demands-Resources (JD-R) model as the theoretical framework for studying work powerlessness and work meaninglessness as manifestations of chronic deprivation of autonomy, control, and meaningful work resources that could exhaust employees' emotional resources and affect their work effectiveness. A total of 317 academic and administrative staff members of public sector universities were sampled for data collection, and structural equation modeling was used for analysis. The results showed that work powerlessness (β = 0.36, p < .01) and work meaninglessness (β = 0.35, p < .01) were positively associated with job burnout, which in turn was negatively associated with job performance (β = -0.45, p < .01). The significant indirect effects of powerlessness (β = -0.16) and meaninglessness (β = -0.17), together with their non-significant direct paths, supported indirect-only mediation through burnout. Multi-group analysis further showed stronger indirect effects among females than males for powerlessness (B = -0.29 vs. -0.11, z = 2.23, p < .05) and meaninglessness (B = -0.27 vs. -0.10, z = 2.10, p < .05). The results emphasize the need for a supportive working climate, managing burnout, and creating gender-inclusive institutional policies as strategies to enhance employee well-being and organizational performance in higher educational institutions."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43211559/",
+   "doi": "https://doi.org/10.1016/j.actpsy.2026.108327",
+   "data": "2026-12-18T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-19T15:24:04.890460+00:00"
+  },
+  {
+   "id": "pmid-43211188",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Impact of Ambient Voice Technology in National Health Service Outpatient Care: Replicable Protocol for a Mixed Methods Service Evaluation",
+   "revista": "JMIR Res Protoc",
+   "autores": "Aveyard N, Kennedy N, Kerans A et al.",
+   "tipo_estudo": "",
+   "destaque": "This evaluation will provide real-world evidence on the impact, acceptability, and scalability of AVT in outpatient care. It will also develop a reproducible evaluation framework using routinely available EHR analytics and standardized instruments that other health care organizations, particularly those using Epic, can adopt to assess AVT implementation.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "The National Health Service (NHS) faces unprecedented outpatient backlogs owing to the legacy of COVID-19 and systemic pressures, including workforce shortages and rising health care use. Documentation demands within electronic health records (EHRs) contribute to reduced clinical capacity, clinician burnout, and diminished patient-clinician communication. Ambient AI documentation tools, which passively capture consultations and generate structured clinical notes, have shown promise in improving efficiency and satisfaction, but real-world evidence remains limited."
+    },
+    {
+     "rotulo": "Objective",
+     "texto": "This service evaluation aims to assess the implementation and impact of an ambient voice technology (AVT) scribe across outpatient specialties at a large NHS university health care trust. Assessment covers 4 domains: productivity, clinician experience, patient experience, and documentation quality, with a supplementary evaluation of the primary-secondary care communication interface."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "This mixed methods service evaluation uses a phased rollout of AVT integrated with the Epic EHR across NHS outpatient specialties. The primary outcome is total EHR activity time per encounter, derived from Epic Caboodle analytics and compared between AVT-assisted and standard encounters using mixed-effects linear regression. The first 30 days of AVT use per clinician are excluded as a familiarization period; a within-clinician fixed-effects model is the principal sensitivity analysis. Documentation activity time (Notes and Communication Management) is the key secondary outcome. Other productivity outcomes include same-day encounter closure, same-day documentation completion, out-of-hours EHR activity, patients seen per clinician-day, and time to finalized clinic letter. A staggered difference-in-differences analysis estimates the effect of AVT availability. Clinician experience is assessed through anonymized surveys using the National Aeronautics and Space Administration Task Load Index and Mini-Z 2.0, while sustained AVT use is monitored as an indicator of usability. Patient experience is assessed through patient-reported experience measures. Documentation quality is assessed by blinded reviewers using the Sheffield Assessment Instrument for Letters, and the primary-secondary care interface is evaluated using a Delphi-derived questionnaire. Qualitative data are analyzed thematically and mapped to an implementation framework."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Research capacity funding was awarded by the trust in May 2026, and funding for the primary-secondary care interface component by NHS England South West in March 2026. Pre-AVT baseline data collection commenced in September 2025 and is complete. The baseline comprised survey responses from 121 consultants and 1054 patients or carers, and 383,159 outpatient encounters from 1259 clinicians recorded between July 2024 and July 2025. Descriptive analysis of baseline data is complete. AVT rollout and postimplementation data collection are ongoing. Interim and final results are expected in spring 2027 and spring 2028, respectively."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "This evaluation will provide real-world evidence on the impact, acceptability, and scalability of AVT in outpatient care. It will also develop a reproducible evaluation framework using routinely available EHR analytics and standardized instruments that other health care organizations, particularly those using Epic, can adopt to assess AVT implementation."
+    },
+    {
+     "rotulo": "International Registered Report Identifier (Irrid)",
+     "texto": "DERR1-10.2196/101273."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43211188/",
+   "doi": "https://doi.org/10.2196/101273",
+   "data": "2026-12-18T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-19T15:24:04.890460+00:00"
+  },
+  {
+   "id": "pmid-43210787",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Psychological defeat and its association with self-efficacy among family caregivers of patients with cancer: A cross-sectional study from Saudi Arabia",
+   "revista": "PLoS One",
+   "autores": "Khaloufi TH, Almulla MO",
+   "tipo_estudo": "",
+   "destaque": "The self-efficacy measurement model showed marginal fit, and the defeat model fitted less well and warrants refinement. Given the cross-sectional design and low mean defeat scores, these findings do not support clinical use of the defeat measure, but identify self-maintenance self-efficacy as a defeat correlate meriting longitudinal and intervention research.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Family caregivers of patients with cancer are exposed to prolonged, largely uncontrollable stress, yet psychological defeat, a transdiagnostic construct central to social-rank and evolutionary models of depression, has not previously been examined in this population. This study examined the association between psychological defeat and caregiving self-efficacy among family caregivers of patients with cancer in Saudi Arabia and tested demographic differences in both constructs. In a cross-sectional correlational design, 225 family caregivers (75.1% women) accompanying patients with cancer at a tertiary oncology referral centre completed Arabic versions of the Psychological Defeat Scale and the Self-Efficacy Scale. Confirmatory factor analyses, Pearson and Spearman correlations, non-parametric group comparisons with effect sizes, and hierarchical regression were computed. Psychological defeat was inversely and significantly associated with self-efficacy, and the association held across parametric and rank-based estimators. The strongest link emerged between loss of personal vitality and caregivers' confidence in maintaining their own needs and identity, suggesting that confidence in self-care, rather than task-specific caregiving competence, is most closely associated with lower defeat. Caregivers reported comparatively low defeat and high self-efficacy overall. Women scored higher than men on total defeat and lower on total self-efficacy, but these small differences did not survive Holm correction; only self-objectification (higher in women) and self-maintenance self-efficacy (higher in men) differed, and no differences emerged by kinship, occupation, or age. In hierarchical regression, self-efficacy remained inversely associated with defeat after adjustment for demographic characteristics, whereas gender was not associated with defeat in either step; robust and bootstrap estimates concurred. The self-efficacy measurement model showed marginal fit, and the defeat model fitted less well and warrants refinement. Given the cross-sectional design and low mean defeat scores, these findings do not support clinical use of the defeat measure, but identify self-maintenance self-efficacy as a defeat correlate meriting longitudinal and intervention research."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43210787/",
+   "doi": "https://doi.org/10.1371/journal.pone.0364625",
+   "data": "2026-12-18T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-19T15:24:04.890460+00:00"
+  },
+  {
+   "id": "pmid-43210784",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Health-related quality of life, lifestyle behaviors and objective health indicators in modern academia: A cross-sectional study at ITMO University",
+   "revista": "PLoS One",
+   "autores": "Bunakova A, Aleksandrova EA, Tyurina E et al.",
+   "tipo_estudo": "",
+   "destaque": "We identified psychological distress, poor sleep, physical inactivity and disordered eating as the prevalent challenges, highlighting the need for Health Promoting University initiatives for both students and staff. The protocol was deliverable in this setting, but completion fell across domains.",
+   "resumo": [
+    {
+     "rotulo": "Objectives",
+     "texto": "This study aimed to assess health and quality of life among students and employees at a Russian university. The secondary aim was to describe the implementation of an assessment framework covering health-related quality of life, health-related behaviors, and objective health indicators."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "Convenience sampling was used to recruit ITMO University students and staff in St. Petersburg, 2022-2023. Participants completed questionnaires (Kessler-10, Oxford Happiness Questionnaire, EQ-5D-5L, DEBQ, IPAQ-SF, PSQI) and took physical measurements, blood tests and retinal screening. We used descriptive statistics and logistic regression to examine factors associated with distress and unhappiness."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Out of 830 participants 815 formed the analytical sample, predominantly students (72%) and women (63%). Psychological distress was the most prominent finding (61%, 95% CI 57-64), though most participants reported life satisfaction (81%, 78-84) and happiness (64%, 61-68). Out of three disordered eating problems the majority stated at least one (86%, 83-88) and a fifth had all three (20%, 17-23). Low physical activity (54%, 50-57) and poor sleep (50%, 46-53) were common. Smoking was reported by more than one in five (22%, 19-25); students preferred e-cigarettes. One-fourth of those who were blood-tested had increased cholesterol level (25%, 21-29). Poor sleep tripled the odds of psychological distress (OR 3.1, 2.2 to 4.4) and unhappiness (OR 3.2, 2.3 to 4.5). The response rate was 5%. All participants completed the questionnaires and took anthropometric measurements, 491 took blood test (60%) and half of 436 second-round participants (49%) completed eye screening."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "We identified psychological distress, poor sleep, physical inactivity and disordered eating as the prevalent challenges, highlighting the need for Health Promoting University initiatives for both students and staff. The protocol was deliverable in this setting, but completion fell across domains."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43210784/",
+   "doi": "https://doi.org/10.1371/journal.pone.0364450",
+   "data": "2026-12-18T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-19T15:24:04.890460+00:00"
+  },
+  {
+   "id": "pmid-43210763",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "A longitudinal investigation of burnout and depression in paramedicine students in the United Kingdom and the Kingdom of Saudi Arabia",
+   "revista": "PLoS One",
+   "autores": "Alzahrani AA, Keyworth C, Alqurashi N et al.",
+   "tipo_estudo": "",
+   "destaque": "The findings demonstrate progressive deterioration in mental health throughout paramedicine education, with significant increases in depression and disengagement. Students' baseline mental health strongly predicted their wellbeing six months later, highlighting the need for early identification of at-risk students. Consequently, universities could consider implementing regular wellbeing checks, restructuring clinical placements to balance experience with workload, and developing tailored support systems. These changes could help reduce burnout and depression, ultimately improving student retention, professional development, and patient care quality. Early support for students facing challenges represents a vital investment in the future paramedicine workforce.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Paramedicine students face a higher risk of mental health challenges compared to both qualified paramedics and the general population. While cross-sectional studies have reported the prevalence rates of depression and burnout, no research has examined how these conditions change over time. This leaves a significant gap in understanding how depression and burnout vary over time during paramedicine education, particularly in relation to clinical experiences and psychosocial factors such as perceived demand, control, and support (DCS). This study aimed to assess whether burnout, depression, and DCS levels increase during the course of a paramedicine degree, and whether baseline measures predict burnout and depression at follow-up."
+    },
+    {
+     "rotulo": "Method",
+     "texto": "A prospective longitudinal design was employed to track changes in depression and burnout among paramedicine students. A total of 105 participants (55 KSA, 50 UK) completed the longitudinal study. Data collection occurred at two time points about six months apart throughout academic progression to capture changes and developmental trends in mental health outcomes. Participants completed validated measures of perceived demand, control, and support, alongside clinical experience questionnaires documenting exposure to different healthcare settings and patient encounters. Data were analysed using descriptive statistics, T-tests, correlations, and hierarchical regression."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Longitudinal analyses demonstrated significant increases in depression, disengagement, demand, and control over the first six months of paramedicine education (p < .05), whilst exhaustion showed a non-significant upward trend. Support levels remained relatively stable. Hierarchical regression models revealed that baseline (Time 1) scores were the strongest predictors of Time 2 outcomes for depression (β = .61, p < .001), disengagement (β = .47, p < .001), and exhaustion (β = .48, p < .001). Notably, disengagement at Time 2 was additionally predicted by two clinical experience factors: patient volume during training, which was positively associated with disengagement (β = .43, p = .040), and hours spent in hospital clinical placements, which demonstrated a protective effect (β = -.47, p = .008). DCS factors did not independently predict mental health outcomes when controlling for baseline scores and clinical experiences."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "The findings demonstrate progressive deterioration in mental health throughout paramedicine education, with significant increases in depression and disengagement. Students' baseline mental health strongly predicted their wellbeing six months later, highlighting the need for early identification of at-risk students. Consequently, universities could consider implementing regular wellbeing checks, restructuring clinical placements to balance experience with workload, and developing tailored support systems. These changes could help reduce burnout and depression, ultimately improving student retention, professional development, and patient care quality. Early support for students facing challenges represents a vital investment in the future paramedicine workforce."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43210763/",
+   "doi": "https://doi.org/10.1371/journal.pone.0364354",
+   "data": "2026-12-18T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-19T15:24:04.890460+00:00"
+  },
+  {
+   "id": "pmid-43210615",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Effect of scenario-based simulation combined with continuous supportive nursing on maternal role adaptation and psychological resilience in high-risk pregnancies: A prospective non-randomized controlled study",
+   "revista": "Medicine (Baltimore)",
+   "autores": "Beibei Z, Lili L",
+   "tipo_estudo": "",
+   "destaque": "Psychological resilience mediated 39.2% of the association with role adaptation (indirect effect β = 3.75, 95% CI, 2.25-5.44). The integrated nursing program was associated with better maternal role adaptation, psychological resilience, and psychological well-being during early postpartum follow-up.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "High-risk pregnancy is associated with psychological distress and difficulties in maternal role adaptation. This study evaluated an integrated nursing intervention combining scenario-based simulation, structured problem-solving, continuous supportive care, and family involvement. In this prospective non-randomized controlled study, 200 women with high-risk pregnancies were assigned to an intervention group (n = 100) or control group (n = 100). Maternal role adaptation and psychological resilience were assessed at baseline, 42 days, and 3 months postpartum. Multivariable linear mixed-effects models, propensity-score weighting, and bootstrap mediation analysis were used. Significant group-by-time interactions were observed for maternal role adaptation, psychological resilience, anxiety, and depressive symptoms (all P for interaction <.001). At 3 months, the intervention group had higher adjusted role adaptation (β = 9.31, 95% confidence interval [CI] 7.07-11.55) and resilience scores (β = 10.56, 95% CI, 8.10-13.02), and lower SAS (β = -5.84, 95% CI, -7.60 to -4.08) and SDS scores (β = -6.42, 95% CI, -8.25 to -4.59). Psychological resilience mediated 39.2% of the association with role adaptation (indirect effect β = 3.75, 95% CI, 2.25-5.44). The integrated nursing program was associated with better maternal role adaptation, psychological resilience, and psychological well-being during early postpartum follow-up."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43210615/",
+   "doi": "https://doi.org/10.1097/MD.0000000000051221",
+   "data": "2026-12-18T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-19T15:24:04.890460+00:00"
+  },
+  {
+   "id": "pmid-43210612",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Propofol-remifentanil total intravenous versus sevoflurane maintenance anesthesia in pediatric strabismus surgery: Oculocardiac reflex, stress response, and recovery in a retrospective cohort study",
+   "revista": "Medicine (Baltimore)",
+   "autores": "Chu CH, Ren YL, Ju LF et al.",
+   "tipo_estudo": "",
+   "destaque": "In this retrospective cohort, propofol-remifentanil TIVA for maintenance was not associated with a statistically significant difference in the observed incidence of OCR and was associated with lower early postoperative inflammatory/stress biomarker levels and more favorable recovery outcomes. These findings represent associations rather than causal effects and require confirmation in adequately powered prospective studies.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Extraocular muscle traction during pediatric strabismus surgery can elicit the oculocardiac reflex (OCR), while surgery and anesthesia may also provoke inflammatory and neuroendocrine stress. We retrospectively compared propofol-remifentanil total intravenous anesthesia (TIVA) with sevoflurane maintenance anesthesia regarding OCR, perioperative hemodynamics, early stress biomarkers, and recovery. We reviewed 120 children who underwent elective strabismus surgery from January 2022 to December 2023. According to the anesthesia documented in the medical record, 60 received propofol-remifentanil TIVA for maintenance and 60 received sevoflurane maintenance anesthesia with intermittent opioid analgesia. Hemodynamics, OCR, perioperative inflammatory/stress biomarkers, recovery, and adverse events were compared. OCR occurred in 40.00% (24/60) of the TIVA group and 36.67% (22/60) of the inhalation group (risk difference, 3.33 percentage points; 95% CI, -14.05-20.72; χ2 = 0.141, P = .707). Minimum heart rate, maximum heart rate decrease, and OCR-related management during first traction were similar between groups (P > .05). At 2 hours after surgery, Interleukin-6, tumor necrosis factor-α, C-reactive protein, cortisol, norepinephrine, and blood glucose were lower in the TIVA group (P < .05). Emergence agitation, postoperative nausea and vomiting, Pediatric Anesthesia Emergence Delirium Scale scores, and PACU stay were also lower in the TIVA group (P < .05). In this retrospective cohort, propofol-remifentanil TIVA for maintenance was not associated with a statistically significant difference in the observed incidence of OCR and was associated with lower early postoperative inflammatory/stress biomarker levels and more favorable recovery outcomes. These findings represent associations rather than causal effects and require confirmation in adequately powered prospective studies."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43210612/",
+   "doi": "https://doi.org/10.1097/MD.0000000000052032",
+   "data": "2026-12-18T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-19T15:24:04.890460+00:00"
+  },
+  {
+   "id": "pmid-43209035",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Simplifying Daily Cortisol Cycle Analysis: Validation and Benchmarking of the Cortisol Sine Score in 2 Study Cohorts",
+   "revista": "J Biol Rhythms",
+   "autores": "Anzà S, Rosa BA, Herzberg MP et al.",
+   "tipo_estudo": "",
+   "destaque": "The 06:00 time point was identified as essential for accurate CSS quantification. In conclusion, the CSS bridges the gap between circadian analysis and practical implementation by providing a simple, interpretable, and robust assessment of the daily cortisol cycle in large-scale epidemiological studies, clinical screening, and biomedical sensors.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "The daily cortisol cycle is a critical indicator of hypothalamic-pituitary-adrenal axis function. The current analytical approaches generate multiple outputs that are difficult to integrate into simple statistical models, clinical workflows, and machine learning/artificial intelligence pipelines. The purpose of this study was to develop the Cortisol Sine Score (CSS), a simple score suitable for any statistical test or machine learning approach, that quantifies daily cortisol exposure by computing a weighted sum of cortisol measurements across the day. The CSS produces positive values for morning-dominant patterns, negative values for evening-shifted profiles, and near-zero values for flattened or disrupted rhythms characteristic of chronic stress and circadian disruption. We validated and benchmarked CSS performance across 2 study cohorts, 1 with 3006 samples across 6 time points and another with 564 samples across 3 time points. The CSS showed strong correlations with observed and model-estimated amplitude and acrophase from Cosinor and Jonckheere-Terpstra-Kendall Cycle approaches, with excellent classification performance (area under the curve = 0.89, high versus low). In cohort testing, age showed an inverted-U association with CSS, with morning-dominant cortisol exposure peaking in mid-adulthood and subsequently attenuating; despite this age-related variation, CSS did not differ significantly between the overall cohorts, demonstrating consistent behavior across demographically distinct populations. The CSS successfully captured established associations between social disadvantage/stressor severity and cortisol dysregulation and demonstrated utility in predicting gut microbiome composition in metagenomic analyses. Importantly, the CSS maintains excellent fidelity to the full 6-sample protocol with as few as 3 to 4 daily measurements. The 3-sample protocol achieves great performance (r = 0.952, mean absolute error = 0.087) while reducing participant burden. The 06:00 time point was identified as essential for accurate CSS quantification. In conclusion, the CSS bridges the gap between circadian analysis and practical implementation by providing a simple, interpretable, and robust assessment of the daily cortisol cycle in large-scale epidemiological studies, clinical screening, and biomedical sensors."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43209035/",
+   "doi": "https://doi.org/10.1177/07487304261511226",
+   "data": "2026-12-18T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-19T15:24:04.890460+00:00"
+  },
+  {
+   "id": "pmid-43208961",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "A Hybrid Mindfulness Intervention is Acceptable and Shows Decreases in Stress and Systolic Blood Pressure Among Black Women at Elevated Risk of Colon Cancer",
+   "revista": "Cancer Prev Res (Phila)",
+   "autores": "Quadri A, Hamm A, Renaud G et al.",
+   "tipo_estudo": "",
+   "destaque": "The intervention was acceptable with high retention, although recruitment and sustained engagement were challenging. Larger controlled trials with refined recruitment and engagement strategies are warranted.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Black women experience a disproportionate burden of colorectal cancer (CRC), and chronic stress may contribute to CRC risk through neuroendocrine, inflammatory, metabolic, and microbial pathways. Mindfulness is a promising stress-reduction strategy, but its feasibility in Black women at elevated CRC risk is understudied. We evaluated the feasibility and acceptability of an 8-week hybrid mindfulness intervention and explored changes in stress-related, cardiometabolic, lifestyle, and gut microbiome outcomes. This single-arm feasibility pilot enrolled Black women aged 45-65 years with a recent colorectal adenoma, moderate-to-high perceived stress, and residence in a high-stress Chicago community. The intervention combined weekly synchronous mindfulness sessions with asynchronous web-based content. Feasibility outcomes included recruitment, retention, attendance, engagement, and acceptability. Of 101 women assessed through electronic health record screening, 24 consented, 22 completed baseline assessments, and 20 completed post-intervention assessments, yielding 83% retention. Among women who completed screening and were confirmed eligible, 63% enrolled. Synchronous attendance averaged 69.7%; mean asynchronous engagement was 29.27 minutes per participant-week, with 48.8% meeting the weekly engagement threshold. Acceptability was high (89.3%-100%). Perceived stress decreased significantly (22.55±5.29 to 14.10±6.24; mean change, -8.45±5.50; p<0.001; Cohen's d=-1.54), as did systolic blood pressure (-9.28 mmHg; p=0.004). No significant changes were observed in other biomarkers, diet, physical activity, or gut microbiome outcomes. The intervention was acceptable with high retention, although recruitment and sustained engagement were challenging. Larger controlled trials with refined recruitment and engagement strategies are warranted."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43208961/",
+   "doi": "https://doi.org/10.1158/1940-6207.CAPR-26-0228",
+   "data": "2026-12-18T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-19T15:24:04.890460+00:00"
+  },
+  {
+   "id": "pmid-43209137",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Cell‑type‑specific dichotomy of GSDMD regulates microglial pyroptosis and neuronal apoptosis in sepsis‑associated encephalopathy",
+   "revista": "Int J Mol Med",
+   "autores": "Guo Z, Hu Y, Tursun A et al.",
+   "tipo_estudo": "",
+   "destaque": "These findings establish microglial GSDMD as a key driver of SAE pathogenesis, acting through pyroptosis and C1q‑associated aberrant phagocytosis, while neuronal GSDMD is intrinsically protective against apoptosis. This dichotomy supports selectively targeting microglial GSDMD as a therapeutic strategy for SAE.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Sepsis‑associated encephalopathy (SAE) is a common neurological complication of sepsis that leads to long‑term cognitive decline, yet its underlying mechanisms remain incompletely understood. Microglial pyroptosis has been implicated in neuroinflammation and neuronal damage, but how gasdermin D (GSDMD)‑mediated pyroptosis governs microglial‑neuronal crosstalk in SAE is unclear. Using in vitro and in vivo SAE models, a notable cell‑type‑specific divergence was identified in cell death programs: Microglia underwent predominantly GSDMD‑dependent pyroptosis, whereas neurons died mainly by apoptosis. In vitro, silencing GSDMD in lipopolysaccharide (LPS)/ATP‑stimulated BV‑2 microglia suppressed the NLRP3/caspase‑1 axis, shifted cell death from pyroptosis to apoptosis and reprogrammed microglia toward an anti‑inflammatory M2 phenotype, with reduced C1q expression and a trend toward lower phagocytic activity. Conditioned medium from activated microglia readily induced apoptosis in HT‑22 neurons, indicating that microglial GSDMD creates a neurotoxic microenvironment; silencing GSDMD directly in these neurons, however, exacerbated apoptosis, suggesting a protective role for neuronal GSDMD. In vivo, microglia‑specific GSDMD knockdown attenuated microglial pyroptosis and C1q upregulation, reduced neuronal loss and alleviated LPS‑induced cognitive impairment, whereas neuron‑specific GSDMD deficiency worsened both neuronal apoptosis and cognitive dysfunction. These findings establish microglial GSDMD as a key driver of SAE pathogenesis, acting through pyroptosis and C1q‑associated aberrant phagocytosis, while neuronal GSDMD is intrinsically protective against apoptosis. This dichotomy supports selectively targeting microglial GSDMD as a therapeutic strategy for SAE."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43209137/",
+   "doi": "https://doi.org/10.3892/ijmm.2026.6085",
+   "data": "2026-12-18T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-12-19T15:24:04.890460+00:00"
+  },
+  {
+   "id": "pmid-43208931",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Efficacy and Safety of Vibegron in the Very Elderly (Aged ≥ 80 Years) With Overactive Bladder: A Prospective Study (HOKUTO 2)",
+   "revista": "Low Urin Tract Symptoms",
+   "autores": "Shimura H, Aikawa J, Kakibuchii Y et al.",
+   "tipo_estudo": "Estudo observacional",
+   "destaque": "Vibegron improved OAB symptoms and QOL in patients aged ≥ 80 years, with no significant deterioration in the assessed cognitive, frailty, or cardiovascular measures over 12 weeks. However, PVR increased significantly, highlighting the importance of monitoring voiding function, particularly in older men and patients with elevated baseline PVR.",
+   "resumo": [
+    {
+     "rotulo": "Objectives",
+     "texto": "Overactive bladder (OAB) is common in older adults, but, prospective studies comprehensively evaluating the efficacy and safety of vibegron in patients aged ≥ 80 years remain limited. We evaluated its efficacy and safety in this population, with particular attention to voiding function, cognitive function, frailty, and cardiovascular parameters."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "This prospective, single-arm, multicenter observational study evaluated patients aged ≥ 80 years with OAB who received vibegron 50 mg once daily for 12 weeks. Changes in symptom scores, uroflowmetry parameters, and postvoid residual urine volume (PVR) were assessed. Cognitive function, frailty, and cardiovascular parameters were also evaluated."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Of 23 enrolled patients, 20 completed the 12-week treatment period and were included in the efficacy analysis. The median age was 83 years, and 75% were men. The total OAB Symptom Score (OABSS), the International Prostate Symptom Score (IPSS) storage subscore, and IPSS quality-of-life (QOL) index improved significantly. The median PVR increased significantly at Week 12, whereas maximum flow rate and voided volume also increased. No cases of urinary retention were observed. Cognitive function, frailty, and cardiovascular parameters showed no significant deterioration. One patient discontinued treatment because of acute renal deterioration accompanied by worsening heart failure, which was considered unrelated to vibegron."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "Vibegron improved OAB symptoms and QOL in patients aged ≥ 80 years, with no significant deterioration in the assessed cognitive, frailty, or cardiovascular measures over 12 weeks. However, PVR increased significantly, highlighting the importance of monitoring voiding function, particularly in older men and patients with elevated baseline PVR."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43208931/",
+   "doi": "https://doi.org/10.1111/luts.70117",
+   "data": "2026-12-18T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-12-19T15:24:04.890460+00:00"
+  },
+  {
    "id": "pmid-43200037",
    "fonte": "PubMed",
    "tipo_fonte": "artigo",
    "titulo": "Body composition and systemic inflammation as predictors of survival in locally advanced cervical cancer patients undergoing primary radio-chemotherapy: a subgroup analysis of a prospective randomized trial",
    "revista": "Radiat Oncol",
    "autores": "Trommer M, Marnitz S, Koehler C et al.",
-   "tipo_estudo": "",
+   "tipo_estudo": "Ensaio clínico randomizado",
    "destaque": "These post-hoc analyses of this homogeneous, well-characterized trial data set suggest that baseline body composition and inflammation parameters might represent prognostic markers in locally advanced cervical cancer patients undergoing chemoradiotherapy. Here, sarcopenia and systemic inflammation were independent negative prognostic factors. If proven in future prospective studies, pre-therapeutic body composition and inflammation parameters might stratify clinical decision makings.",
    "resumo": [
     {
@@ -422,7 +974,7 @@
    "titulo": "Obesity hypoventilation syndrome in the incretin era: when can positive airway pressure be de-escalated?",
    "revista": "Sleep Breath",
    "autores": "Niknam K, Niknam T",
-   "tipo_estudo": "",
+   "tipo_estudo": "Revisão",
    "destaque": "Because obstructive events recur within days of PAP interruption, whereas awake carbon-dioxide regulation may take longer to re-equilibrate, we also propose staged intervals for supervised PAP withholding before reassessment. This framework is intended to guide clinical reassessment and future research rather than serve as a validated withdrawal algorithm.",
    "resumo": [
     {
@@ -434,6 +986,7 @@
    "doi": "https://doi.org/10.1007/s11325-026-03874-x",
    "data": "2026-12-17T00:00:00+00:00",
    "temas": [
+    "obesidade",
     "tirzepatida"
    ],
    "visto_em": "2026-12-17T16:20:12.262871+00:00"
@@ -959,7 +1512,7 @@
    "titulo": "Integrated Management with Oral Nutritional Supplements and Resistance Exercise for Non-Perioperative Gastric Cancer Patients with Coexisting Malnutrition and Sarcopenia: An Evidence Summary",
    "revista": "J Gastrointest Cancer",
    "autores": "Wang X, Zhang J, Chen Y et al.",
-   "tipo_estudo": "",
+   "tipo_estudo": "Revisão",
    "destaque": "This evidence summary indicates that ONS combined with RE is an evidence-supported core intervention for non-perioperative GC patients with coexisting malnutrition and sarcopenia; however, the supporting evidence derives predominantly from short-term studies, and several recommendations-particularly the monitoring intervals (Evidence 92-98)-rest on expert consensus, while direct cost-effectiveness data and long-term randomized evidence remain lacking. Practice recommendations were provided across six domains to guide clinical practitioners-including gastrointestinal surgeons, clinical dietitians, rehabilitation specialists, nursing staff, and primary care providers-in developing and implementing personalized nutrition-exercise intervention protocols. Resource-optimized strategies (e.g., non-device-dependent screening tools and low-equipment exercise regimens) enhance feasibility and improve healthcare accessibility, particularly in resource-constrained settings. Future multicenter trials with ≥ 12-month follow-up are needed to validate long-term efficacy and cost-effectiveness and to promote sustained adherence through dynamic monitoring.",
    "resumo": [
     {
@@ -1469,6 +2022,84 @@
     "cognicao"
    ],
    "visto_em": "2026-12-18T16:06:11.543518+00:00"
+  },
+  {
+   "id": "pmid-43204882",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Longitudinal Associations of Salivary Cortisol With Neurodevelopment and Oral Feeding Skills in Preterm Infants Hospitalized in the NICU",
+   "revista": "Adv Neonatal Care",
+   "autores": "Griffith T, Ford A, Chlipala GE et al.",
+   "tipo_estudo": "",
+   "destaque": "Larger longitudinal studies with repeated neuroendocrine and developmental assessments from birth through postdischarge follow-up will be critical to understand the role of hypothalamic-pituitary-adrenocortical axis and cortisol levels in neurodevelopment and oral feeding. It is important for clinicians to manage infant stress during caregiving activities, especially surrounding oral feeding.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Preterm infants in the neonatal intensive care unit face prolonged and extensive early-life stress, including biological immaturity, parental separation, painful procedures, sleep fragmentation, and mismatched sensory environment. Cortisol levels are regulated by negative feedback within the hypothalamic-pituitary-adrenal axis in response to stress exposure and can fluctuate based on stressors."
+    },
+    {
+     "rotulo": "Purpose",
+     "texto": "The aim of this study was to examine longitudinal associations between cortisol levels (basal cortisol and cortisol reactivity) and neurodevelopment, oral feeding skills, duration of tube feeding, and length of hospitalization among preterm infants hospitalized in the neonatal intensive care unit at 34 weeks of postmenstrual age (PMA) and at discharge."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "A longitudinal prospective cohort study was conducted. Data from 22 preterm infants born between 26 and 34 weeks of gestational age were included. Salivary cortisol levels were evaluated at 34 weeks of PMA and at discharge; oral feeding skills were assessed at oral feeding initiation and discharge; and neurodevelopment was assessed at 34 weeks of PMA."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Cortisol levels at 34 weeks of PMA and discharge were related to early neurodevelopment and oral feeding skills. Higher basal cortisol was correlated with lower feeding engagement scores, lower popliteal angle scores, and more time spent in asleep states. Higher cortisol reactivity was correlated with lower swallowing coordination scores."
+    },
+    {
+     "rotulo": "Implications For Practice And Research",
+     "texto": "Larger longitudinal studies with repeated neuroendocrine and developmental assessments from birth through postdischarge follow-up will be critical to understand the role of hypothalamic-pituitary-adrenocortical axis and cortisol levels in neurodevelopment and oral feeding. It is important for clinicians to manage infant stress during caregiving activities, especially surrounding oral feeding."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43204882/",
+   "doi": "https://doi.org/10.1097/ANC.0000000000001450",
+   "data": "2026-12-17T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-19T15:24:04.890460+00:00"
+  },
+  {
+   "id": "pmid-43204750",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Associations of Technostressors, Work Experience, and Prior Recovery Breaks With Perceived Stress Among Newly Employed Hospital Professionals: A Longitudinal Study",
+   "revista": "JMIR Form Res",
+   "autores": "Ullrich L, Kaltenegger HC, Weigl M et al.",
+   "tipo_estudo": "Estudo observacional",
+   "destaque": "In this longitudinal study of newly employed hospital professionals, perceived stress was not significantly associated with technostressors, work experience, or recovery breaks. The observed associations of sex and migration background with perceived stress emphasize the importance of considering additional personal and sociodemographic factors in occupational research. These findings contribute to the scarce evidence base on the complex interplay between different job demands and resources and on stress trajectories during job-entry periods. Our results further suggest that stress during occupational transition phases may not be merely explained by job factors but rather by broader dynamic interplays of working conditions and personal characteristics.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "The transition to a new job can be a challenging period for newly employed professionals and is often associated with high demands. Among these, technostressors related to increasing digitalization in the health care sector may contribute to perceived stress. Personal resources such as work experience and opportunities for recovery can have a mitigating role. However, longitudinal studies on the interplay of these job factors are scarce."
+    },
+    {
+     "rotulo": "Objective",
+     "texto": "This prospective observational study aimed to investigate prospective associations between technostressors, work experience, recovery breaks before employment, and perceived stress among newly employed hospital staff over a 12-month period."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "A total of 301 newly recruited professionals at a university hospital were surveyed at 3 time points, each 6 months apart. Perceived stress, technostressors (multitasking and work interruptions), work experience, recovery breaks before employment, and sociodemographic variables were assessed with standardized instruments. Linear mixed model analyses were applied to identify main effects and interaction effects over time."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Of the 301 participants at baseline, 247 (82.1%) were counted at T2, including 5 with intermittent missing data, and 200 (66.4%) participated at T3. None of the main predictors-technostressors, work experience, and recovery-showed significant prospective associations with perceived stress and reported stress levels remained stable over time. A potential moderating role of work experience on the association between technostressors and perceived stress was descriptively suggestive but not significant. The confounders sex (β=0.34; P=<.001) and migration background (β=0.25; P=.006) were significantly associated with perceived stress. Sensitivity analyses revealed subgroup differences: in the beginner group and among participants with a recovery break, female sex was associated with higher perceived stress levels. Among experienced participants and participants without a recovery break, migration background was associated with higher perceived stress. Higher perceived stress levels at the second measurement point were observed among participants with a prior recovery break."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "In this longitudinal study of newly employed hospital professionals, perceived stress was not significantly associated with technostressors, work experience, or recovery breaks. The observed associations of sex and migration background with perceived stress emphasize the importance of considering additional personal and sociodemographic factors in occupational research. These findings contribute to the scarce evidence base on the complex interplay between different job demands and resources and on stress trajectories during job-entry periods. Our results further suggest that stress during occupational transition phases may not be merely explained by job factors but rather by broader dynamic interplays of working conditions and personal characteristics."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43204750/",
+   "doi": "https://doi.org/10.2196/96177",
+   "data": "2026-12-17T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-19T15:24:04.890460+00:00"
   },
   {
    "id": "rss-https-www-sciencedaily-com-releases-2026-12-261214215244-htm",
@@ -2922,6 +3553,68 @@
    "visto_em": "2026-12-18T16:06:11.543518+00:00"
   },
   {
+   "id": "pmid-43196644",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "A Subscription Model for Incretin Mimetics: Improving Access, Equity, and Affordability for Anti-Obesity Medications",
+   "revista": "NEJM Catal Innov Care Deliv",
+   "autores": "Emanuel EJ, Persad G, Dellgren JL",
+   "tipo_estudo": "",
+   "destaque": "The authors present the market and drug attributes that make subscription possible and delineate how incretin mimetics satisfy these criteria. Finally, the authors respond to various objections, from concerns about the current supply and demand context, to administrative burden, to the long-term nature of treatment.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Incretin mimetics (such as glucagon-like peptide-1-receptor agonists [GLP-1 RAs]) have received U.S. Food and Drug Administration (FDA) approval as a safe and effective pharmacologic treatment for obesity - a diagnosis associated with the world's most costly and fatal diseases. But access to treatment is inhibited by the high total cost of coverage (affordability) for health plans and governments. As the drugs are both cost-effective at current prices and under patent protection, price negotiations and rebates insufficiently lower costs. Alternative approaches are therefore needed to secure access for more patients. The authors argue that the incretin mimetic market could support a large-scale subscription model, enabling wider and more equitable access to these drugs while saving payers money. The authors present the market and drug attributes that make subscription possible and delineate how incretin mimetics satisfy these criteria. Finally, the authors respond to various objections, from concerns about the current supply and demand context, to administrative burden, to the long-term nature of treatment."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43196644/",
+   "doi": "https://doi.org/10.1056/CAT.26.0404",
+   "data": "2026-12-16T00:00:00+00:00",
+   "temas": [
+    "obesidade"
+   ],
+   "visto_em": "2026-12-19T15:24:04.890460+00:00"
+  },
+  {
+   "id": "pmid-43194727",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Optimizing Regional Analgesia in Laparoscopic Sleeve Gastrectomy: A Prospective Randomized Trial Comparing Erector Spinae Plane Block With Quadratus Lumborum Block",
+   "revista": "Ann Ital Chir",
+   "autores": "Zhou Y, Zhang Y, Chen Y et al.",
+   "tipo_estudo": "Ensaio clínico randomizado",
+   "destaque": "ESPB demonstrated good procedural feasibility in LSG and was associated with better early analgesia and a more favorable early recovery profile. It can be considered a feasible option within multimodal analgesia for bariatric surgery.",
+   "resumo": [
+    {
+     "rotulo": "Aim",
+     "texto": "To compare the feasibility, analgesic efficacy, and recovery-related value of erector spinae plane block (ESPB) and quadratus lumborum block (QLB) in laparoscopic sleeve gastrectomy (LSG)."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "This single-center, prospective, randomized controlled study enrolled 108 patients with obesity who were scheduled for elective LSG. They were randomly assigned to an ESPB group or a QLB group, with 54 patients in each group. Both groups received standardized general anesthesia, a standard surgical procedure, and postoperative patient-controlled intravenous analgesia (PCIA). In the ESPB group, 15 mL of 0.33% ropivacaine was injected bilaterally at the T7 level, for a total volume of 30 mL; in the QLB group, a single unilateral posterior QLB2 injection of 30 mL of 0.33% ropivacaine was performed. The primary outcomes were postoperative resting and cough-evoked numeric rating scale (NRS) scores, whereas the secondary outcomes included block feasibility, intravenous morphine equivalent, postoperative nausea and vomiting (PONV), quality of recovery, surgical recovery indicators, and safety."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "The block procedure time was shorter in the ESPB group than in the QLB group (p < 0.001), with fewer punctures, fewer needle redirections, and lower operator difficulty scores. At 3 h after surgery, both resting and active NRS scores were lower in the ESPB group than in the QLB group (p < 0.001). The ESPB group also had a lower 48 h cumulative morphine equivalent, fewer PCIA demands, and a lower rescue analgesia rate; the overall incidence of PONV was likewise lower than that in the QLB group (25.93% vs. 46.30%, p = 0.028). Postoperative 15-item Quality of Recovery (QoR-15) scores were higher, and Christensen scores were lower, in the ESPB group (p < 0.05), whereas no differences were found in time to first ambulation, first flatus, or readiness for discharge (p > 0.05). No severe block-related complications or clinical manifestations suggestive of local anesthetic systemic toxicity (LAST) were observed in either group."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "ESPB demonstrated good procedural feasibility in LSG and was associated with better early analgesia and a more favorable early recovery profile. It can be considered a feasible option within multimodal analgesia for bariatric surgery."
+    },
+    {
+     "rotulo": "Clinical Trial Registration",
+     "texto": "Chinese Clinical Trial Registry: ChiCTR2600123020."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43194727/",
+   "doi": "https://doi.org/10.62713/aic.4878",
+   "data": "2026-12-16T00:00:00+00:00",
+   "temas": [
+    "obesidade"
+   ],
+   "visto_em": "2026-12-19T15:24:04.890460+00:00"
+  },
+  {
    "id": "pmid-43187853",
    "fonte": "PubMed",
    "tipo_fonte": "artigo",
@@ -4028,6 +4721,41 @@
     "cognicao"
    ],
    "visto_em": "2026-12-18T16:06:11.543518+00:00"
+  },
+  {
+   "id": "pmid-43193451",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Exploring the immunomodulatory effects of GLP-1 receptor agonists in atopic dermatitis: a clinical and mechanistic perspective",
+   "revista": "Br J Dermatol",
+   "autores": "Dresner J, Wang J",
+   "tipo_estudo": "Revisão",
+   "destaque": "GLP-1RAs have immunomodulatory properties that align with key pathogenic pathways in AD, including NLRP3 inflammasome activation, NF-κB-mediated cytokine production, and obesity-driven systemic inflammation. Although clinical evidence supporting the use of GLP-1RA's in treating other inflammatory skin conditions like psoriasis and hidradenitis suppurativa is promising, there are still no direct clinical trials evaluating their use in AD. The cross over between metabolic and type 2 immune dysregulation in AD, especially in obese patients, provides a strong basis for future research. Future research should study endpoints that assess both cutaneous disease activity and systemic inflammatory biomarkers. Randomized control trials are needed to determine whether GLP-1RAs can serve as adjunctive therapy in treatment of AD.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Atopic dermatitis (AD) is a chronic inflammatory skin disease driven by type 2 immune dysregulation, epidermal barrier dysfunction, and neuroimmune interactions. The main cytokines involved in the condition are interleukins (IL)-4, IL-13, IL-31, and IL-33 which cause inflammation and pruritus in patients affected by AD. Other immunomodulators that contribute to the pathogenesis of AD include the NLRP3 inflammasome and NF-κB signaling which increase immune activation in the affected skin and worsen symptoms1-3. Current data also shows a link between obesity and increased prevalence and severity of AD. This is thought to be associated with pro-inflammatory mediators that are derived from adipose tissue such as TNF-α, IL-6, IL-1β. These immunomodulators exacerbate inflammation and impair response to treatment in patients with AD4-6. Glucagon-like peptide-1 receptor agonists (GLP-1RAs) were originally developed for treatment of type 2 diabetes and obesity. However, these medications have also demonstrated broader immunomodulatory properties and benefits beyond just metabolic control. GLP1-RAs have been shown to suppress NF-κB, JNK, and NLRP3 inflammasome pathways, reduce pro-inflammatory cytokines (TNF-α, IL-1β, IL-6), and enhance anti-inflammatory IL-10 signaling7-10. These added benefits of GLP-1RAs have led to emerging research on their therapeutic potential in inflammatory skin diseases."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "We conducted a narrative review of existing literature of preclinical, translational, and clinical research. Based on these studies, we evaluated the mechanistic rationale and emerging evidence for GLP-1RA use in AD. Databases including PubMed, Embase, and Cochrane were searched through 2026 for studies that examine GLP-1RA effects on immune pathways related to the pathogenesis of AD, clinical outcomes in other inflammatory skin conditions, and the obesity-AD axis."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "GLP-1RAs have anti-inflammatory effects through both direct (receptor-mediated) and indirect (weight loss-dependent) mechanisms.9,11 Direct immunomodulation involves inhibition of NF-κB and NLRP3 inflammasome activation, reduction of macrophage-derived pro-inflammatory cytokines, suppression of Th17 responses, and promotion of regulatory T-cell activity.8,12,13 GLP-1R activation decreases systemic inflammation through the gut-brain neuroimmune axis and signaling in both adrenergic and opioid receptors.13 GLP-1 receptors are also expressed in cutaneous tissues. Data shows these medications have effects on keratinocyte migration, fibroblast function, and wound healing in the skin.14 Existing research on GLP-1RAs in the treatment of inflammatory skin conditions such as psoriasis and hidradenitis suppurativa has shown significant benefits. For example, Psoriasis Area and Severity Index (PASI) have seen reductions of 40-80%, C-reactive protein and IL-6 levels have decreased, and there have been reductions in dermal γδ T-cell density and TNF-α-producing monocytes.10,15 Currently, there is little direct clinical data showing the benefit of GLP-1RAs in the AD population specifically. However, the plausibility of potential benefit is apparent through several shared pathogenic pathways. For instance, the NLRP3 inflammasome plays an important role in the pathogenesis of AD by modulating Th2/Th1 immune deviation and driving IL-1β, IL-18, and IL-33 production in affected skin. This immunomodulator is a target of GLP-1RAs and therefore has potential for decreasing inflammation and reducing the symptom severity of AD.1,2,16 In addition, obesity-associated systemic inflammation worsens AD severity and decreases responsiveness to first line therapies.5 This is another potential mechanistic overlap that could lead to potential benefit of GLP-1RAs in AD, especially in the obese population."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "GLP-1RAs have immunomodulatory properties that align with key pathogenic pathways in AD, including NLRP3 inflammasome activation, NF-κB-mediated cytokine production, and obesity-driven systemic inflammation. Although clinical evidence supporting the use of GLP-1RA's in treating other inflammatory skin conditions like psoriasis and hidradenitis suppurativa is promising, there are still no direct clinical trials evaluating their use in AD. The cross over between metabolic and type 2 immune dysregulation in AD, especially in obese patients, provides a strong basis for future research. Future research should study endpoints that assess both cutaneous disease activity and systemic inflammatory biomarkers. Randomized control trials are needed to determine whether GLP-1RAs can serve as adjunctive therapy in treatment of AD."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43193451/",
+   "doi": "https://doi.org/10.1093/bjd/ljag444.080",
+   "data": "2026-12-15T00:00:00+00:00",
+   "temas": [
+    "obesidade"
+   ],
+   "visto_em": "2026-12-19T15:24:04.890460+00:00"
   },
   {
    "id": "pmid-43186466",
@@ -9723,6 +10451,68 @@
    "visto_em": "2026-12-10T11:38:18.973150+00:00"
   },
   {
+   "id": "pmid-43160568",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Emotion dysregulation, cognitive performance, and psychosocial functioning in euthymic bipolar disorder: The role of residual depressive symptoms",
+   "revista": "J Affect Disord",
+   "autores": "Bort M, Fico G, Sommerhoff C et al.",
+   "tipo_estudo": "",
+   "destaque": "ED and cognition appear to be partly distinct correlates of psychosocial functioning in BD. Residual depressive symptoms may partly account for the ED-functioning association. Clinically, assessing ED alongside cognition and residual depressive symptoms may identify targets for functional remediation.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Psychosocial functioning remains impaired in bipolar disorder (BD) despite euthymia. Emotion dysregulation (ED) and cognitive impairment may contribute, but their interrelationships with residual depressive symptoms and functioning are unclear."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "We conducted a cross-sectional analysis of baseline data from the longitudinal BEGIN study of adults with BD. ED was assessed with the Difficulties in Emotion Regulation Scale (DERS), psychosocial functioning with the Functioning Assessment Short Test (FAST), and cognition using a six-domain composite and the Screening for Cognitive Impairment in Psychiatry (SCIP-S). Associations were examined using regression and bootstrap mediation models adjusted for age, sex, and education."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Of 111 participants enrolled, 103 were included in the analysis. Greater ED was associated with poorer psychosocial functioning (β = 0.324, 95% CI 0.122-0.526), and residual depressive symptoms statistically accounted for 46.0% of this association (indirect effect = 0.149, 95% CI 0.036-0.315). This association was not supported among participants meeting strict euthymia criteria. Cognition was associated with functioning and remained significant after adjustment for residual depressive symptoms and ED when indexed by the SCIP-S (β = -0.278, 95% CI -0.467 to -0.090), but not for the global cognitive score. ED was not associated with cognition."
+    },
+    {
+     "rotulo": "Limitations",
+     "texto": "Cross-sectional design, modest sample size, missing ED data, and self-reported ED limit causal inference, generalisability, and precision."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "ED and cognition appear to be partly distinct correlates of psychosocial functioning in BD. Residual depressive symptoms may partly account for the ED-functioning association. Clinically, assessing ED alongside cognition and residual depressive symptoms may identify targets for functional remediation."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43160568/",
+   "doi": "https://doi.org/10.1016/j.jad.2026.122862",
+   "data": "2026-12-09T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-12-19T15:24:04.890460+00:00"
+  },
+  {
+   "id": "pmid-43154051",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "The association between remnant cholesterol levels and cognitive impairment and dementia: evidence from epidemiological studies",
+   "revista": "Atherosclerosis",
+   "autores": "Teramoto M, Pletcher MJ, Marcus GM et al.",
+   "tipo_estudo": "Revisão sistemática",
+   "destaque": "Current epidemiological evidence suggests a potential association between elevated RC levels and cognitive impairment or dementia; however, inconsistencies across studies, reliance on cross-sectional designs, heterogeneity in cognitive assessment, and methodological limitations preclude definitive conclusions. Future longitudinal studies incorporating repeated cognitive assessments, life-course approaches emphasizing midlife RC exposure, standardized dementia ascertainment, and direct measurements of RC are needed to clarify the role of RC in cognitive decline and dementia.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Cognitive impairment and dementia are major causes of disability in older adults. Remnant cholesterol (RC), the cholesterol content of triglyceride-rich lipoproteins that are highly atherogenic, may influence cognitive function through its role in atherosclerosis. We conducted a systematic review of epidemiological studies examining the association between RC levels and cognitive impairment or dementia. We searched MEDLINE, Web of Science, and EMBASE from January 1, 1966, to August 22, 2026, in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses guidelines and a protocol registered in PROSPERO. Observational studies were included if they compared high versus low RC levels and assessed cognitive impairment using cognitive testing or dementia using medical records or standard diagnostic criteria. Risk of bias was assessed using the Newcastle-Ottawa Scale for cohort studies. Of 153 unique records identified through the literature search, 74 full-text articles were assessed for eligibility, and 12 observational studies conducted in China, South Korea, the United States, and the United Kingdom met the inclusion criteria. Eight of nine studies reported positive associations between higher RC levels and cognitive impairment, whereas one study reported no association. Findings for dementia outcomes were more heterogeneous across cohort studies, with positive, null, and U-shaped associations reported. Current epidemiological evidence suggests a potential association between elevated RC levels and cognitive impairment or dementia; however, inconsistencies across studies, reliance on cross-sectional designs, heterogeneity in cognitive assessment, and methodological limitations preclude definitive conclusions. Future longitudinal studies incorporating repeated cognitive assessments, life-course approaches emphasizing midlife RC exposure, standardized dementia ascertainment, and direct measurements of RC are needed to clarify the role of RC in cognitive decline and dementia."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43154051/",
+   "doi": "https://doi.org/10.1016/j.atherosclerosis.2026.121963",
+   "data": "2026-12-09T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-12-19T15:24:04.890460+00:00"
+  },
+  {
    "id": "rss-https-www-sciencedaily-com-releases-2026-12-261208005142-htm",
    "fonte": "ScienceDaily",
    "tipo_fonte": "noticia",
@@ -11622,6 +12412,41 @@
    "visto_em": "2026-12-17T16:20:12.262871+00:00"
   },
   {
+   "id": "pmid-43148445",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Domestic violence and mental health among climacteric women living in Rio Grande do Sul, Brazil: A cross-sectional study",
+   "revista": "Maturitas",
+   "autores": "Zang J, Ferreira LL, Vargas JLS et al.",
+   "tipo_estudo": "",
+   "destaque": "Domestic and family violence was consistently associated with poorer mental health and sexual function across reproductive stages. While online recruitment may have introduced selection bias, and the cross-sectional design precludes causal inference, routine screening for exposure to violence and trauma-informed care would seem to be warranted.",
+   "resumo": [
+    {
+     "rotulo": "Objective",
+     "texto": "To investigate the association between domestic and family violence and mental health outcomes among climacteric women in southern Brazil."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "This cross-sectional study included 589 women aged 40-65 years in Rio Grande do Sul, Brazil. Participants completed an online questionnaire assessing reproductive stage, depression, anxiety and stress using the 21-item Depression, Anxiety and Stress Scale, post-traumatic stress symptoms using the Post-traumatic Stress Disorder Checklist, sexual function using the 6-item Female Sexual Function Index, and exposure to psychological, physical and sexual violence using the World Health Organization Violence Against Women instrument. Associations were examined using chi-square tests with adjusted residual analyses, Kruskal-Wallis tests with Dunn's post hoc comparisons, Spearman's correlations, and multivariable regression models. Statistical analyses were performed using IBM SPSS Statistics for Windows, version 18.0, with false discovery rate correction using the Benjamini-Hochberg procedure in R, version 4.4.3."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Psychological, physical and sexual violence were reported by 50.9%, 23.8% and 18.3% of participants, respectively. Premenopausal women had higher levels of stress and anxiety than peri- and postmenopausal women. Post-traumatic stress symptoms were more pronounced among violence-exposed women, again with the highest median score observed among premenopausal women. Exposure to violence was associated with worse symptoms of depression, anxiety, stress and post-traumatic stress, poorer sexual function, and more severe climacteric symptoms. Associations remained significant after adjustment for potential confounders."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "Domestic and family violence was consistently associated with poorer mental health and sexual function across reproductive stages. While online recruitment may have introduced selection bias, and the cross-sectional design precludes causal inference, routine screening for exposure to violence and trauma-informed care would seem to be warranted."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43148445/",
+   "doi": "https://doi.org/10.1016/j.maturitas.2026.109206",
+   "data": "2026-12-07T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-19T15:24:04.890460+00:00"
+  },
+  {
    "id": "rss-https-www-sciencedaily-com-releases-2026-12-261201200718-htm",
    "fonte": "ScienceDaily",
    "tipo_fonte": "noticia",
@@ -12581,6 +13406,29 @@
     "estresse"
    ],
    "visto_em": "2026-12-18T16:06:11.543518+00:00"
+  },
+  {
+   "id": "pmid-43143015",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Investigating the dynamics of ambiguity processing in multi-referent scenarios",
+   "revista": "Brain Lang",
+   "autores": "Ko YC, Federmeier KD, Lee CL",
+   "tipo_estudo": "",
+   "destaque": "Preregistered analyses did not reveal a reliable relationship between visual working-memory capacity (K estimates) and Nref amplitude. Together, these findings suggest that Nref sensitivity to referential ambiguity is not restricted to the initial encounter with an ambiguous expression, but can also emerge when subsequent, unequivocal referential information updates the situation model while leaving the existing ambiguity unresolved.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Establishing who is being talked about is central to comprehension, yet discourse often contains referential ambiguity. ERP studies link such ambiguity to a sustained frontal negativity (the Nref), but the processing mechanisms indexed by this effect remain unclear. This study examined two functional interpretations of the Nref- ambiguity detection and referent maintenance-by varying referential load within brief stories. Participants read stories featuring one, two, or three characters, followed by a pronoun that was unambiguous (1 referent) or ambiguous (2 or 3 referents); subsequently, proper names partially or fully disambiguated the pronoun. At pronoun onset, both ambiguous conditions elicited an Nref relative to the unambiguous condition, beginning in a 300-600 ms window, with no reliable difference between the 2- and 3-referent conditions. These findings suggest that the Nref is sensitive to the presence of referential ambiguity but does not straightforwardly scale with the number of viable candidate referents. At the first disambiguating name (a proper noun), a second Nref emerged for the 3-referent condition, where ambiguity remained only partially resolved, relative to the now-unambiguous 2-referent condition, indicating continued evaluation and updating of candidate antecedents after the initial point of ambiguity. Preregistered analyses did not reveal a reliable relationship between visual working-memory capacity (K estimates) and Nref amplitude. Together, these findings suggest that Nref sensitivity to referential ambiguity is not restricted to the initial encounter with an ambiguous expression, but can also emerge when subsequent, unequivocal referential information updates the situation model while leaving the existing ambiguity unresolved."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43143015/",
+   "doi": "https://doi.org/10.1016/j.bandl.2026.105877",
+   "data": "2026-12-06T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-12-19T15:24:04.890460+00:00"
   },
   {
    "id": "rss-https-www-sciencedaily-com-releases-2026-12-261201005907-htm",
@@ -22856,29 +23704,6 @@
    "visto_em": "2026-12-07T11:07:47.439876+00:00"
   },
   {
-   "id": "pmid-43097908",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Decoding sleep disturbances in post-traumatic stress disorder: Pathophysiology and treatment implications",
-   "revista": "Sleep Med",
-   "autores": "Zou W, Liu Y, Li J et al.",
-   "tipo_estudo": "Revisão",
-   "destaque": "We also systematically evaluate current intervention methods for PTSD-related sleep problems and the relevance of sleep disorders during the acute stress disorder (ASD) period to the subsequent development and progression of PTSD. This review aims to provide a basis for treating this core symptom, identify research gaps in the field, and uncover new therapeutic strategies for PTSD prevention and management.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Post-traumatic stress disorder (PTSD) is a chronic psychiatric disorder triggered by extreme traumatic events, with sleep disturbance being a core symptom. However, definitive conclusions regarding the specific characteristics of alterations in sleep architecture in PTSD are still lacking, and the relationship between sleep alterations at different stages of PTSD and the disease course remains unclear. This knowledge gap contributes to the absence of effective pharmacological treatments for specific symptom clusters and deficiencies in the prevention and management of PTSD itself. This review synthesizes research on sleep changes in PTSD patients, summarizes phenotypic sleep alterations in stress-related animal models, explores the differential impact of various stressors on sleep, and examines the role of sleep in regulating fear memory. We also systematically evaluate current intervention methods for PTSD-related sleep problems and the relevance of sleep disorders during the acute stress disorder (ASD) period to the subsequent development and progression of PTSD. This review aims to provide a basis for treating this core symptom, identify research gaps in the field, and uncover new therapeutic strategies for PTSD prevention and management."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43097908/",
-   "doi": "https://doi.org/10.1016/j.sleep.2026.109384",
-   "data": "2026-11-26T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-12-07T11:07:47.439876+00:00"
-  },
-  {
    "id": "pmid-43095832",
    "fonte": "PubMed",
    "tipo_fonte": "artigo",
@@ -23085,255 +23910,6 @@
    "data": "2026-11-25T00:00:00+00:00",
    "temas": [
     "tirzepatida"
-   ],
-   "visto_em": "2026-11-25T10:53:58.339822+00:00"
-  },
-  {
-   "id": "pmid-43079996",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Hormonal contraceptive use and circulating chemokine profiles across a mild laboratory stress paradigm",
-   "revista": "Acta Neuropsychiatr",
-   "autores": "Egebjerg F, Szych Z, Astuni S et al.",
-   "tipo_estudo": "",
-   "destaque": "Nominal omnibus study group effects were observed for selected cytokine and chemokine concentrations, whereas temporal patterns across the stress paradigm did not differ significantly among the three study groups.",
-   "resumo": [
-    {
-     "rotulo": "Objective",
-     "texto": "To investigate whether circulating cytokine and chemokine concentrations and their temporal patterns across a mild laboratory stress paradigm differed among naturally cycling women, combined oral contraceptive users, and levonorgestrel-releasing intrauterine device users."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "Seventy-five women aged 18-30 years (38 naturally cycling women, 20 levonorgestrel-releasing intrauterine device users, and 17 combined oral contraceptive users) completed a mild laboratory stress paradigm. Blood was sampled at baseline, immediately post-task, and during recovery. Serum cortisol and a 27-plex panel of plasma immune markers were assessed using multiplex immunoassays; 24 immune markers met the criteria for analysis. Linear mixed-effects models evaluated the effects of time point, study group, and their interaction."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Cortisol concentrations changed across time points (p = .037), increasing descriptively after the task, with no significant group or time point × study group effects. Nominal temporal effects were observed for four of six chemokines (all p ≤ .049) and for interferon-γ (p = .043). Nominal group effects were observed for three interleukins and three chemokines (p = .013-.047). No immune marker showed a significant time point × study group interaction."
-    },
-    {
-     "rotulo": "Conclusion",
-     "texto": "Nominal omnibus study group effects were observed for selected cytokine and chemokine concentrations, whereas temporal patterns across the stress paradigm did not differ significantly among the three study groups."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43079996/",
-   "doi": "https://doi.org/10.1017/neu.2026.10107",
-   "data": "2026-11-25T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-25T10:53:58.339822+00:00"
-  },
-  {
-   "id": "pmid-43079888",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "A pilot single-case experimental evaluation of virtual reality-integrated work-focused cognitive behavioural therapy for patients experiencing burnout",
-   "revista": "Behav Cogn Psychother",
-   "autores": "Delroisse S, Wagener A",
-   "tipo_estudo": "",
-   "destaque": "VR-integrated W-CBT may support RTW readiness for a subset of patients; findings are preliminary. Larger trials are needed to identify who benefits most.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "Burnout is a major cause of long-term sickness absence. Work-focused cognitive behavioural therapy (W-CBT) is a promising approach, but in vivo workplace exposure is difficult to arrange during sick leave, leaving few preparatory options before gradual work resumption."
-    },
-    {
-     "rotulo": "Aims",
-     "texto": "This pilot study evaluated the preliminary effectiveness of a 9-session W-CBT protocol integrating graded virtual reality (VR) exposures to interpersonal return to work (RTW) challenges, for workers on sick leave due to burnout."
-    },
-    {
-     "rotulo": "Method",
-     "texto": "In a single-case experimental design (A-B-A), four participants (two women, two men; mean age = 49.5 years, range 40-56; mean sick-leave duration = 7.5 months) completed a 9-session intervention combining psychoeducation, cognitive restructuring, behavioural activation, and VR exposures (sessions 2-8) with in vivo assignments. Outcomes were assessed at 14 time points and analysed through visual inspection and non-overlap (Tau-U) indices benchmarked against Parker et al. (2011)."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Responses were heterogeneous. Three participants showed visible improvements in RTW self-efficacy, expectations and confidence communicating with managers and colleagues during the intervention, with Tau-U values in the medium-to-strong range for most primary outcomes; gains were partially maintained at follow-up. RTW-related anxiety fluctuated and re-elevated in two participants. The fourth participant showed smaller, partial changes and no burnout reduction. Secondary outcomes (distress, negative affect, and ruminations) improved for three participants but were largely stable for the fourth. Attrition was 20%; no adverse events occurred."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "VR-integrated W-CBT may support RTW readiness for a subset of patients; findings are preliminary. Larger trials are needed to identify who benefits most."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43079888/",
-   "doi": "https://doi.org/10.1017/S1352465826101465",
-   "data": "2026-11-25T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-25T10:53:58.339822+00:00"
-  },
-  {
-   "id": "pmid-43078787",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Coaching, mentoring, and sponsorship across the professional lifespan of the congenital cardiologist",
-   "revista": "Cardiol Young",
-   "autores": "Kim M, Musa N, McMahon CJ",
-   "tipo_estudo": "",
-   "destaque": "Coaching, mentoring, and sponsorship offer a complementary framework for professional development in paediatric cardiology, although direct evidence of effectiveness remains limited. Future research should evaluate longitudinal outcomes, burnout prevention, support for underrepresented groups, culturally responsive approaches in resource-limited settings, and the effectiveness and equity implications of sponsorship.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "Paediatric cardiology demands advanced clinical and procedural skills, effective communication, emotional resilience, and multidisciplinary collaboration. Structured professional development approaches may support physicians throughout their careers, yet their application within paediatric cardiology remains underexplored."
-    },
-    {
-     "rotulo": "Objective",
-     "texto": "To distinguish skills-based coaching, professional coaching, mentoring, and sponsorship, and examine their potential roles in developing and sustaining the paediatric cardiology workforce. Methods: This narrative review synthesises relevant literature from medical education, academic medicine, global health, and leadership, with cautious extrapolation to paediatric cardiology where specialty-specific evidence is limited."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Four complementary approaches were identified. Skills-based coaching uses structured observation and feedback to strengthen defined competencies. Professional coaching supports reflective practice, professional identity, well-being, and leadership development. Mentoring provides longitudinal career, academic, and psychosocial guidance, while sponsorship facilitates advancement through active advocacy by influential senior colleagues. Successful implementation requires trained participants, protected time, psychological safety, clear professional boundaries, transparent matching and advocacy processes, and context-sensitive evaluation. These approaches should complement, rather than replace, organisational measures addressing workload, discrimination, and structural inequities."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "Coaching, mentoring, and sponsorship offer a complementary framework for professional development in paediatric cardiology, although direct evidence of effectiveness remains limited. Future research should evaluate longitudinal outcomes, burnout prevention, support for underrepresented groups, culturally responsive approaches in resource-limited settings, and the effectiveness and equity implications of sponsorship."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43078787/",
-   "doi": "https://doi.org/10.1017/S1047951126125128",
-   "data": "2026-11-25T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-25T10:53:58.339822+00:00"
-  },
-  {
-   "id": "pmid-43078736",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Operationalising the health labour market framework: A narrative review of radiographer migration, shortages, and strategies for retention in Africa",
-   "revista": "Radiography (Lond)",
-   "autores": "Chinene B",
-   "tipo_estudo": "Revisão",
-   "destaque": "Radiography workforce attrition in Africa results from flaws in education, labour markets, health systems, and governance. Solutions require coordinated policies: expanded training with bonding, bilateral agreements with compensation, skill-mix optimisation, task-shifting, and regulation. Without bold, enforceable actions, skilled radiographers may continue to leave, hindering progress toward Universal Health Coverage.",
-   "resumo": [
-    {
-     "rotulo": "Objectives",
-     "texto": "This review aimed to synthesise evidence on radiographer migration, workforce shortages, and retention strategies in Sub-Saharan Africa (SSA) and pan-African contexts. The study operationalises the Model Health Labour Market framework for Universal Health Care to identify systemic policy failures and to develop evidence-based retention strategies to strengthen the radiography workforce's resilience."
-    },
-    {
-     "rotulo": "Key Findings",
-     "texto": "Six studies of 1860 radiography students and professionals from 21 African countries, including two pan-African surveys covering 14 and 17 countries, respectively, with overlapping participation, reported high migration intentions. In one study, about 93% of students and 83.84% of professionals reported intention to work abroad, mainly in the UK, Canada, Australia, and the US. Push factors include low salaries (80%), inadequate equipment, limited career growth, underutilisation of skills, and weak governance. Workforce shortages were widely reported alongside indicators of service pressure: 85% reported radiographer shortages, 82% reported increased workload, 76% reported reduced service quality, and 70% reported burnout."
-    },
-    {
-     "rotulo": "Conclusion",
-     "texto": "Radiography workforce attrition in Africa results from flaws in education, labour markets, health systems, and governance. Solutions require coordinated policies: expanded training with bonding, bilateral agreements with compensation, skill-mix optimisation, task-shifting, and regulation. Without bold, enforceable actions, skilled radiographers may continue to leave, hindering progress toward Universal Health Coverage."
-    },
-    {
-     "rotulo": "Implications For Practice",
-     "texto": "This review moves beyond symptom documentation toward actionable, systems-level policy design. It directly addresses the strategic evolution and workforce resilience agenda by identifying evidence-based pathways for transforming radiography workforce models in resource-constrained settings. The findings may inform health system planners, professional councils, and global policy dialogues on ethical international recruitment and diagnostic capacity for Universal Health Coverage."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43078736/",
-   "doi": "https://doi.org/10.1016/j.radi.2026.103652",
-   "data": "2026-11-25T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-25T10:53:58.339822+00:00"
-  },
-  {
-   "id": "pmid-43078444",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Contraction mode determines local metabolic and neuroendocrine responses to perfusion-restricted exercise",
-   "revista": "J Sport Health Sci",
-   "autores": "Ji S, Franz A, Schifferdecker I et al.",
-   "tipo_estudo": "",
-   "destaque": "BFR-induced metabolic and neuroendocrine responses during low-intensity cycling depend strongly on contraction mode. Restricted perfusion alone was insufficient to amplify local metabolic stress during ECC, supporting a production-clearance framework in which BFR augments metabolic perturbation only when sufficient contraction-derived metabolite production is present.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "Acute physiological stress during exercise reflects the interaction between mechanical loading, contraction-induced energy turnover, and perfusion-dependent metabolite clearance, yet these components are difficult to dissociate during conventional exercise. This study used concentric (CON) and eccentric (ECC) cycling with and without blood flow restriction (BFR) as complementary models to determine whether restricted perfusion amplifies local metabolic perturbation and systemic neuroendocrine stress responses independently of contraction-mode-specific energy turnover."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "Ten healthy young men completed 4 randomized, prescribed work-matched low-intensity cycling conditions in a within-subject crossover design: CON, CON with BFR (cBFR), ECC, and ECC with BFR (eBFR). Muscle interstitial metabolites were assessed using skeletal muscle microdialysis, alongside capillary blood metabolites, cardiorespiratory variables, serum cortisol, human growth hormone, interleukin-6, creatine kinase (CK), perceptual responses, and delayed soreness."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "During CON, BFR markedly amplified muscle interstitial metabolite accumulation, blood lactate, and cortisol and growth hormone responses, with cBFR exceeding all other conditions (p < 0.05). In contrast, ECC elicited substantially lower cardiorespiratory responses and minimal interstitial metabolic perturbation, and adding BFR to ECC did not reproduce the metabolic or neuroendocrine amplification observed during CON. Serum CK activity increased at 24 h following cBFR and eBFR (p < 0.05) but not CON or ECC. Perceptually, cBFR induced the highest acute exertion and pain ratings (p < 0.05), whereas ECC and eBFR elicited the greatest delayed soreness at 24 h and 48 h post-exercise (p < 0.05)."
-    },
-    {
-     "rotulo": "Conclusion",
-     "texto": "BFR-induced metabolic and neuroendocrine responses during low-intensity cycling depend strongly on contraction mode. Restricted perfusion alone was insufficient to amplify local metabolic stress during ECC, supporting a production-clearance framework in which BFR augments metabolic perturbation only when sufficient contraction-derived metabolite production is present."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43078444/",
-   "doi": "https://doi.org/10.1016/j.jshs.2026.101197",
-   "data": "2026-11-25T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-25T10:53:58.339822+00:00"
-  },
-  {
-   "id": "pmid-43078065",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Solutions to Reduce Burnout Syndrome Among Perioperative Healthcare Providers in Low-Resource Settings: A Qualitative Study",
-   "revista": "Anesth Analg",
-   "autores": "Tuyishime E, Rangel C, Wiwchar LD et al.",
-   "tipo_estudo": "",
-   "destaque": "This study illustrates that resilience among healthcare professionals is shaped by a complex interplay of individual, interpersonal, institutional, and systemic factors. While many rely on personal values and coping strategies to manage the demands of clinical work, their resilience is often strained by unmet basic needs, geographic isolation, organizational inefficiencies, and broader systemic limitations such as inadequate staffing and financing. Cultural dynamics, including recognition, respect, and workplace relationships, further influence the capacity to cope with stress. To address burnout effectively, solutions must be adapted to the Rwandan context and implemented at all levels, ranging from promoting self-care and peer support to improving hospital management and resource allocation, and to promoting innovative and evidence-based interventions.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "Research from high-income countries indicates that perioperative care providers are at high risk for burnout, with potential downstream effects on patient safety. Adequate solutions to address burnout may be particularly important in low-income countries where the effects of burnout on staff motivation and migration are likely to be compounded by the current human resources crisis. This study aimed to explore solutions to address burnout among Rwandan perioperative care providers."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "Semi-structured interviews were conducted with perioperative care providers (obstetricians, surgeons, anesthetists, midwives, nurses) in hospitals across all five provinces in Rwanda. Interviews were analyzed using both inductive and deductive coding following standard procedures of thematic analysis."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Interviews were completed with 61 participants from all levels of public hospitals (37% teaching, 6% referral, 52% district, and 5% unknown level). The participants identified solutions at multiple levels fitting within the multilevel model of burnout.At the individual level, many drew on internal values and self-developed coping mechanisms to manage occupational stress, emphasizing the importance of fulfilling basic needs such as sleep and nutrition, and stress-relief activities such as exercise and music. At the interpersonal level, support networks involving family, friends, religious communities, and colleagues played a significant role in sustaining resilience. At the hospital level, participants found motivation through positive patient outcomes. They underscored the impact of hospital organization on workload and recommended reducing inefficiencies.Regarding the healthcare system, concerns were raised about insufficient financial resources affecting staff salaries and access to essential medicines and equipment. Participants emphasized that increasing staffing levels would improve scheduling flexibility and reduce burnout. Finally, cultural factors such as recognition, appreciation, and respectful workplace interactions were deemed essential for morale."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "This study illustrates that resilience among healthcare professionals is shaped by a complex interplay of individual, interpersonal, institutional, and systemic factors. While many rely on personal values and coping strategies to manage the demands of clinical work, their resilience is often strained by unmet basic needs, geographic isolation, organizational inefficiencies, and broader systemic limitations such as inadequate staffing and financing. Cultural dynamics, including recognition, respect, and workplace relationships, further influence the capacity to cope with stress. To address burnout effectively, solutions must be adapted to the Rwandan context and implemented at all levels, ranging from promoting self-care and peer support to improving hospital management and resource allocation, and to promoting innovative and evidence-based interventions."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43078065/",
-   "doi": "https://doi.org/10.1213/ANE.0000000000008400",
-   "data": "2026-11-25T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-25T10:53:58.339822+00:00"
-  },
-  {
-   "id": "pmid-43078004",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Navigating life amidst ongoing uncertainties: Exploring syndemic vulnerability amongst single mothers in a deprived urban neighbourhood in the Netherlands",
-   "revista": "Soc Sci Med",
-   "autores": "Breed M, Schrevel SJC, de Vries SI et al.",
-   "tipo_estudo": "",
-   "destaque": "Our findings suggest that syndemic vulnerability is a dynamic process in which past and ongoing life events, together with enduring continuities in a context of uncertainty, shape how single mothers in this deprived neighbourhood navigate everyday life. Influenced in part by housing policies that concentrate residents carrying histories of adversity into the same neighbourhood, these navigational strategies are closely intertwined with both health and social outcomes. This study therefore shows how motion within motion -the interplay of navigating unstable lives within an unstable environment-possible contributes to syndemic vulnerability.",
-   "resumo": [
-    {
-     "rotulo": "Purpose",
-     "texto": "Single parenthood comes with multifaceted challenges. Single parents might therefore predisposed to intersecting health and social disadvantages. To increase our understanding of the syndemic vulnerability among single parents in a deprived neighbourhood, this study explores the life-course of these parents and how they navigate everyday live."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "A focused ethnography was performed among single parents living in a deprived urban neighbourhood in the Netherlands. Methods included participative observations (2022-2024), co-researcher group sessions (N = 8) and life-course interviews with single mothers (N = 10). The data was analysed using social navigational theory (Vigh, 2009)."
-    },
-    {
-     "rotulo": "Findings",
-     "texto": "Throughout their lives, single mothers experienced adverse events and continuities. By the time they reached adulthood, they suffered from intersecting health complaints such as chronic stress, musculoskeletal pain, sleeping issues, and signs of depression. Moreover, the findings show that the single mothers navigate life through structured navigational strategies characterised by being on guard, keeping children safe, concealing health problems and with caution towards institutions."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "Our findings suggest that syndemic vulnerability is a dynamic process in which past and ongoing life events, together with enduring continuities in a context of uncertainty, shape how single mothers in this deprived neighbourhood navigate everyday life. Influenced in part by housing policies that concentrate residents carrying histories of adversity into the same neighbourhood, these navigational strategies are closely intertwined with both health and social outcomes. This study therefore shows how motion within motion -the interplay of navigating unstable lives within an unstable environment-possible contributes to syndemic vulnerability."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43078004/",
-   "doi": "https://doi.org/10.1016/j.socscimed.2026.120084",
-   "data": "2026-11-25T00:00:00+00:00",
-   "temas": [
-    "estresse"
    ],
    "visto_em": "2026-11-25T10:53:58.339822+00:00"
   },
@@ -23746,223 +24322,6 @@
    "data": "2026-11-25T00:00:00+00:00",
    "temas": [
     "tirzepatida"
-   ],
-   "visto_em": "2026-11-26T10:54:57.560938+00:00"
-  },
-  {
-   "id": "pmid-43084738",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Weekly Multidisciplinary Intensive Care Unit Debriefings Provide Effective Support for Intensive Care Unit Nurses",
-   "revista": "Dimens Crit Care Nurs",
-   "autores": "Wood T, Sandhu V, Adams N et al.",
-   "tipo_estudo": "",
-   "destaque": "Once-weekly informal multidisciplinary ICU operational debriefings provide an effective support system for ICU nurses. It is a realistic and viable method that helps build a positive and supportive work environment, without being burdensome from a workload perspective. A modified model could be replicated by other in-patient units.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "Nursing burnout is a rising crisis, characterized by emotional exhaustion, depersonalization, and a diminished sense of accomplishment. Primary drivers include chronic staffing shortages, high-intensity workloads, interpersonal conflict, and inadequate resources to tackle work-related issues. In 2016, we launched daily multidisciplinary debriefings to mitigate the effects of such issues in our 18-bed intensive care unit (ICU). It was very effective, but daily meetings were perceived to be burdensome from a workload perspective. Safety restrictions during the coronavirus disease (2019-2020) pandemic and logistical challenges thereafter forced a suspension of debriefing meetings. To address continued needs, we resumed these operational debriefings in June 2025, electing to hold them on a weekly rather than daily basis."
-    },
-    {
-     "rotulo": "Objectives",
-     "texto": "To assess the efficacy and impact of weekly multidisciplinary operational debriefings on ICU staff. Study if once-weekly multidisciplinary operational debriefings provide an effective support system for ICU nurses and are as effective as daily debriefings."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "Time and schedule permitting, operational debriefing meetings were held in the ICU at least once a week at a mutually convenient time and day of the week. Meetings were brief (∼15 min), informal, and multidisciplinary, involving all ICU staff. The primary objective was to establish a staff-driven support framework that promotes peer validation and tangible improvements within the ICU workspace. Six months after starting this process, attendees were invited to complete an anonymous survey to elicit feedback on the intervention. Survey questions were identical to the prior study in 2016 and were designed to be simple, straightforward, and closed-ended, with answers on a Likert-type scale."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Of the 34 potential day-shift ICU staff, 32 completed the survey. Most respondents perceived that the once-weekly process provided them with a safe environment to express work-related concerns/dissatisfactions, nurtured team spirit, provided peer support, and improved overall professional relationships among colleagues. Two-thirds felt that these weekly debriefings led to a decrease in the overall stress level in the ICU. Overall, the results of the study were comparable to the prior study in 2016, with no gross differences in results. An overwhelming majority (90%) wanted the weekly debriefings to continue, but only half of them felt these sessions should be more frequent."
-    },
-    {
-     "rotulo": "Conclusion",
-     "texto": "Once-weekly informal multidisciplinary ICU operational debriefings provide an effective support system for ICU nurses. It is a realistic and viable method that helps build a positive and supportive work environment, without being burdensome from a workload perspective. A modified model could be replicated by other in-patient units."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43084738/",
-   "doi": "https://doi.org/10.1097/DCC.0000000000000806",
-   "data": "2026-11-25T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-26T10:54:57.560938+00:00"
-  },
-  {
-   "id": "pmid-43084735",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "The Lived Experience of Nurse Transplant Coordinators: A Descriptive Phenomenological Study",
-   "revista": "Dimens Crit Care Nurs",
-   "autores": "Giusti GD, Carletti S, Longo D et al.",
-   "tipo_estudo": "",
-   "destaque": "Findings underscore the need for greater institutional recognition, targeted training programs, and structured psychological support to prevent burnout and enhance professional well-being. Furthermore, the symbolic dimension of the role emerges as both a source of motivation and a factor contributing to emotional vulnerability.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "Organ transplantation is often the only therapeutic option for patients with end-stage organ failure, yet the shortage of available organs remains a critical challenge. The Nurse Transplant Coordinator (NTC) plays a central role in the donation process, integrating clinical, organizational, and relational competencies. However, limited attention has been given to the lived experiences of nurses in this role."
-    },
-    {
-     "rotulo": "Objective",
-     "texto": "To explore the lived experiences of nurses working as NTC within the Italian transplant network."
-    },
-    {
-     "rotulo": "Materials And Methods",
-     "texto": "A qualitative study with a descriptive phenomenological approach was conducted. Eight NTCs were recruited through snowball sampling. Data were collected through semistructured interviews and analyzed using Colaizzi's method, ensuring methodological rigor in accordance with COREQ criteria."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Five main themes emerged: (1) limited visibility of a central role; (2) high complexity characterized by urgency, uncertainty, and responsibility; (3) coordination as relational work within a network; (4) significant emotional impact related to supporting donor families; and (5) the symbolic meaning of the role, positioned between death and the possibility of life. Participants described an intense professional experience requiring continuous balancing of technical, relational, and ethical dimensions."
-    },
-    {
-     "rotulo": "Discussion",
-     "texto": "The study highlights the complexity and depth of the NTC role, marked by high decision-making responsibility and emotional involvement, alongside limited organizational recognition. Findings underscore the need for greater institutional recognition, targeted training programs, and structured psychological support to prevent burnout and enhance professional well-being. Furthermore, the symbolic dimension of the role emerges as both a source of motivation and a factor contributing to emotional vulnerability."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43084735/",
-   "doi": "https://doi.org/10.1097/DCC.0000000000000809",
-   "data": "2026-11-25T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-26T10:54:57.560938+00:00"
-  },
-  {
-   "id": "pmid-43080936",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Recovery of adrenal function following sequential spontaneous bilateral adrenal hemorrhage",
-   "revista": "JCEM Case Rep",
-   "autores": "Gasparyan L, Joseph S, Guber HA",
-   "tipo_estudo": "",
-   "destaque": "Follow-up testing approximately a year after initial presentation demonstrated complete recovery of the hypothalamic-pituitary-adrenal (HPA) axis, allowing for discontinuation of hydrocortisone and fludrocortisone. This case highlights the need for repeat imaging and close biochemical monitoring for adrenal insufficiency and HPA axis recovery following bilateral adrenal hemorrhage.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Adrenal hemorrhage is uncommon; bilateral involvement is even rarer and can result in adrenal crisis. A 55-year-old man presented with severe atraumatic flank and low back pain; computed tomography of the abdomen revealed acute left adrenal hemorrhage. He was managed conservatively. Seven days after initial presentation, he returned with contralateral flank pain; repeat imaging demonstrated a new right adrenal hemorrhage with persistent left hemorrhage. He developed nausea, vomiting, headache, and hyponatremia; the morning cortisol was 8.99 µg/dL (248 nmol/L; reference range, 5-25 µg/dL [138-690 nmol/L]). He was admitted to the intensive care unit and treated with stress-dose hydrocortisone. Fludrocortisone was initiated as plasma renin activity was elevated. Extensive evaluation for an underlying etiology for adrenal hemorrhage was unrevealing. Serial imaging showed near-complete resolution of hematomas. Follow-up testing approximately a year after initial presentation demonstrated complete recovery of the hypothalamic-pituitary-adrenal (HPA) axis, allowing for discontinuation of hydrocortisone and fludrocortisone. This case highlights the need for repeat imaging and close biochemical monitoring for adrenal insufficiency and HPA axis recovery following bilateral adrenal hemorrhage."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43080936/",
-   "doi": "https://doi.org/10.1210/jcemcr/luag327",
-   "data": "2026-11-25T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-26T10:54:57.560938+00:00"
-  },
-  {
-   "id": "pmid-43085715",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Reframing depression through astrocyte-mediated synaptic plasticity: molecular mechanisms and therapeutic perspectives",
-   "revista": "Prog Neuropsychopharmacol Biol Psychiatry",
-   "autores": "Dwivedi Y, Wang Q",
-   "tipo_estudo": "Revisão",
-   "destaque": "Finally, we highlight single-cell and spatial approaches that are redefining diverse mechanisms underlying astrocyte-mediated synaptic plasticity and may enable precision therapeutic strategies. This framework shifts attention from isolated neuronal defects toward context-dependent astrocyte-neuron-microglia interactions that shape depressive circuitry.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Major depressive disorder (MDD) is increasingly recognized as a disorder of dysfunctional neural circuits rather than solely a consequence of neurotransmitter imbalance. Although impaired synaptic plasticity has emerged as a central pathological mechanism, most studies have focused primarily on neuronal dysfunction. Astrocytes regulate synapse formation, maturation, remodeling, and elimination through perisynaptic structural support, metabolic coupling, neurotransmitter homeostasis, regulated release of neuroactive molecules, neurotrophic signaling, and neuroimmune interactions. In depression, chronic stress disrupts astrocyte-synapse interactions, including glutamate uptake, Ca2+ signaling, gap-junction communication, trophic support, inflammatory control, and astrocyte-neuron metabolic coupling, thereby promoting synaptic failure and maladaptive circuit remodeling. Conversely, ketamine and conventional antidepressants can partially restore astrocytic functions together with synaptic connectivity. We summarize the mechanisms through which astrocytes regulate synaptic plasticity, emphasizing gliotransmitters, trophic factors, glutamate transporters, connexins, aquaporin-4, and regulation of adult hippocampal neurogenesis. We further discuss how disruption of astrocyte-synapse interaction contributes to depression by integrating metabolic, inflammatory, and circuit-level mechanisms. Finally, we highlight single-cell and spatial approaches that are redefining diverse mechanisms underlying astrocyte-mediated synaptic plasticity and may enable precision therapeutic strategies. This framework shifts attention from isolated neuronal defects toward context-dependent astrocyte-neuron-microglia interactions that shape depressive circuitry."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43085715/",
-   "doi": "https://doi.org/10.1016/j.pnpbp.2026.112018",
-   "data": "2026-11-25T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-26T10:54:57.560938+00:00"
-  },
-  {
-   "id": "pmid-43085619",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "NAT10 Regulates CK1δ-Mediated Stargazin Phosphorylation via YY1, Disrupting GluA1-AMPA Receptor Trafficking and Inducing Depression-Like Behaviors",
-   "revista": "Neuropharmacology",
-   "autores": "Liu X, Gu X, Zheng L et al.",
-   "tipo_estudo": "",
-   "destaque": "This study identifies the NAT10-YY1-CK1δ axis as a critical molecular mechanism underlying synaptic dysfunction in depression. By linking RNA modifications, transcriptional regulation, this work provides a novel framework for understanding stress-induced synaptic deficits. Targeting NAT10 or CK1δ may offer promising therapeutic strategies for depression.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "Depression is a complex psychiatric disorder characterized by synaptic dysfunction and behavioral deficits. Although AMPA receptor (AMPAR) dysfunction and its auxiliary proteins, such as Stargazin, have been implicated in depression, the molecular mechanisms underlying these changes remain poorly understood."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "A chronic mild stress (CMS) mouse model and an HT-22 cell depression-like model were used to explore the molecular mechanisms. Behavioral tests evaluated depression-like behaviors. Immunofluorescence and Western blot assessed CK1δ, YY1, NAT10, and Stargazin expression. Co-immunoprecipitation and GST pull-down assays analyzed protein interactions. RNA-based techniques examined YY1 mRNA ac4C modification and stability. Chromatin immunoprecipitation (ChIP) and luciferase assays identified YY1 binding to the CK1δ promoter. Pharmacological inhibition and genetic knockdown explored their roles in Stargazin phosphorylation and AMPAR trafficking."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Chronic stress increased CK1δ expression and Stargazin phosphorylation, which disrupted Stargazin-GluA1 interaction and impaired AMPAR trafficking in the hippocampus. YY1 transcriptionally upregulated CK1δ expression, and NAT10-mediated ac4C modification stabilized YY1 mRNA, amplifying this regulatory pathway. Knockdown or pharmacological inhibition of CK1δ or NAT10 restored Stargazin-GluA1 interaction, reduced Stargazin phosphorylation, and alleviated depression-like behaviors. Mechanistically, CK1δ phosphorylated Stargazin at T321, disrupting its interaction with GluA1, while NAT10 enhanced YY1 stability, promoting CK1δ expression and downstream synaptic dysfunction."
-    },
-    {
-     "rotulo": "Conclusion",
-     "texto": "This study identifies the NAT10-YY1-CK1δ axis as a critical molecular mechanism underlying synaptic dysfunction in depression. By linking RNA modifications, transcriptional regulation, this work provides a novel framework for understanding stress-induced synaptic deficits. Targeting NAT10 or CK1δ may offer promising therapeutic strategies for depression."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43085619/",
-   "doi": "https://doi.org/10.1016/j.neuropharm.2026.111282",
-   "data": "2026-11-25T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-26T10:54:57.560938+00:00"
-  },
-  {
-   "id": "pmid-43085236",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Developing a Longitudinal Debriefing Curriculum to Address Secondary Trauma and Burnout in Surgical Residents",
-   "revista": "J Surg Educ",
-   "autores": "Shankar S, Weaver L, Robbins A et al.",
-   "tipo_estudo": "",
-   "destaque": "A faculty-facilitated, longitudinal debriefing curriculum is a viable and accepted intervention within a surgical residency training program. Although quantitative measurements of burnout did not reach statistical significance, consistent directional trends and qualitative feedback suggest positive value for trainees. Longitudinal debriefing represents a potential strategy to support resident well-being and warrants further evaluation in larger, multi-institutional studies.",
-   "resumo": [
-    {
-     "rotulo": "Objective",
-     "texto": "Surgeons face repeated exposure to patient morbidity and mortality, which is known as secondary traumatic stress (STS). Despite growing recognition of this occupational hazard, effective interventions within surgical training remain limited."
-    },
-    {
-     "rotulo": "Design/Participants",
-     "texto": "A monthly, one-hour structured debriefing curriculum was implemented during protected academic time for 61 general surgery residents groups led by 12 trained surgical faculty. Anonymous surveys of three validated instruments - Connor-Davidson Resilience Scale (CD-RISC-10), Jefferson Scale of Empathy (JSE), and Maslach Burnout Inventory-Human Services Survey (MBI-HSS) - and three open-ended questions were administered in winter 2024 and summer 2025. Two-sided Welch independent-samples test was used to analyze the responses with observations reported as a mean difference with 95% confidence intervals. Hedges-g standardized effect sizes and p-values are also reported. The open-ended responses were reviewed for recurrent themes by two authors."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Forty-eight survey records were submitted. Forty-three responses contained complete CD-RISC-10 data, 35 contained analyzable JSE data, and 31 contained complete MBI-HSS data; 31 responses contained all three instruments. No winter-to-summer comparison was statistically significant. Emotional exhaustion was 30.92 ± 12.29 in winter versus 27.16 ± 7.85 in summer (p = 0.358), and depersonalization was 13.58 ± 6.92 versus 10.58 ± 4.09 (p = 0.192). CD-RISC-10 scores were 28.86 ± 6.38 versus 28.66 ± 3.05 (p = 0.912), and JSE scores were 110.75 ± 14.42 versus 113.84 ± 14.11 (p = 0.551). Fifteen of 16 qualitative respondents described at least one favorable aspect of the curriculum."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "A faculty-facilitated, longitudinal debriefing curriculum is a viable and accepted intervention within a surgical residency training program. Although quantitative measurements of burnout did not reach statistical significance, consistent directional trends and qualitative feedback suggest positive value for trainees. Longitudinal debriefing represents a potential strategy to support resident well-being and warrants further evaluation in larger, multi-institutional studies."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43085236/",
-   "doi": "https://doi.org/10.1016/j.jsurg.2026.104251",
-   "data": "2026-11-25T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-26T10:54:57.560938+00:00"
-  },
-  {
-   "id": "pmid-43084598",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Secondary traumatic stress: A threat to surgeons and the patients they serve",
-   "revista": "J Trauma Acute Care Surg",
-   "autores": "Yahn C, Kang D, Allee L et al.",
-   "tipo_estudo": "",
-   "destaque": "Existing institutional programs demonstrate that these interventions can be operationalized, but their effectiveness in preventing, identifying, and treating STS requires further study. Addressing STS must be taken seriously as an institutional responsibility if we are to protect the trauma surgery workforce while supporting the quality and sustainability of patient care.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Secondary traumatic stress (STS) can present with symptoms nearly identical to post-traumatic stress disorder (PTSD). However, instead of resulting from direct exposure to trauma as the victim, STS develops after repeated indirect exposure to severe injury, death, and human suffering. This can cause significant psychological distress and ultimately contribute to PTSD-like symptoms and burnout. Evidence suggests that STS is common among trauma surgeons, although its prevalence remains poorly characterized. STS should be considered an occupational hazard of trauma surgery rather than a failure of individual determination or resilience and may have important consequences for the surgical workforce and, ultimately, patient care. We argue that institutions should consider a framework that incorporates monitoring of measurable workload and trauma-related risk factors at the individual surgeon level. These factors could prompt preventive measures such as protected recovery time and confidential screening using validated tools. When psychological injury is identified, surgeons should be afforded rapid access to mental health resources and formal peer support. Existing institutional programs demonstrate that these interventions can be operationalized, but their effectiveness in preventing, identifying, and treating STS requires further study. Addressing STS must be taken seriously as an institutional responsibility if we are to protect the trauma surgery workforce while supporting the quality and sustainability of patient care."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43084598/",
-   "doi": "https://doi.org/10.1097/TA.0000000000005239",
-   "data": "2026-11-25T00:00:00+00:00",
-   "temas": [
-    "estresse"
    ],
    "visto_em": "2026-11-26T10:54:57.560938+00:00"
   },
@@ -25605,29 +25964,6 @@
    "visto_em": "2026-11-22T10:41:53.409806+00:00"
   },
   {
-   "id": "pmid-43066151",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Postempire: On memory, legacy and deimperiality",
-   "revista": "Mem Stud",
-   "autores": "Walton JF",
-   "tipo_estudo": "Revisão",
-   "destaque": "To illustrate this methodology, the essay adduces a series of sites and examples in former Habsburg, Ottoman and Romanov/Russian contexts. In conclusion, I reflect on the modes of affect that characterize the personifications, emplacements, and materializations of postempire, and their entailments for the project of deimperiality.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "The renaissance of empire/imperialism as a category within political and scholarly discourse has been accompanied by an efflorescence of collective memories of bygone empires. In this essay, I propose a broad, supple model for postimperial studies based on the relationship between legacies and collective memories of empires. After sketching recent debates in postimperial scholarship, I offer a dialectical theory of the relationship between collective memory and historical legacy. Drawing on Achille Mbembe's seminal concept of the postcolony, I propose an analogous concept, 'postempire'. I specify the concept of postempire by incorporating the insights of Freud's theory of the uncanny in relation to postimperial sites. This discussion supports the sibling notion of deimperiality, both distinct from and related to the established concept of decoloniality. Following this, I outline a methodology for the study of postempires with a tripartite focus on postimperial persons, places and things. To illustrate this methodology, the essay adduces a series of sites and examples in former Habsburg, Ottoman and Romanov/Russian contexts. In conclusion, I reflect on the modes of affect that characterize the personifications, emplacements, and materializations of postempire, and their entailments for the project of deimperiality."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43066151/",
-   "doi": "https://doi.org/10.1177/17506980261425540",
-   "data": "2026-11-22T00:00:00+00:00",
-   "temas": [
-    "cognicao"
-   ],
-   "visto_em": "2026-11-22T10:41:53.409806+00:00"
-  },
-  {
    "id": "pmid-43068226",
    "fonte": "PubMed",
    "tipo_fonte": "artigo",
@@ -25752,94 +26088,6 @@
    "data": "2026-11-22T00:00:00+00:00",
    "temas": [
     "tirzepatida"
-   ],
-   "visto_em": "2026-11-23T11:00:11.059337+00:00"
-  },
-  {
-   "id": "pmid-43068319",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Active L2 immersion is associated with glymphatic-related MRI markers in healthy young adults: A cross-sectional multimodal study",
-   "revista": "Neuroimage Rep",
-   "autores": "Wang R, Guo Q, Zeng X et al.",
-   "tipo_estudo": "",
-   "destaque": "L2 immersion duration is associated directly and indirectly with MRI-derived glymphatic-related markers in healthy adults. These findings extend research on bilingualism and brain health to glymphatic-related physiology and motivate longitudinal tests of whether this association contributes to cognitive reserve.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "The brain's glymphatic system plays a vital role in maintaining neural health. However, little is known about whether second language (L2) immersion is associated with glymphatic function."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "50 high-proficiency L2 English speakers (mean age: 32.6 years; 78% female) underwent multimodal MRI. Three glymphatic-related markers were derived: BOLD-CSF coupling strength (fMRI), choroid plexus (ChP) ratio (structural MRI), and DTI-ALPS index (diffusion MRI). We examined their associations with L2 immersion duration and age of acquisition (AOA), and active language-use context, controlling for age, education, and sex."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Longer L2 immersion duration was associated with stronger BOLD-CSF coupling (r = -.316, q = .029; two-tailed q = .059) and smaller ChP ratios (r = -.386, q = .016). An exploratory mediation analysis indicated an indirect association with the ALPS index through ChP ratio and BOLD-CSF coupling. AOA moderated the immersion-coupling association, significant among earlier learners (B = -.134, p < .001) but not later learners. AOA did not moderate the ChP association and ALPS index. Only active L2 use within immersive environments was associated with the markers, whereas passive immersion and non-immersive active use were not."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "L2 immersion duration is associated directly and indirectly with MRI-derived glymphatic-related markers in healthy adults. These findings extend research on bilingualism and brain health to glymphatic-related physiology and motivate longitudinal tests of whether this association contributes to cognitive reserve."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43068319/",
-   "doi": "https://doi.org/10.1016/j.ynirp.2026.100435",
-   "data": "2026-11-22T00:00:00+00:00",
-   "temas": [
-    "cognicao"
-   ],
-   "visto_em": "2026-11-23T11:00:11.059337+00:00"
-  },
-  {
-   "id": "pmid-43068183",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "BDNF-mediated amelioration of sleep disruption-induced behavioral disorders by Ginkgo biloba",
-   "revista": "IBRO Neurosci Rep",
-   "autores": "Hasandoust N, Hassanpour R, Bahrami F et al.",
-   "tipo_estudo": "",
-   "destaque": "Sleep disruption impaired memory and learning but did not significantly affect anxiety. Treatment with Ginkgo biloba extract (250 mg/kg) improved memory and reduced anxiety. Hippocampal BDNF changes suggest restorative effects may be mediated by increasing BDNF levels reduced by deprivation. As an Iranian Ginkgo biloba extract was used, further research is needed to identify optimal extraction methods and phytochemical compositions for enhancing BDNF levels, thereby optimizing therapeutic potential of Ginkgo biloba -derived compounds for sleep and cognitive applications.",
-   "resumo": [
-    {
-     "rotulo": "Introduction",
-     "texto": "Sleep disruptions linked to adverse outcomes ranging from cognitive decline (e.g., in memory, learning, and sensory integration) to emotional dysregulation (e.g., stress and pathological anxiety). Although pre-sleep cognitive engagement may alleviate some of these effects, effective pharmacological interventions are needed. Ginkgo biloba, a dietary supplement, exerts broad pharmacological actions that support neural function. Here, we investigate hypothesis that Ginkgo biloba counteracts sleep deprivation's detrimental effects by promoting BDNF-dependent neuroplasticity, thereby restoring cognitive and emotional homeostasis."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "Twenty-eight male Wistar rats were randomly assigned to four groups: sleep disruption (SD) followed by Ginkgo biloba extract (250 mg/kg i.p.), sleep-disrupted group only, extract only, and control. The Ginkgo biloba collected from botanical garden of Tehran and the extract was prepared via percolation of plant material with ethanol, followed by evaporation and reconstitution. Animals were subjected to multiple-platform-induced sleep disruption (MPSD) for 2 h/day for 3 consecutive days. Behavioral assessments included the open-field test for stress/anxiety and the Barnes maze for spatial learning and memory over three days. Hippocampal BDNF levels were quantified using ELISA."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Intraperitoneal Ginkgo biloba extract improved learning in sleep-disrupted rats, reducing probe-day latency from 71 ± 11 s (deprived) to 38 ± 8 s (p < 0.001); Ginkgo biloba alone yielded 15 ± 8 s. The open-field test revealed a significant increase in both locomotor speed and total distance traveled in the sleep-disrupted rats compared with the other experimental groups (P < 0.001). Sleep disruption reduced hippocampal BDNF from 544.55 ± 23-381.19 ± 17 pm/ml (p < 0.0001). Ginkgo biloba treatment significantly prevented this reduction (557 ± 27 pm/ml; p < 0.001) and, when administered alone, increased BDNF by 20% compared to controls (653 ± 25 pm/ml)."
-    },
-    {
-     "rotulo": "Conclusion",
-     "texto": "Sleep disruption impaired memory and learning but did not significantly affect anxiety. Treatment with Ginkgo biloba extract (250 mg/kg) improved memory and reduced anxiety. Hippocampal BDNF changes suggest restorative effects may be mediated by increasing BDNF levels reduced by deprivation. As an Iranian Ginkgo biloba extract was used, further research is needed to identify optimal extraction methods and phytochemical compositions for enhancing BDNF levels, thereby optimizing therapeutic potential of Ginkgo biloba -derived compounds for sleep and cognitive applications."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43068183/",
-   "doi": "https://doi.org/10.1016/j.ibneur.2026.10.017",
-   "data": "2026-11-22T00:00:00+00:00",
-   "temas": [
-    "cognicao"
-   ],
-   "visto_em": "2026-11-23T11:00:11.059337+00:00"
-  },
-  {
-   "id": "rss-https-www-sciencedaily-com-releases-2026-11-261120075600-htm",
-   "fonte": "ScienceDaily",
-   "tipo_fonte": "noticia",
-   "titulo": "Alzheimer’s breakthrough exposes a hidden flaw in the brain’s cleanup system",
-   "revista": "",
-   "autores": "",
-   "tipo_estudo": "",
-   "destaque": "Scientists have identified a gene that helps the brain’s immune cells contain harmful plaques linked to Alzheimer’s, potentially revealing a new way to fight the disease. When the gene malfunctioned in mice, toxic buildup accelerated and cognitive abilities declined, raising hopes that restoring its function could help protect the brain.",
-   "resumo": [],
-   "link": "https://www.sciencedaily.com/releases/2026/11/261120075600.htm",
-   "doi": "",
-   "data": "2026-11-21T22:00:27-05:00",
-   "temas": [
-    "cognicao"
    ],
    "visto_em": "2026-11-23T11:00:11.059337+00:00"
   },
@@ -26061,29 +26309,6 @@
    "data": "2026-11-21T00:00:00+00:00",
    "temas": [
     "tirzepatida"
-   ],
-   "visto_em": "2026-11-22T10:41:53.409806+00:00"
-  },
-  {
-   "id": "pmid-43065160",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Genetic Counseling Awareness and Attitudes Among Urban Residents in Bengaluru, India: A Cross-Sectional Study",
-   "revista": "J Genet Couns",
-   "autores": "Murmu BK, Desai P, Jayasankar P et al.",
-   "tipo_estudo": "",
-   "destaque": "However, most people said they would be willing to use these services if they were made available. This suggests that raising awareness about where and how to access genetic counseling could quickly increase its use among the public.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "In India, genetic counseling is an emerging service whose details are not well known. The present study evaluated the level of awareness about genetics and genetic counseling in the opinions of urban citizens in Bengaluru, a large Indian metropolis. In the cross-sectional study, a structured questionnaire was distributed among 200 residents across 8 administrative zones of Bengaluru, administered in-person and digitally through Google Forms. Attitudes toward genetic counseling, demographic information, and genetic awareness were measured. The relations between demographic and awareness levels were sought with the help of chi-square and Cramer's V analyses. Although 84% of the respondents were familiar with the term genetics and 78% familiar with genetic disorders, only 42.5% of the respondents were aware of genetic counseling and only 32.5% of respondents were aware of services in Bengaluru. Awareness was significantly associated with age and gender. 82.1% of the 18-24 age group had the highest awareness. Females (51.3%) were more aware than males (30.1%). Although there was limited knowledge of the availability of genetic counselor services, 78% of those who responded said they would make use of these services if they were available. These results clearly show that there is a huge gap in the knowledge base as while the general knowledge of genetic literacy is high, the knowledge of genetic counseling services is low in urban Bengaluru and varies from one group to another. Such results imply the necessity of specific public health campaigns, campaigns aimed at raising awareness, and the introduction of genetic counseling into the primary healthcare. This study found that while most people in Bengaluru are familiar with basic genetics, very few know that genetic counseling services exist or are available in the city. However, most people said they would be willing to use these services if they were made available. This suggests that raising awareness about where and how to access genetic counseling could quickly increase its use among the public."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43065160/",
-   "doi": "https://doi.org/10.1002/jgc4.70316",
-   "data": "2026-11-21T00:00:00+00:00",
-   "temas": [
-    "cognicao"
    ],
    "visto_em": "2026-11-22T10:41:53.409806+00:00"
   },
@@ -29953,91 +30178,6 @@
    ],
    "link": "https://pubmed.ncbi.nlm.nih.gov/43014326/",
    "doi": "https://doi.org/10.1016/S0140-6736(26)01953-7",
-   "data": "2026-11-11T00:00:00+00:00",
-   "temas": [
-    "sarcopenia"
-   ],
-   "visto_em": "2026-11-12T10:55:00.400978+00:00"
-  },
-  {
-   "id": "pmid-43011196",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Prevalence and Prognostic Impact of Sarcopenic Dysphagia in Older Patients With Heart Failure",
-   "revista": "Circ Rep",
-   "autores": "Matsuo K, Yoneki K, Kobayashi K et al.",
-   "tipo_estudo": "",
-   "destaque": "Sarcopenic dysphagia affected 24.0% of patients with HF, and was associated with poorer swallowing-related measures and prognosis.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "Dysphagia is common in older patients with heart failure (HF), but evidence regarding sarcopenic dysphagia remains limited. The purpose of this retrospective study was to clarify the prevalence of sarcopenic dysphagia and its relationship with swallowing-related measures and prognosis in older patients with HF."
-    },
-    {
-     "rotulo": "Methods And Results",
-     "texto": "The study group included patients aged ≥65 years admitted with HF between June 2021 and December 2023. Patients were classified into 3 groups using the diagnostic algorithm for sarcopenic dysphagia at discharge: robust (without sarcopenia), sarcopenia (with sarcopenia only), and sarcopenic dysphagia (with sarcopenia and dysphagia). Outcomes were swallowing-related measures (maximal tongue pressure, geniohyoid muscle area, and geniohyoid muscle echogenicity) and a 1-year composite outcome (all-cause death or HF-related readmission). Of 524 screened patients, 363 were analyzed (median age 83 years [Q1-Q3: 78-90 years], 46.6% women); 61 patients were robust (16.8%), 215 had sarcopenia (59.2%), and 87 had sarcopenic dysphagia (24.0%). In the analysis of covariance, swallowing-related measures were poorer in the sarcopenic dysphagia group compared with the robust group (P<0.05). In the Cox regression analysis compared with robust, sarcopenia was not statistically significantly associated with prognosis, but sarcopenic dysphagia was associated with a higher risk (hazard ratio 2.53, 95% confidence interval 1.30-4.90, P=0.006)."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "Sarcopenic dysphagia affected 24.0% of patients with HF, and was associated with poorer swallowing-related measures and prognosis."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43011196/",
-   "doi": "https://doi.org/10.1253/circrep.CR-26-0216",
-   "data": "2026-11-11T00:00:00+00:00",
-   "temas": [
-    "sarcopenia"
-   ],
-   "visto_em": "2026-11-12T10:55:00.400978+00:00"
-  },
-  {
-   "id": "pmid-43011005",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Residual Risk Despite High Short Physical Performance Battery Scores in Older Patients With Heart Failure: A Multicenter Retrospective Cohort Study",
-   "revista": "Circ Rep",
-   "autores": "Iwasaki T, Kurata H, Hata Y et al.",
-   "tipo_estudo": "",
-   "destaque": "Even among older patients with HF and preserved physical performance (SPPB ≥10), accumulation of sarcopenia-related impairments was associated with an increased risk of adverse outcomes. Supplementing the SPPB with simple functional assessments may improve risk stratification in clinical practice.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "The prognostic value of the Short Physical Performance Battery (SPPB), which is widely used to assess physical function and prognostic risk in patients with heart failure (HF), is unclear in patients with high SPPB scores. In this study we evaluated whether sarcopenia-related factors defined by the Asian Working Group for Sarcopenia in 2019 provided additional prognostic value in this population."
-    },
-    {
-     "rotulo": "Methods And Results",
-     "texto": "This retrospective multicenter cohort study of the J-Proof HF registry included 3,044 patients aged ≥65 years with a discharge SPPB score ≥10. Impairments in handgrip strength, five-times chair stand test, and calf circumference were aggregated into a composite physical function score (range, 0-3). The primary outcome was the composite of all-cause death or rehospitalization for HF within 1 year, which occurred in 25.0% of the cohort. The composite outcome risk increased in a stepwise manner with each additional impaired domain (adjusted hazard ratio per 1-point increase, 1.245; 95% confidence interval 1.132-1.370; P<0.001). The fully adjusted model showed acceptable discrimination (Harrell's C-index=0.694). Each domain independently demonstrated a similar magnitude of association with the outcome."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "Even among older patients with HF and preserved physical performance (SPPB ≥10), accumulation of sarcopenia-related impairments was associated with an increased risk of adverse outcomes. Supplementing the SPPB with simple functional assessments may improve risk stratification in clinical practice."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43011005/",
-   "doi": "https://doi.org/10.1253/circrep.CR-26-0159",
-   "data": "2026-11-11T00:00:00+00:00",
-   "temas": [
-    "sarcopenia"
-   ],
-   "visto_em": "2026-11-12T10:55:00.400978+00:00"
-  },
-  {
-   "id": "pmid-43010172",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Oops! I Cut It Again: Modulatory Proteolysis in Metabolic Health and Disease",
-   "revista": "Obes Rev",
-   "autores": "Pánico P, Velasco M, Ortíz-Huidobro RI et al.",
-   "tipo_estudo": "Revisão",
-   "destaque": "Proteolytic systems regulate processes essential for maintaining metabolic homeostasis, including insulin secretion, insulin sensitivity and glucose uptake, adipose tissue physiology, muscle mass, and lipid metabolism in the liver. Concordantly, dysregulation of these systems contributes to the development of metabolic diseases, such as metabolic syndrome, insulin resistance, obesity, sarcopenia, and metabolic dysfunction-associated steatotic liver disease, acting both as causal and aggravating factors.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Proteolysis is an irreversible posttranslational modification that modulates protein stability, localization, interactions, and function. There are four intracellular proteolytic systems (calpains, caspases, ubiquitin-proteasome system, and lysosomes) and several extracellular proteases (metalloproteases and serine proteases). In this work, we review the diverse effects of proteolysis on the physiology of tissues vital for metabolic homeostasis as well as the contribution of proteolytic systems to the development of metabolic diseases. Proteolytic systems regulate processes essential for maintaining metabolic homeostasis, including insulin secretion, insulin sensitivity and glucose uptake, adipose tissue physiology, muscle mass, and lipid metabolism in the liver. Concordantly, dysregulation of these systems contributes to the development of metabolic diseases, such as metabolic syndrome, insulin resistance, obesity, sarcopenia, and metabolic dysfunction-associated steatotic liver disease, acting both as causal and aggravating factors."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43010172/",
-   "doi": "https://doi.org/10.1111/obr.70262",
    "data": "2026-11-11T00:00:00+00:00",
    "temas": [
     "sarcopenia"
