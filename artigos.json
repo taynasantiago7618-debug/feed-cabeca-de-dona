@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-20T15:35:53.765133+00:00",
+ "atualizado_em": "2026-12-21T19:42:19.331614+00:00",
  "titulo": "Feed Científico Cabeça de Dona",
  "subtitulo": "Ciência nova, todo dia, sobre o que move a sua saúde",
  "temas": [
@@ -30,6 +30,908 @@
   }
  ],
  "artigos": [
+  {
+   "id": "pmid-43215721",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "The Bipold Study: A Multimodal Longitudinal Cohort to Predict Dementia Risk in Bipolar Disorder",
+   "revista": "Alzheimers Dement",
+   "autores": "Direk N, Ay U, Demiralp T et al.",
+   "tipo_estudo": "",
+   "destaque": "BipOld represents one of the first deeply phenotyped, longitudinal cohorts specifically designed to study dementia risk in bipolar disorder. By integrating neurobiology, cognition, sleep, frailty, and digital physiology, this platform aims to redefine how neurodegeneration in bipolar disorder is detected, stratified, and ultimately prevented.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Bipolar disorder (BD) is increasingly acknowledged as a significant risk factor for expedited cognitive decline and dementia in later life; however, the biological and clinical mechanisms underlying this risk are inadequately defined. The majority of current studies focus on singular markers, brief cognitive assessments, or cross‐sectional methodologies. There is an urgent need for longitudinal, extensively phenotyped cohorts that amalgamate neurocognitive, neuroimaging, biological, and functional aging markers to elucidate early dementia trajectories in bipolar disorder. The BipOld Study was established to address this gap by developing a multimodal platform to monitor neurodegenerative vulnerability in adults with bipolar disorder aged 40 years or above."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "BipOld is an ongoing longitudinal cohort enrolling remitted adults with bipolar disorder (≥40 years) and age‐matched healthy controls. Participants undergo comprehensive clinical, cognitive, biological, and functional assessments. Neurocognitive evaluation covers processing speed, attention, learning and memory, executive functions, and social cognition. Structural and diffusion MRI (DTI) are used to quantify gray matter volumes and white matter microstructural integrity. Simoa technology will be used to measure blood biomarkers related to neurodegeneration, such as amyloid‐β, total tau, phosphorylated tau, neurofilament light chain (NfL), and glial fibrillary acidic protein (GFAP). Physical and functional aging are assessed using gait analysis, handgrip strength, calf circumference, and the chair‐stand test to quantify sarcopenia and frailty. Sleep and circadian rhythms are evaluated using actigraphy and the Pittsburgh Sleep Quality Index. Autonomic and cardiovascular risk is assessed using heart rate variability (HRV) and anthropometric measures. Olfactory function is measured using Sniffin’ Sticks as an early neurodegeneration marker. Multimodal machine‐learning approaches will be applied to identify high‐risk phenotypes for accelerated cognitive and functional decline."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "The BipOld platform enables integrated analysis of cognitive, neuroimaging, biomarker, and physical aging domains. Planned analyses will model dementia risk trajectories by linking neurodegenerative biomarkers, white‐matter integrity, cognitive decline, sleep disruption, autonomic dysfunction, and sarcopenia."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "BipOld represents one of the first deeply phenotyped, longitudinal cohorts specifically designed to study dementia risk in bipolar disorder. By integrating neurobiology, cognition, sleep, frailty, and digital physiology, this platform aims to redefine how neurodegeneration in bipolar disorder is detected, stratified, and ultimately prevented."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43215721/",
+   "doi": "https://doi.org/10.1002/alz71970_005667",
+   "data": "2026-12-21T19:42:19.331614+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
+  },
+  {
+   "id": "pmid-43215411",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Reproductive Status and its Association with Cognitive Decline and Dementia in Latin American Women",
+   "revista": "Alzheimers Dement",
+   "autores": "Marin N, Binetti S, Cañas J et al.",
+   "tipo_estudo": "",
+   "destaque": "Reproductive status is emerging as a relevant yet under‐recognized determinant of cognitive aging in Latin American women. Interpreted through a reproductive brain aging framework, these findings underscore the need for life‐course, culturally contextualized research integrating hormonal and metabolic mechanisms of neurodegeneration. Given that current evidence remains fragmented and predominantly cross‐sectional, longitudinal cohorts in Latin America are essential to improve risk prediction, reduce health inequalities, and promote cognitive well‐being for women across the lifespan.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Women account for nearly two thirds of dementia cases worldwide and often show faster disease progression than men. In Alzheimer’s disease (AD), female sex is one of the strongest risk factors after age. Emerging evidence suggests that the menopausal transition, characterized by declining estrogen, represents a critical window of neurobiological vulnerability. Across the life course, reproductive and hormonal exposures, including pregnancy, hormonal contraceptives, and menopausal hormone therapy (MHT), may cumulatively influence susceptibility to neurodegeneration and cognitive decline. However, reproductive status remains insufficiently studied in relation to cognitive aging, particularly in Latin America, where dementia risk models have largely been developed in non‐representative populations with limited inclusion of Latin American women."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "We conducted a systematic review following PRISMA guidelines to synthesize evidence on associations between reproductive history, menopause characteristics (timing and type), MHT use, and postmenopausal factors with cognitive outcomes in Latin American women living in Latin America or the United States. Sixteen studies conducted across 12 countries were included, covering data collected between 2003 and 2025."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Across studies, shorter reproductive lifespan and earlier menopause were consistently associated with lower cognitive performance and increased risk of cognitive decline. Severe menopausal symptoms, including vasomotor symptoms, sleep disturbances, and mood changes were positively associated with cognitive decline. Surgical menopause showed stronger associations with adverse cognitive outcomes compared to natural menopause. Postmenopausal conditions such as sarcopenia and obesity, as well as longer time since menopause, were consistently linked to poorer cognitive outcomes. In contrast, MHT use was associated with a lower prevalence of mild cognitive impairment and better cognitive performance, independent of sociodemographic and vascular covariates."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "Reproductive status is emerging as a relevant yet under‐recognized determinant of cognitive aging in Latin American women. Interpreted through a reproductive brain aging framework, these findings underscore the need for life‐course, culturally contextualized research integrating hormonal and metabolic mechanisms of neurodegeneration. Given that current evidence remains fragmented and predominantly cross‐sectional, longitudinal cohorts in Latin America are essential to improve risk prediction, reduce health inequalities, and promote cognitive well‐being for women across the lifespan."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43215411/",
+   "doi": "https://doi.org/10.1002/alz71970_009181",
+   "data": "2026-12-21T19:42:19.331614+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
+  },
+  {
+   "id": "pmid-43213097",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Hemopexin And Bia Frailty Phenotypes Enable Machine Learning Screening For Alzheimer’s Disease",
+   "revista": "Alzheimers Dement",
+   "autores": "Zeng D, Tan J, Chen Q et al.",
+   "tipo_estudo": "",
+   "destaque": "An ML model combining circulating hemopexin with bioimpedance‐derived frailty phenotypes enabled sensitive AD screening in a clinic‐based Japanese cohort. This minimally invasive and relatively low‐cost approach may support scalable risk stratification in memory‐clinic workflows. External validation and longitudinal studies are needed to confirm generalizability and prognostic value. Reference 1. Zeng D, Mizutani K, Qi X, Asada‐Utsugi M, Wu B, Kawasaki T, Akiguchi I, Kinoshita A. The association of hemopexin, muscle quality, and sarcopenia in Japanese older adults with cognitive impairment: a cross‐sectional study. BMC Geriatr. 2025 May 13;25(1):332. doi: 10.1186/s12877–025–05977–8",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "The muscle‐brain axis suggests that muscle quality and muscle‐derived factors influence cognitive health. Hemopexin (HPX), a heme‐scavenging protein, is associated with cognition1) and sarcopenia‐related phenotypes, but its joint screening value with objective frailty measures for Alzheimer’s disease (AD) remains unclear. We developed and internally evaluated a machine‐learning (ML) model integrating HPX and bioimpedance‐derived frailty phenotypes to screen for AD."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "After ethics approval (Kyoto University Medical Ethics Committee, R3258) and written informed consent, we analyzed 580 Japanese memory‐clinic participants at the Kyoto Dementia Comprehensive Center (2018–2022) with cognitive complaints/impairment, serum samples, MMSE, and body composition assessed by multi‐frequency bioimpedance (TANITA MC‐780A‐N). Candidate predictors included serum HPX; grip strength, phase angle, skeletal muscle index, muscle mass, BMI, walking speed, and sarcopenia status; plus demographics (age, sex, height, education). We used a stratified hold‐out split (training n = 517; test n = 63; 31 AD and 32 non‐AD), defining AD as the positive class. Multiple algorithms were trained in an AutoML pipeline; a stacked ensemble (LightGBM_BAG_L2) was selected. Performance was assessed using AUROC, average precision (AP), sensitivity, precision, and F1 score. Feature contributions were examined using permutation importance."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Permutation importance ranked grip strength (0.130), HPX (0.092), and phase angle (0.092) among the leading contributors to AD classification. On the held‐out test set, the ensemble achieved AUROC 0.69 and AP 0.62. At the default threshold, sensitivity was 0.77, precision 0.67, and F1 score 0.72. The ensemble performed comparably to or better than individual learners, including XGBoost and a neural network (both AUROC 0.62)."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "An ML model combining circulating hemopexin with bioimpedance‐derived frailty phenotypes enabled sensitive AD screening in a clinic‐based Japanese cohort. This minimally invasive and relatively low‐cost approach may support scalable risk stratification in memory‐clinic workflows. External validation and longitudinal studies are needed to confirm generalizability and prognostic value. Reference 1. Zeng D, Mizutani K, Qi X, Asada‐Utsugi M, Wu B, Kawasaki T, Akiguchi I, Kinoshita A. The association of hemopexin, muscle quality, and sarcopenia in Japanese older adults with cognitive impairment: a cross‐sectional study. BMC Geriatr. 2025 May 13;25(1):332. doi: 10.1186/s12877–025–05977–8"
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43213097/",
+   "doi": "https://doi.org/10.1002/alz71969_002526",
+   "data": "2026-12-21T19:42:19.331614+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
+  },
+  {
+   "id": "pmid-43211093",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Adherence to the Mind Diet and Sarcopenia in Brazilian Older Adults with Cognitive Impairment: A Cross‐sectional Study",
+   "revista": "Alzheimers Dement",
+   "autores": "Saldanha MF, Martins LBRF, de Sousa Silva LV et al.",
+   "tipo_estudo": "",
+   "destaque": "Adherence to the MIND diet was low to moderate, particularly for berries, whole grains, and fish, reflecting Brazilian dietary habits. Although consumption of beans, fruits, and other vegetables was high. This suggests that the lack of association with sarcopenia and cognitive profiles reflects population characteristics rather than degree of decline",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "The MIND dietary pattern has been associated with the prevention of cognitive impairment in older adults due to its high content of neuroprotective compounds. It has also been linked to muscle health, as the preservation of skeletal muscle strength and physical function is associated with cognitive outcomes. However, evidence regarding its effects in Brazilian older with cognitive impairment remains scarce. This study aimed to evaluate adherence to the MIND diet and its association with sarcopenia parameters in older people with cognitive impairment."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "This cross‐sectional study included participants of COG‐AGING cohort diagnosed with mild cognitive impairment (MCI) or dementia (ADD). A Food Frequency Questionnaire was used to calculate MIND diet scores. Sarcopenia parameters included handgrip strength (HGS), sit‐to‐stand test, muscle mass assessed by bioelectrical impedance analysis and calf circumference. Physical performance was evaluated by gait speed (GS) and the Timed Up and Go (TUG) test. Data were analyzed using chi‐square test and ANOVA."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "A total of 104 participants were included (mean age 77.6 ± 7.1 years; 69.2% women), of whom 60.6% had MCI and 39.4% ADD. Low adherence to the MIND diet was observed in 49.0% of participants, moderate in 28.8%, and high in 22.1%, with no differences between cognitive profiles (p = 0.145). The most frequently consumed foods were beans (84.6%), fruits (81.7%), and other vegetables (78.8%), while dark green leafy vegetables (3.8%), whole grains (3.8%), and fish (11.5%) were least consumed. Olive oil was not the primary cooking oil for 93.3% of participants. Median TUG was 12.4 s, GS was 0.88s ± 0.26 m/s, sit‐to‐stand was 14.8s ± 4.54, and HGS was 26.1 kgf. Most participants had normal appendicular muscle mass (79.4%) and adequate calf circumference (66.3%). No associations were observed between MIND diet adherence and sarcopenia parameters"
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "Adherence to the MIND diet was low to moderate, particularly for berries, whole grains, and fish, reflecting Brazilian dietary habits. Although consumption of beans, fruits, and other vegetables was high. This suggests that the lack of association with sarcopenia and cognitive profiles reflects population characteristics rather than degree of decline"
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43211093/",
+   "doi": "https://doi.org/10.1002/alz71968_009708",
+   "data": "2026-12-21T19:42:19.331614+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
+  },
+  {
+   "id": "pmid-43212918",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Incident Dementia By Diabetes Drug Class In Older Adults With Type 2 Diabetes",
+   "revista": "Alzheimers Dement",
+   "autores": "Aubrac G, Raquib R, Le M et al.",
+   "tipo_estudo": "",
+   "destaque": "We found no strong evidence of a benefit of GLP‐1 agonists for primary prevention of dementia in older T2D patients with overweight or obesity compared to SGLT‐2 inhibitors, DPP‐4 inhibitors, or sulfonylureas. Results were consistent between intention‐to‐treat and per‐protocol approaches.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "There is growing interest in the potential benefit of GLP‐1 agonists for dementia prevention given their effects on dementia risk factors, including diabetes, obesity, and cardiovascular risk. Observational studies suggest protective effects in type 2 diabetes (T2D) patients, though the EVOKE trials found no benefit of oral semaglutide in those with existing cognitive symptoms. The potential effect of GLP‐1 agonists versus other diabetes treatments for primary dementia prevention remains unclear."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "Using Komodo Health data, we conducted an active comparator, new‐user study among T2D patients over 65 with overweight or obesity who initiated a second‐line diabetes treatment between October 2016 and August 2025. We compared GLP‐1 agonists (semaglutide, tirzepatide, liraglutide, dulaglutide) versus SGLT‐2 inhibitors, DPP‐4 inhibitors, and sulfonylureas for incident all‐cause dementia over 2 years. We used both an intention‐to‐treat (ITT) and per‐protocol (PP) approach, where patients were censored at discontinuation or switch (90 days grace period). For confounding, we used stabilized inverse probability of treatment weights (IPTW) trimmed at the 1st and 99th percentiles, based on socio‐demographic variables, comorbidities, healthcare utilization, medications, and BMI. In the PP analysis, we additionally used inverse probability of censoring weights to adjust for informative censoring."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "We identified 20,092 GLP‐1 agonists, 19,575 SGLT‐2 inhibitor, 5,948 DPP‐4 inhibitor, and 10,567 sulfonylurea new users. Mean age across groups was 72.4 years. SGLT‐2 inhibitor users had higher baseline cardiovascular burden than GLP‐1 agonist users, but balance was achieved after applying IPTW. In the ITT analysis, the IPTW‐weighted hazard ratio of all‐cause dementia for GLP‐1 agonists was 1.04 (95% CI, 0.87–1.24) compared to SGLT‐2, 0.86 (95% CI, 0.67–1.10) compared to DPP‐4, and 0.89 (95% CI, 0.72–1.10) compared to sulfonylureas. In the PP analysis, the IPTW‐ and IPCW‐weighted hazard ratio for GLP‐1 agonists was 1.06 (95% CI, 0.80–1.42) compared to SGLT‐2, 0.73 (95% CI, 0.46–1.14) compared to DPP‐4, and 0.72 (95% CI, 0.50–1.02) compared to sulfonylureas."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "We found no strong evidence of a benefit of GLP‐1 agonists for primary prevention of dementia in older T2D patients with overweight or obesity compared to SGLT‐2 inhibitors, DPP‐4 inhibitors, or sulfonylureas. Results were consistent between intention‐to‐treat and per‐protocol approaches."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43212918/",
+   "doi": "https://doi.org/10.1002/alz71969_005480",
+   "data": "2026-12-21T19:42:19.331614+00:00",
+   "temas": [
+    "tirzepatida"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
+  },
+  {
+   "id": "pmid-43215889",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Multilevel Risk and Resilience Factors Shape Brain Health Trajectories in Black Men (All of Us)",
+   "revista": "Alzheimers Dement",
+   "autores": "Bolden CT, Henry M, Devine S et al.",
+   "tipo_estudo": "",
+   "destaque": "This multilevel framework clarifies potential diagnostic misclassification pathways and identifies modifiable risk and resilience levers to support earlier, culturally responsive cognitive assessment and strengths‐based interventions to reduce ADRD disparities in Black men.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Black men are underrepresented in Alzheimer’s disease‐related dementia (ADRD) research and experience disproportionate cardiometabolic burden, chronic stress/trauma, and sleep disruption, all of which may accelerate brain aging. Early ADRD can present with neurobehavioral and mood changes that may be labeled as primary psychiatric disorders, delaying dementia‐focused evaluation and care. We leveraged the All of Us Research Program to characterize diagnostic pathways that may reflect ADRD misclassification and to quantify how cumulative multilevel risk and resilience processes shape brain health outcomes in Black men."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "We included Black men aged ≥40 years with longitudinal data from electronic health records (EHR), participant surveys, geocoded neighborhood indicators, and available genomic data, requiring ≥3 years of follow‐up for diagnostic‐pathway analyses and ≥5 years for exposure/trajectory and resilience analyses. We constructed time‐stamped diagnostic histories for neuropsychiatric diagnoses and cognitive outcomes. ADRD‐related misclassification patterns were operationalized using rule‐based definitions informed by diagnosis timing, evidence of cognitive evaluation, and assessed health system interactions. Descriptive and sequence analyses summarized common diagnostic trajectories; competing‐risk and multi‐state models estimated transitions from psychiatric labels to MCI/ADRD and time from first cognitive/neurobehavioral complaint to ADRD diagnosis."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Among Black men aged ≥40 years with longitudinal follow‐up (diagnostic‐pathway cohort: N = [116]; exposure/resilience cohort: N = [36]), sequence analyses identified recurring trajectories in which neuropsychiatric diagnoses preceded subsequent MCI/ADRD coding ([11]% with ≥1 neuropsychiatric diagnosis prior to first MCI/ADRD code). Higher cumulative cardiometabolic‐stress/trauma‐sleep burden showed a graded association with worse Brain Health Composite outcomes (highest vs lowest burden: adjusted RR/HR [ 1.3], 95% CI [0.4 ]‐[ 0.1]), with evidence of joint/synergistic effects across domains (interaction p = [0.04]). Finally, initial clustering of multilevel indicators suggested distinct resilience profile as stronger behavioral‐health and health‐system engagement appeared to buffer the association between cumulative risk burden and Brain Health Composite despite commensurate adversity levels across risk levels."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "This multilevel framework clarifies potential diagnostic misclassification pathways and identifies modifiable risk and resilience levers to support earlier, culturally responsive cognitive assessment and strengths‐based interventions to reduce ADRD disparities in Black men."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43215889/",
+   "doi": "https://doi.org/10.1002/alz71970_006214",
+   "data": "2026-12-21T19:42:19.331614+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
+  },
+  {
+   "id": "pmid-43215708",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Impact of the Occupational Physical Activity on Female Caregivers of the Brazilian Older Adults",
+   "revista": "Alzheimers Dement",
+   "autores": "Souza MA, Zanesco A, de Oliveira CAM",
+   "tipo_estudo": "",
+   "destaque": "Our findings show that the mental health and the quality of life were affected by the occupational activities of women paid caregivers. Furthermore, we observed that the cortisol serum concentration increased along with the years of labor in this population. Preventive actions are necessary for the caregiver’s health, since the Brazilian population is rapidly ageing. Financial Support: São Paulo Research Foundation: Process numbers 24/10142–1; 25/12635–8.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Brazil is aging at an alarming pace, which may put pressure on healthcare systems. Therefore, it is important to study the caregiver’s health and their quality of life, for the success of public policies aiming the workforce and older people. The aim of the study is to evaluate the association of Occupational Physical Activity (OPA) with mental health and life quality in paid female caregivers. We also assessed the serum cortisol concentration to reinforce the descriptive variables."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "This study was approved by the Ethical Committee of UNIFESP (CAAE: 78055124.3.0000.5505). Forty‐one women paid caregivers of older adults were evaluated. Four validated surveys were applied: physical activity by Baecke’s Questionnaire for adults; World Health Organization Quality of Life Questionnaire (WHOQOL‐Breef); Depression, Anxiety and Stress Questionnaire (DASS‐21); Caregiver Burden Inventory (CBI). Blood samples were collected for serum cortisol measurement. The data were analyzed by Pearson’s correlation, and the prevalence was calculated. Significant correlations were presented (p < 0.05)."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "The mean age of the participants was 38.9±10.5 years old, and schooling status 12.1±2 years. Approximately 61% of participants had caregiver training for older adults. As expected, the physical job workload was negatively correlated with the psychological domain of WHOQOL‐Breef (r = −0.34, p < 0.05). Furthermore, OPA was positively correlated with anxiety (r = 0.31, p < 0.05) and stress (r = 0.39, p < 0.05). Regarding personal burden and total score of caregiver burden, we found a positive relationship between OPA and these indicators (r = 0.33, r = 0.39, p < 0.05), respectively, in the studied population. Moreover, OPA was positively correlated with the physical burden domain (r = 0.38, p < 0.05) of CBI. Interestingly, we found a positive association between the years of job experience and serum cortisol (r = 0.59, p < 0.05) in the paid caregivers whose time of professional activity varied from 5.1 to 8.8 years."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "Our findings show that the mental health and the quality of life were affected by the occupational activities of women paid caregivers. Furthermore, we observed that the cortisol serum concentration increased along with the years of labor in this population. Preventive actions are necessary for the caregiver’s health, since the Brazilian population is rapidly ageing. Financial Support: São Paulo Research Foundation: Process numbers 24/10142–1; 25/12635–8."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43215708/",
+   "doi": "https://doi.org/10.1002/alz71970_005226",
+   "data": "2026-12-21T19:42:19.331614+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
+  },
+  {
+   "id": "pmid-43215689",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Socioeconomic Stress, Hypertension and Dementia Risk",
+   "revista": "Alzheimers Dement",
+   "autores": "Cadar D",
+   "tipo_estudo": "",
+   "destaque": "These findings identify chronic stress exposure, indexed by socioeconomic disadvantage, and hypertension as central contributors to cognitive impairment and dementia risk many years before diagnosis, highlighting important inequalities in dementia vulnerability. Detailed, harmonised cognitive assessment enables identification of vulnerable cognitive phenotypes linked to stress and vascular pathways, supporting early risk stratification and prevention strategies that prioritise both vascular and psychosocial health.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Chronic psychosocial stress and hypertension are key, potentially modifiable risk factors for dementia, yet their contributions to cognitive impairment prior to clinical diagnosis remain insufficiently characterised. In later life, long‐term socioeconomic disadvantage, particularly lower household wealth, represents a robust marker of cumulative stress exposure across the life course. Population studies often rely on brief cognitive screens, limiting insight into early cognitive vulnerability associated with stress and vascular risk."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "We analysed data from the Harmonised Cognitive Assessment Protocol (HCAP), a sub‐study of the English Longitudinal Study of Ageing (ELSA), administered to adults aged ≥65 years. HCAP includes an extensive neuropsychological battery, informant reports and functional assessments. A validated diagnostic algorithm classified participants as having no cognitive impairment, cognitive impairment or dementia. Longitudinal analyses examined associations between chronic stress exposure (operationalised using lower household wealth) and hypertension measured approximately 10 years earlier with later cognitive impairment and dementia, adjusting for demographic factors. Other psychosocial and health factors were examined as secondary correlates."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "In ELSA‐HCAP, 43% of participants were classified with cognitive impairment and 13% with dementia. Individuals in the lowest wealth quintile, reflecting higher chronic socioeconomic stress exposure, were overrepresented among those with cognitive impairment (16.8%) and dementia (20.7%), compared with those with no cognitive impairment (10.3%). Hypertension prevalence was substantially higher among participants later classified with cognitive impairment (60.8%) and dementia (66.2%) than among cognitively unimpaired participants (46.1%). Longitudinally, elevated blood pressure was associated with increased dementia risk (RRR = 1.25, 95% CI, 0.90–1.72). Secondary analyses showed increased risks associated with depressive symptoms (cognitive impairment: RRR = 1.68, 95% CI, 1.30–2.19; dementia: RRR = 1.93, 95% CI, 1.23–3.02) and loneliness (cognitive impairment: RRR = 1.38, 95% CI, 1.12–1.71; dementia: RRR = 2.01, 95% CI, 1.40–2.87)."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "These findings identify chronic stress exposure, indexed by socioeconomic disadvantage, and hypertension as central contributors to cognitive impairment and dementia risk many years before diagnosis, highlighting important inequalities in dementia vulnerability. Detailed, harmonised cognitive assessment enables identification of vulnerable cognitive phenotypes linked to stress and vascular pathways, supporting early risk stratification and prevention strategies that prioritise both vascular and psychosocial health."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43215689/",
+   "doi": "https://doi.org/10.1002/alz71970_005438",
+   "data": "2026-12-21T19:42:19.331614+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
+  },
+  {
+   "id": "pmid-43215677",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Characterization of Barriers and Facilitators to Recruiting Veterans to Participate in Alzheimer’s Disease Biomarker Research",
+   "revista": "Alzheimers Dement",
+   "autores": "Richards R, Balaji A, Shipp C et al.",
+   "tipo_estudo": "",
+   "destaque": "Veterans have distinct facilitators and barriers to AD research participation. Future studies to develop Veteran‐centered recruitment strategies should consider differences in motivators, knowledge levels, and hesitancy for specific research procedures.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Military Veterans face a heightened risk for Alzheimer's disease and related dementia (ADRD) due to uniquely increased exposure various factors such as to traumatic brain injuries (TBI), post‐traumatic stress disorder (PTSD), and chemical agents such as Agent Orange and neurotoxins. In addition, medical morbidities such as obesity, cardiovascular health issues, sleep disturbances, depression, anxiety, chronic stress, and alcohol use disorder in this group are associated with elevated ADRD risk. Increasing veteran participation in ADRD biomarker research is critical understanding underlying ADRD pathophysiology in this at higher risk group and developing precision‐targed therapeutics. This study examined Veteran‐specific factors affecting interest in ADRD biomarker research participation."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "In this study, 505 community‐dwelling older adults (age ≥55) who had never participated in AD research, including 179 Veterans, completed a survey about their perceptions of AD biomarker research. We then examined the association between Veteran status and responses to the survey questions about willingness to participate in an ADRD biomarker study and individual procedures, motivators for research participation, interest in incentives to research participation, barriers to research participation, participation in healthy brain lifestyles, and preferred outreach approaches using logistic regression models."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Most Veterans expressed interest in doing biomarker research (74.0%). They were more likely than non‐Veterans to be very concerned about their memory and thinking (31.8% vs 20.6%, p = 0.041) and view research participation as an activity that everyone should do (64.8% vs 52.9%, p = 0.045). However, they were less likely to participate in activities to keep their brain healthy, such as engaging in a brain healthy lifestyle (e.g., diet, exercise) (68.7% vs 79.4%, p = 0.009), limiting alcohol use and limiting or avoiding smoking (66.5% vs 74.9%, p = 0.046), and engaging in stress reduction activities (45.3% vs 51.2%, p = 0.006) more likely to perceive PET scans as unsafe (27.1% vs 14.0%, p = 0.027)."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "Veterans have distinct facilitators and barriers to AD research participation. Future studies to develop Veteran‐centered recruitment strategies should consider differences in motivators, knowledge levels, and hesitancy for specific research procedures."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43215677/",
+   "doi": "https://doi.org/10.1002/alz71970_003979",
+   "data": "2026-12-21T19:42:19.331614+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
+  },
+  {
+   "id": "pmid-43215622",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Prospective Associations of Salivary Cortisol with Cognitive Decline and Alzheimer’s Disease in Older Adults",
+   "revista": "Alzheimers Dement",
+   "autores": "Ng TKS, Beck T, Sudhini Y et al.",
+   "tipo_estudo": "",
+   "destaque": "Higher cumulative physiological stress was associated with faster cognitive decline but not short‐term AD risk. Racial differences in baseline cortisol suggest differential physiological embedding of stress consistent with structural inequities rather than intrinsic biological vulnerability. Salivary cortisol profiling may inform early, equity‐focused prevention strategies targeting stress‐related cognitive aging.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Dysregulation of hypothalamic‐pituitary‐adrenal (HPA) axis has been implicated in cognitive aging, yet few large population‐based studies have comprehensively characterized physiologically active, unbound cortisol using salivary measures. Moreover, whether cortisol distributions and their prospective associations with cognitive outcomes differ by race remains poorly understood."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "We conducted a prospective cohort study among community‐dwelling older adults in the Chicago Health and Aging Project, with up to 11 years of follow‐up. Participants provided three salivary cortisol samples across a single day (waking, afternoon, bedtime) and completed repeated cognitive assessments. Five cortisol indices captured variability (coefficient of variation [CV]), cumulative exposure (mean cortisol; area under the curve with respect to ground [AUCg]), and dynamic regulation (diurnal slope; area under the curve with respect to increase [AUCi]). Global cognition was derived from standardized neuropsychological tests; incident AD was adjudicated using NINCDS‐ADRDA criteria in a subsample (n = 825). Mixed‐effects models estimated cognitive decline, and Cox proportional hazards models assessed AD risk, adjusting for demographic, health, and behavioral covariates. Sensitivity analyses excluded participants with baseline cognition at or below the 10th percentile."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Among 3,895 participants (mean age 76.7 ± 6.8 years; 64% women; 64% Black), all cortisol indices were cross‐sectionally associated with cognitive performance. Longitudinally, medium‐high cortisol variability was associated with slower cognitive decline (Q3 β = 0.02, 95% CI, 0.001–0.04; Q4 β = 0.03, 95% CI, 0.01–0.04), whereas the highest cumulative cortisol exposure predicted faster decline (mean cortisol Q5 β = −0.02, 95% CI, −0.04 to −0.004; AUCg Q5 β = −0.02, 95% CI, −0.03 to 0.0). Dynamic indices were only cross‐sectionally associated with cognition, and associations with incident AD were null. Black participants exhibited lower cumulative cortisol exposure but flatter diurnal slopes and lower intra‐day variability, indicating a blunted diurnal rhythm; associations with cognitive decline were similar across races."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "Higher cumulative physiological stress was associated with faster cognitive decline but not short‐term AD risk. Racial differences in baseline cortisol suggest differential physiological embedding of stress consistent with structural inequities rather than intrinsic biological vulnerability. Salivary cortisol profiling may inform early, equity‐focused prevention strategies targeting stress‐related cognitive aging."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43215622/",
+   "doi": "https://doi.org/10.1002/alz71970_009680",
+   "data": "2026-12-21T19:42:19.331614+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
+  },
+  {
+   "id": "pmid-43215590",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Longitudinal Associations Between Allostatic Load, Neighborhood Stressors, and Cognitive Function in Midlife and Older Black Americans",
+   "revista": "Alzheimers Dement",
+   "autores": "Thierry A, Gasik R",
+   "tipo_estudo": "",
+   "destaque": "Findings demonstrate how AL and neighborhood stressors are related to cognitive function among Black Americans, providing additional context to understand drivers of AD racial disparities. Within‐group studies are needed to elucidate sources of heterogeneity among Black women and men to explain variation in the relationship between AL, neighborhood factors, and cognition and inform interventions to support healthy cognitive aging.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Black Americans have double the risk of developing Alzheimer’s disease (AD) than their white counterparts, but biopsychosocial risks contributing to this disparity are less understood. While emerging research suggests that chronic stress, including neighborhood‐based stressors, and related physiological dysregulation [i.e., allostatic load (AL)] may be associated with worse cognitive function, there is a dearth of longitudinal studies on Black adults."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "Data from Black adults over age 50 (n = 4,005) in the 2006–2016 Health and Retirement Study was analyzed in total‐sample and gender‐stratified multi‐level linear regression analyses testing associations of AL, neighborhood disorder, and neighborhood discohesion with cognitive function, separating effects for between and within individuals across time. AL was measured as number of cardiovascular, metabolic, and immune biomarkers with values in the highest‐risk quartile (range:0–8). Disorder and discohesion capture neighborhood safety/cleanliness and social connectedness/trust, respectively (range:0–4, higher values indicating more negative perceptions). Cognitive function was measured using modified Telephone Interview for Cognitive Status scores (range:0–27, higher scores indicating worse global cognitive function)."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Between effects showed a negative association between AL and cognitive function for the full sample and Black women (b:‐0.31, SE:0.06, p < 0.001) but not Black men. However, the association was no longer statistically significant after including SES and other covariates. High neighborhood disorder and discohesion were statistically significantly associated with decreasing cognitive function in the full sample and for both Black women and men as indicated by between effects in fully adjusted models. Further, among Black women, within‐person effects for discohesion indicated a negative association with cognitive function (b:‐0.13, SE: 0.07, p < 0.05)."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "Findings demonstrate how AL and neighborhood stressors are related to cognitive function among Black Americans, providing additional context to understand drivers of AD racial disparities. Within‐group studies are needed to elucidate sources of heterogeneity among Black women and men to explain variation in the relationship between AL, neighborhood factors, and cognition and inform interventions to support healthy cognitive aging."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43215590/",
+   "doi": "https://doi.org/10.1002/alz71970_007269",
+   "data": "2026-12-21T19:42:19.331614+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
+  },
+  {
+   "id": "pmid-43215589",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Caregiving for People Living with Dementia Is Associated with Higher Pain Intensity and Lower Cognitive Performance Over 12 Months",
+   "revista": "Alzheimers Dement",
+   "autores": "McClure C, Mattek N, Kaye J et al.",
+   "tipo_estudo": "",
+   "destaque": "Dementia caregivers exhibited significantly higher pain intensity and lower cognitive performance compared with non‐caregivers over a 12‐month period. These findings identify caregivers as a potentially vulnerable population for adverse cognitive outcomes and suggest that pain may represent an important, yet understudied, factor contributing to caregiver cognitive health. Further research is needed to clarify the mechanisms linking caregiving, pain, and cognition and to determine whether targeted pain interventions may mitigate cognitive risk in this population.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Over 11 million individuals in the United States provide care for people living with dementia (PLWD), a role associated with substantial physical and psychological demands. Approximately half of dementia caregivers report chronic pain, with a significant proportion experiencing pain severe enough to interfere with daily functioning. The cumulative physical strain and chronic stress associated with caregiving may exacerbate pain and adversely affect caregiver health. Importantly, emerging evidence suggests that dementia caregivers are themselves at increased risk for cognitive decline and the development of dementia; however, the mechanisms underlying this elevated risk remain poorly understood. Despite growing recognition of caregiver vulnerability, few studies have directly compared pain and cognitive performance between dementia caregivers and non‐caregivers over time."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "Twenty‐one caregivers and seventy‐four non‐caregivers were enrolled in the study. Pain intensity and pain interference were collected on visual analog scales weekly and Montreal Cognitive Assessment (MoCA) scores were collected at baseline and at twelve months."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Caregivers and non‐caregivers did not differ by sex or educational attainment. Significant between‐group differences were observed for age, pain intensity, and cognitive performance. Caregivers were significantly younger than non‐caregivers (mean age 71.3 vs 77.3 years) and demonstrated significantly lower MoCA scores (21.2 vs 25.2; p < 0.0001). After adjustment for age, caregivers reported significantly higher pain intensity compared with non‐caregivers (odds ratio = 1.42, 95% CI, = 1.00–2.01; p = 0.048)."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "Dementia caregivers exhibited significantly higher pain intensity and lower cognitive performance compared with non‐caregivers over a 12‐month period. These findings identify caregivers as a potentially vulnerable population for adverse cognitive outcomes and suggest that pain may represent an important, yet understudied, factor contributing to caregiver cognitive health. Further research is needed to clarify the mechanisms linking caregiving, pain, and cognition and to determine whether targeted pain interventions may mitigate cognitive risk in this population."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43215589/",
+   "doi": "https://doi.org/10.1002/alz71970_010235",
+   "data": "2026-12-21T19:42:19.331614+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
+  },
+  {
+   "id": "pmid-43215578",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Stress‐sensitive Neuroendocrine Pathways Link Environmental Toxicants to Subjective Cognitive Decline in Aging",
+   "revista": "Alzheimers Dement",
+   "autores": "Fu Y, Lehmler HJ, Talarico JS",
+   "tipo_estudo": "",
+   "destaque": "Elevated environmental toxicant exposure, as reflected by non‐dioxin‐like PCBs, is linked to HPA‐axis dysregulation and increased subjective memory complaints in cognitively unimpaired older adults, preceding measurable objective deficits. These findings support stress‐sensitive neuroendocrine pathways as potential early mechanisms through which environmental exposures influence cognitive vulnerability. This work informs the design of longitudinal studies investigating environmental exposures and neuroendocrine mechanisms in cognitive aging and dementia prevention, addressing current priorities in modifiable risk factors.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Despite growing recognition that environmental exposures contribute to cognitive vulnerability in aging, the neurobiological mechanisms linking persistent environmental toxicants to early cognitive changes remain unclear. Environmental toxicants, such as non‐dioxin‐like polychlorinated biphenyls (PCBs), are endocrine‐disrupting chemicals that interfere with steroid hormone signaling, including the hypothalamic‐pituitary‐adrenal (HPA) axis. How this disruption contributes to early cognitive vulnerability remains poorly understood. This study tested the hypothesis that exposure to environmental toxicants, specifically non‐dioxin‐like PCBs, is associated with dysregulated HPA‐axis function, as measured by the cortisol awakening response increase (CARi), and with early cognitive vulnerability, as reflected in subjective cognitive decline (SCD)."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "We conducted a cross‐sectional study of 126 cognitively unimpaired, community‐dwelling adults aged ≥50 years (mean 65.9 ± 8.0; 83.6% female). Serum non‐dioxin‐like PCB concentrations were quantified using mass spectrometry. Salivary cortisol was collected at awakening and 30 minutes post‐awakening over two consecutive days to derive CARi. SCD was assessed with the Memory Assessment Clinics Questionnaire (MAC‐Q), and objective cognition was evaluated across global cognition, attention, memory, and executive function. Linear regression models adjusted for age, sex, and education were used to test the association between PCB, CARi and SCD."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Higher non‐dioxin‐like PCB concentrations were associated with blunted CARi (B = −0.229, p = 0.010) and greater SCD (β = 0.224, p = 0.028). Exploratory interaction analyses suggested that individuals with lower CARi exhibited heightened susceptibility to PCB‐related SCD, consistent with a moderating role of HPA‐axis dysregulation. No significant associations were observed between PCB exposure and objective cognitive performance across measured domains (all p > 0.05)."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "Elevated environmental toxicant exposure, as reflected by non‐dioxin‐like PCBs, is linked to HPA‐axis dysregulation and increased subjective memory complaints in cognitively unimpaired older adults, preceding measurable objective deficits. These findings support stress‐sensitive neuroendocrine pathways as potential early mechanisms through which environmental exposures influence cognitive vulnerability. This work informs the design of longitudinal studies investigating environmental exposures and neuroendocrine mechanisms in cognitive aging and dementia prevention, addressing current priorities in modifiable risk factors."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43215578/",
+   "doi": "https://doi.org/10.1002/alz71970_006148",
+   "data": "2026-12-21T19:42:19.331614+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
+  },
+  {
+   "id": "pmid-43215516",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Sex‐specificities in the Association Between Social Engagement and Cognition in Unimpaired Older Individuals",
+   "revista": "Alzheimers Dement",
+   "autores": "Farago D, Pinabiau C, Boulin M et al.",
+   "tipo_estudo": "",
+   "destaque": "Greater social engagement is associated with higher social support in both sexes. However, while it relates to lower stress and better cognition in men, it may have adverse effects in women, including higher perceived stress, reduced hippocampal volume, and poorer episodic memory. Thus, large social network may be beneficial for men but potentially harmful for women, possibly due to increased stress. These findings highlight the importance of considering sex‐specific effects when promoting different types of social engagement for healthy aging.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Social engagement may support resilience in older adults and has been linked to better cognition. However, whether effects are stronger in men or women remains unclear. This study investigates the psychological and neural substrates of social engagement in men and women, and how sex could modulate its association with cognition in older adults."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "We included 104 cognitively unimpaired older adults (age 73.8±3.6y, 60 females) from the Age‐Well trial. The Social Network Index was used to estimate the number of people in each participant’s network and the number of high‐contact roles. Perceived social support and perceived stress were measured using questionnaires, cortisol levels were obtained from blood samples and hippocampal volume from MRI. Neuropsychological assessment allowed calculation of composite scores for global cognition, attention, episodic memory and executive function. Linear regressions examined associations between social engagement and social support, stress and hippocampal volume, in males and females separately. Interactions between sex and social engagement on cognition were then assessed."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Network size was associated with lower cortisol in males (p < 0.03) and greater social support in females (p < 0.03; Figure 1). More high‐contact roles was associated with greater social support (ps<0.05) in both sexes, lower cortisol (p < 0.005) in males, but greater perceived stress (p < .03) and lower hippocampal volume (p < 0.05) in females. Network size interacted with sex on every cognitive outcome ‐ a larger social network was associated with better cognition in males compared to females (ps<0.03; Figure 2). Post‐hoc analyses revealed that a larger network was associated with higher attention (p < 0.01) and executive function (p < 0.02) in males but with lower episodic memory in females (p < 0.02). No interactions with high‐contact roles were found."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "Greater social engagement is associated with higher social support in both sexes. However, while it relates to lower stress and better cognition in men, it may have adverse effects in women, including higher perceived stress, reduced hippocampal volume, and poorer episodic memory. Thus, large social network may be beneficial for men but potentially harmful for women, possibly due to increased stress. These findings highlight the importance of considering sex‐specific effects when promoting different types of social engagement for healthy aging."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43215516/",
+   "doi": "https://doi.org/10.1002/alz71970_008613",
+   "data": "2026-12-21T19:42:19.331614+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
+  },
+  {
+   "id": "pmid-43215434",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Association of Extrinsic Factors (Technical, Social, and Economic Environments) and Intrinsic Factors Cognitive Function in Older Adults",
+   "revista": "Alzheimers Dement",
+   "autores": "Kyaw KT",
+   "tipo_estudo": "",
+   "destaque": "These findings inform the development of public health solutions that provide public health programs for them to age in place at home, thereby achieving healthy aging. Having a favorable extrinsic factor would allow individuals to engage in social and physical activities to have a better intrinsic factor, cognitive function.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Healthy aging, one of the public health priorities, can be achieved by recognizing differences in extrinsic factors (physical, technical, social, and economic environments) as health disparities. The brain's frontal and temporal lobes (amygdala and hippocampus) regulate emotions, memory, learning, and stress. Perceived stress from disadvantaged socioeconomic conditions impaired emotion through cortisol in the amygdala, subsequently impairing cognitive function. To achieve a quality of aging, A balance of the intrinsic capacity of cognitive function and the extrinsic capacity of older adults is required at an optimal level for healthy aging. This study investigates the association between extrinsic factors (the abstracts of physical, technical, social, and economic environments) and intrinsic factor, cognitive function of older adults."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "This study, a cross‐sectional and a Prospective study, with 19,558,802 participants (weighted) from the National Health and Aging Trends Study (NHATS), older adults > 65 years in the United States (2020 to 2023). Construct of total environmental scores, construct of physical environments from abstract of baseline physical (building, home, house, bath, toilet); construct of technical environment from abstract of technical use of computer, email, internet use); construct of social environment from abstract of social networks, and construct of economic environment from abstract of economic status (credit card debt and net financial support gain), as a predictor. Outcome: composite cognitive function (orientation, immediate and delayed word recall, clock drawing) at 3‐year follow‐up. Covariates: baseline age, gender, race, marital status, smoking status, medical conditions, wellbeing, and physical capacity. Statistical analysis: Cronbach's alpha, factor analysis, and proportional hazard models (survey)."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Construct total environment scores explain reliability of 70%, improved cognitive function: AUC: 51. Higher total environmental scores are associated with improved cognitive function (OR: 1.06% [95% CI, 1.02, 1.09]), (HR:1.003 [95%CI:0,99,1,01]) adjusted for baseline cognitive function, age, gender, race, marital status, and subjective wellbeing models."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "These findings inform the development of public health solutions that provide public health programs for them to age in place at home, thereby achieving healthy aging. Having a favorable extrinsic factor would allow individuals to engage in social and physical activities to have a better intrinsic factor, cognitive function."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43215434/",
+   "doi": "https://doi.org/10.1002/alz71970_000245",
+   "data": "2026-12-21T19:42:19.331614+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
+  },
+  {
+   "id": "pmid-43215419",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Allostatic Load and Physical and Cognitive Function in Foreign‐born Hispanic/Latino Adults: A Longitudinal Community Study",
+   "revista": "Alzheimers Dement",
+   "autores": "Diminich ED, Ramos M, Real KD et al.",
+   "tipo_estudo": "",
+   "destaque": "This longitudinal community‐based study provides novel evidence of a significant dose‐response relationship between AL and cognitive functioning in middle‐aged, foreign‐born Hispanic/Latino adults. Findings support AL as a mechanistic pathway linking chronic stress to cognitive aging in younger‐aged immigrant populations. The inconsistent physical functioning associations may suggest domain‐specific AL effects or confounding by sex and age, warranting further investigation. Results identify cumulative physiological stress as a modifiable target for cognitive health interventions in underserved communities.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Hispanic/Latino adults experience disproportionate rates of cognitive decline and dementia, yet mechanisms underlying these disparities remain poorly understood. Allostatic load (AL), reflecting cumulative physiological dysregulation from chronic stress, may explain accelerated physical and cognitive aging. However, evidence linking AL to both physical and cognitive functioning, specifically in middle‐aged, foreign‐born Hispanic/Latino populations, is limited."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "200 community‐dwelling, foreign‐born Hispanic/Latino adults (mean age 51.5±12.3 years; 53% female; education 10.1±4.6 years; years in US 17.6±12.1) residing on Eastern Long Island, New York were assessed over 3 waves. AL was calculated using 13 biomarkers across cardiovascular, metabolic, and inflammatory systems (range: 0–9; mean = 3.1±1.8), categorized as low (0), moderate (1–2), or high (≥3). Physical functioning included hand grip strength, 4‐meter walk speed, and pegboard dexterity. Cognitive functioning was assessed with the NIH Toolbox Cognition Battery. Linear regression models examined AL associations with outcomes, adjusting for sex and education. Dose‐response patterns were evaluated using ANOVA."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Dose‐response patterns emerged for cognitive functioning: participants with high AL demonstrated significantly worse global cognition (mean z‐score= −0.17) compared to moderate (0.25) and low (0.09) AL groups (ANOVA F = 9.37, p < 0.001), representing a 0.42 SD difference. Higher AL showed trending associations with worse cognitive function (β = −0.046, p = 0.056, n = 196), strongest for working memory (β = −0.072, p = 0.067). Physical functioning showed inconsistent patterns (n = 132–146): hand grip strength was unexpectedly higher in the high AL group (68.5 kg vs. 60.2 kg moderate, 58.6 kg low), likely reflecting sex differences, while pegboard dexterity showed trends toward worse performance with higher AL (β = 11.3sec, p = 0.117)."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "This longitudinal community‐based study provides novel evidence of a significant dose‐response relationship between AL and cognitive functioning in middle‐aged, foreign‐born Hispanic/Latino adults. Findings support AL as a mechanistic pathway linking chronic stress to cognitive aging in younger‐aged immigrant populations. The inconsistent physical functioning associations may suggest domain‐specific AL effects or confounding by sex and age, warranting further investigation. Results identify cumulative physiological stress as a modifiable target for cognitive health interventions in underserved communities."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43215419/",
+   "doi": "https://doi.org/10.1002/alz71970_011039",
+   "data": "2026-12-21T19:42:19.331614+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
+  },
+  {
+   "id": "pmid-43215406",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Economic Insecurity in Mid‐life Predicts Later‐life Cardiometabolic Diseases and Cognitive Decline",
+   "revista": "Alzheimers Dement",
+   "autores": "Folorunsho S, Esiaka D",
+   "tipo_estudo": "",
+   "destaque": "These findings identify chronic stress as a key mechanism linking midlife economic disadvantage to accelerated biological and cognitive aging. The results add to our understanding of midlife as a critical period for interventions targeting economic stressors and mitigating long‐term health disparities. Targeting both economic and psychosocial factors may promote healthier aging trajectories and reduce the burden of age‐related disease and cognitive decline.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Economic insecurity during midlife is an underexamined determinant of biological and cognitive aging. Guided by life course and stress process frameworks, this study investigates whether economic insecurity in midlife predicts cardiometabolic and cognitive outcomes in later life and whether chronic stress mediates these relationships."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "Longitudinal data from the Health and Retirement Study were analyzed for approximately 5,200 adults who reported economic conditions in midlife (ages 45–64), completed at least one measure of chronic stress via the Psychosocial Leave‐Behind Questionnaire, and were followed into later life (ages 65+), resulting in approximately 31,000 person‐wave observations. Economic insecurity was measured using objective indicators of household wealth, including low relative wealth and zero or negative net assets. Chronic stress was defined as the number of ongoing problems rated as “very upsetting.” Outcomes included hypertension, heart disease, stroke, a cardiometabolic burden index (0–3), and a global cognitive score. Mixed‐effects growth models and longitudinal mediation models were employed to assess associations and mediating effects."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Midlife economic insecurity was strongly associated with higher chronic stress (β ≈ 0.58 SD, p < .001). Economic insecurity predicted increased odds of hypertension (OR ≈ 1.85), heart disease (OR ≈ 1.71), and stroke (OR ≈ 1.60), as well as lower cognitive performance (β ≈ −1.12 points, p < .001). Disparities in both cardiometabolic and cognitive outcomes widened with age. Chronic stress independently predicted all outcomes and mediated 35–45% of the association between economic insecurity and cardiometabolic disease and approximately 37% of the association with cognitive decline"
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "These findings identify chronic stress as a key mechanism linking midlife economic disadvantage to accelerated biological and cognitive aging. The results add to our understanding of midlife as a critical period for interventions targeting economic stressors and mitigating long‐term health disparities. Targeting both economic and psychosocial factors may promote healthier aging trajectories and reduce the burden of age‐related disease and cognitive decline."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43215406/",
+   "doi": "https://doi.org/10.1002/alz71970_009182",
+   "data": "2026-12-21T19:42:19.331614+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
+  },
+  {
+   "id": "rss-https-www-sciencedaily-com-releases-2026-12-261215075926-htm",
+   "fonte": "ScienceDaily",
+   "tipo_fonte": "noticia",
+   "titulo": "Losing muscle as you age could signal a 42% higher risk of dementia",
+   "revista": "",
+   "autores": "",
+   "tipo_estudo": "",
+   "destaque": "Researchers have linked age-related muscle loss to a 42% higher risk of dementia, uncovering a potentially important warning sign of declining brain health. The findings also reveal a surprising shift in how body weight relates to dementia risk as we age.",
+   "resumo": [],
+   "link": "https://www.sciencedaily.com/releases/2026/12/261215075926.htm",
+   "doi": "",
+   "data": "2026-12-21T07:23:15-05:00",
+   "temas": [
+    "cognicao",
+    "sarcopenia"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
+  },
+  {
+   "id": "pmid-43218966",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Dual GIP/GLP-1 receptor agonists for weight loss: a friend or a foe?",
+   "revista": "Endocr Regul",
+   "autores": "Brenu EW, O'Sullivan AJ, Brzozowska MM",
+   "tipo_estudo": "",
+   "destaque": "This case highlights the need for increased awareness among clinicians and patients regarding the potential for serious metabolic complications associated with tirzepatide even in individuals without diabetes. Early recognition and timely intervention are essential to prevent morbidity.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Objective. Tirzepatide, a dual glucose-dependent insulinotropic polypeptide (GIP) and glucagon-like peptide-1 (GLP-1) receptor agonist, is increasingly prescribed for glycemic control and weight management. Although generally well tolerated, complication rates are sparingly described and some reported adverse events have been serious. Case Presentation. We present an uncommon case of drug-induced ketoacidosis occurring during the second week of tirzepatide therapy (2.5 mg once weekly) in a woman without diabetes mellitus, but with a complex medical background. The patient in her 40s presented with a 48-hour history of nausea, persistent vomiting, minimal caloric intake, and abdominal discomfort. Laboratory investigations confirmed high-anion-gap metabolic ketoacidosis without marked hyperglycemia. Following prompt management with intravenous fluids and supportive care, her drug-induced ketoacidosis has resolved. Conclusion. This case highlights the need for increased awareness among clinicians and patients regarding the potential for serious metabolic complications associated with tirzepatide even in individuals without diabetes. Early recognition and timely intervention are essential to prevent morbidity."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43218966/",
+   "doi": "https://doi.org/10.2478/enr-2026-0027",
+   "data": "2026-12-21T00:00:00+00:00",
+   "temas": [
+    "tirzepatida"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
+  },
+  {
+   "id": "pmid-43219565",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Association of Tirzepatide Use with Lower Risk of Primary Open-Angle Glaucoma in Type 2 Diabetes: A Propensity Score-Matched Real-World Cohort Study",
+   "revista": "Clin Ophthalmol",
+   "autores": "Paredes Iii AA, Cheng AMS, Banoub RG et al.",
+   "tipo_estudo": "",
+   "destaque": "In this large real-world analysis, tirzepatide use was associated with significantly lower hazard of POAG compared with both GLP-1RAs and metformin among patients with T2DM, whereas no significant differences were observed for OHT. These findings suggest that selection of antidiabetic therapy may influence glaucoma risk and warrant confirmation in prospective studies.",
+   "resumo": [
+    {
+     "rotulo": "Purpose",
+     "texto": "To evaluate the association between tirzepatide use and the risk of ocular hypertension (OHT) and primary open-angle glaucoma (POAG) in patients with type 2 diabetes mellitus (T2DM) compared with glucagon-like peptide-1 receptor agonists (GLP-1RAs) and metformin."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "We performed a retrospective cohort study using the TriNetX global collaborative research network. Adults aged ≥40 years with T2DM, documented ophthalmologic evaluation, and no prior diagnosis of glaucoma were identified. Three exposure cohorts were defined based on prescription of tirzepatide (a dual glucose-dependent insulinotropic polypeptide [GIP]/GLP-1RAs), GLP-1RAs, or metformin. To enhance treatment persistence, inclusion required two prescriptions at least six months apart, with the index date defined as the date of the second qualifying prescription. Propensity score matching was performed to balance demographic characteristics, comorbidities, medication use, hemoglobin A1c (HbA1c), and body mass index (BMI). The primary outcomes were incident OHT and POAG during follow up of up to 3 years after the index date. Hazard ratios (HRRs) with 95% confidence intervals (CIs) were calculated."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "After matching, 22,291 patients with T2DM remained in each cohort for the tirzepatide vs GLP-1RA comparison. In the matched cohorts, POAG occurred in 32 tirzepatide users and 84 GLP-1RA users, whereas OHT occurred in 74 and 122 patients, respectively. Tirzepatide use was associated with significantly lower hazard of POAG (3-year HRR, 0.528; 95% CI, 0.349-0.798; P =0.0021) compared with GLP-1Ras, whereas no significant difference was observed for OHT (HR, 1.057; 95% CI, 0.785-1.424; P = 0.7156). A modest residual imbalance in baseline HbA1c remained after matching (7.1 ± 1.7 vs 7.3 ± 1.8; SMD = 0.1322), which may have contributed to the observed associations. Similarly, tirzepatide was associated with a lower hazard of POAG compared with metformin, with no significant difference in OHT. GLP-1RA use was also associated with reduced hazards of OHT and POAG relative to metformin, although the magnitude of effect was smaller."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "In this large real-world analysis, tirzepatide use was associated with significantly lower hazard of POAG compared with both GLP-1RAs and metformin among patients with T2DM, whereas no significant differences were observed for OHT. These findings suggest that selection of antidiabetic therapy may influence glaucoma risk and warrant confirmation in prospective studies."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43219565/",
+   "doi": "https://doi.org/10.2147/OPTH.S638004",
+   "data": "2026-12-21T00:00:00+00:00",
+   "temas": [
+    "tirzepatida"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
+  },
+  {
+   "id": "pmid-43219637",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Effects of heated yoga on salivary cortisol in adults with major depressive disorder: A secondary analysis of a randomized controlled trial",
+   "revista": "Compr Psychoneuroendocrinol",
+   "autores": "Copeland DI, Petrie S, Nagaswami M et al.",
+   "tipo_estudo": "",
+   "destaque": "The study did not detect statistically significant between-group differences in salivary cortisol change. Estimates were imprecise, and this study could not determine whether heated yoga alters salivary cortisol. Larger trials with awakening-anchored cortisol sampling, using multiple samples per day repeated across days, are warranted.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Yoga has been proposed to modulate hypothalamic-pituitary-adrenal axis activity, yet evidence from randomized controlled trials examining cortisol outcomes remains limited, particularly for heated yoga. We report a secondary analysis of cortisol outcomes from a randomized controlled trial of heated yoga in adults with major depressive disorder."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "Eighty participants with moderate-to-severe depression were randomized to 8 weeks of immediate heated yoga ( n = 40 ) or to a waitlist control ( n = 40 ); the waitlist group then completed 8 weeks of yoga. Salivary cortisol was collected in the morning (close to 8:00) and in the evening (just before bed) at baseline, midpoint (Week 5), and endpoint (Week 8). The primary outcome for the present secondary analysis was log-transformed morning cortisol, and the primary contrast was the between-group difference in baseline-to-Week-8 change, estimated as the Time × Group interaction in a linear mixed-effects model. Evening cortisol and the mean of the two samples were secondary outcomes, and a within-subjects comparison of the waitlist group's control and yoga periods was exploratory. Of the 80 randomized participants, 60 contributed at least one cortisol sample (the modified intention-to-treat cohort) and 27 had both baseline and Week-8 samples."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "The Time × Group interaction was not statistically significant for log morning cortisol ( b = - 0.455 , 95% CI: - 1.22 , 0.31 ; p = 0.246 ), log evening cortisol ( b = 0.227 , 95% CI: - 0.69 , 1.14 ; p = 0.626 ), or log mean cortisol ( b = - 0.272 , 95% CI: - 0.94 , 0.39 ; p = 0.423 ). The exploratory within-subjects comparison was likewise non-significant. Inclusion Bayes factors ( BF 10 = 0.33-0.48) represented limited (approximately 2- to 3-fold) evidence favoring models without a Time × Group interaction. Missing data, largely attributable to a box of samples lost in transit (most containing baseline specimens), limited precision."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "The study did not detect statistically significant between-group differences in salivary cortisol change. Estimates were imprecise, and this study could not determine whether heated yoga alters salivary cortisol. Larger trials with awakening-anchored cortisol sampling, using multiple samples per day repeated across days, are warranted."
+    },
+    {
+     "rotulo": "Clinical Trial Registration",
+     "texto": "ClinicalTrials.gov NCT02607514 (registered November 2015)."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43219637/",
+   "doi": "https://doi.org/10.1016/j.cpnec.2026.100400",
+   "data": "2026-12-21T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
+  },
+  {
+   "id": "pmid-43219700",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Rationale and Design of the Contribution of Chronic Stress and Resilience on Aging in Young and Early Middle-Aged Black Women Study",
+   "revista": "AJPM Focus",
+   "autores": "Spikes TA, Pelkmans J, Villarreal EG et al.",
+   "tipo_estudo": "",
+   "destaque": "This study integrates clinical, epigenetic, vascular, and qualitative data to characterize how chronic psychosocial stress and resilience relate to biological aging and vascular function, a marker of cardiovascular disease risk during early midlife. The findings will inform strategies to reduce cardiovascular disease disparities among Black women.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Cardiovascular disease is the leading cause of death among women in the U.S., with Black women being disproportionately affected by hypertension. These disparities are not fully explained by traditional risk factors but are attributed to chronic social and environmental stressors. Chronic psychosocial stress may accelerate biological and vascular aging, increasing cardiovascular disease susceptibility. Although psychological resilience may mitigate the adverse effects of chronic stress, its protective effects may vary across social and environmental contexts. The Contribution of Chronic Stress and Resilience on Aging in Young and Early Midlife Black Women Study is a sequential mixed-methods study examining whether accelerated biological aging represents a pathway linking chronic stress to subclinical vascular dysfunction. Eighty-five Black women aged 30-44 years from metropolitan Atlanta completed psychosocial assessments and underwent clinical biomarker evaluation, DNA methylation-based epigenetic aging analyses, inflammatory biomarker assessment, and subclinical vascular function measures. After quantitative data collection, semistructured qualitative interviews were conducted to explore perceptions of stress, resilience, and health. This study integrates clinical, epigenetic, vascular, and qualitative data to characterize how chronic psychosocial stress and resilience relate to biological aging and vascular function, a marker of cardiovascular disease risk during early midlife. The findings will inform strategies to reduce cardiovascular disease disparities among Black women."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43219700/",
+   "doi": "https://doi.org/10.1016/j.focus.2026.100548",
+   "data": "2026-12-21T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
+  },
+  {
+   "id": "pmid-43219741",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Depletion of glucocorticoid receptors in prefrontal cortex pyramidal neurons mitigates stress-induced synaptic and behavioral deficits",
+   "revista": "Neurobiol Stress",
+   "autores": "Dadosky DT, Asrat H, Vollmer LL et al.",
+   "tipo_estudo": "",
+   "destaque": "Brain slice electrophysiology revealed that CUS decreased serotonin-evoked spontaneous excitatory post-synaptic currents (sEPSCs) in PFC pyramidal neurons and this effect was also ameliorated in GRΔ3 mice. These data indicate that diminishing GR signaling in PFC pyramidal neurons is sufficient to prevent the structural, neurophysiological, and behavioral consequences of CUS.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Stress-induced neuroendocrine responses initiate physiological and behavioral adaptations through glucocorticoid receptor (GR) signaling. Prior work shows that GR signaling leads to structural remodeling of pyramidal neurons in the prefrontal cortex (PFC), and subsequent behavioral deficits in mice exposed to chronic unpredictable stress (CUS). Despite these results, the cell type-specific role of GR signaling in CUS has not been studied. To assess the contributions of neuronal GR to these effects, AAV5-CamK2a-Cre-mCherry was injected in the medial PFC of mice with floxed exon 3 of the Nr3c1 gene (GRΔ3) or genotype controls. Separate cohorts also received an injection of AAV5-hSyn-EGFP for visualization of dendritic segments. Following recovery, mice were exposed to 14 days of CUS or handled intermittently as controls. Immunohistology confirmed that AAV-mediated recombination reduced GR levels in PFC neurons of GRΔ3 mice compared to wild-type mice. We found that GR depletion in the PFC did not impact CUS-induced decrements in body weight gain or increased plasma levels of corticosterone. Further analyses showed that wild-type mice exposed to CUS had reduced apical spine density in the PFC, and this corresponded with impaired discrimination in the temporal object recognition task. These neurobiological and behavioral deficits were mitigated in GRΔ3 mice. Brain slice electrophysiology revealed that CUS decreased serotonin-evoked spontaneous excitatory post-synaptic currents (sEPSCs) in PFC pyramidal neurons and this effect was also ameliorated in GRΔ3 mice. These data indicate that diminishing GR signaling in PFC pyramidal neurons is sufficient to prevent the structural, neurophysiological, and behavioral consequences of CUS."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43219741/",
+   "doi": "https://doi.org/10.1016/j.ynstr.2026.100865",
+   "data": "2026-12-21T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
+  },
+  {
+   "id": "pmid-43219792",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Balancing the Burden of Caring: A Mixed Methods Study of Emotional Labor as Communicative Regulation and Related Job Outcomes Among Healthcare Providers",
+   "revista": "Health Commun",
+   "autores": "Rhodes ST, Carr K",
+   "tipo_estudo": "",
+   "destaque": "Qualitative findings showed that providers used deep acting to transform emotions they could not appropriately express, relied on surface acting when those emotions could not be changed, and experienced genuine emotion as a source of meaning and reward. Integrated findings conceptualize emotional labor as a relational communication process with implications for provider well-being.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Healthcare providers communicate care through information and displays of empathy, reassurance, restraint, and connection. Yet health communication research has not explained how surface acting, deep acting, and genuine emotion function together as communicative regulation or why they correspond with different job outcomes. Using a convergent qual + quant mixed methods design, we integrated survey data from 240 healthcare providers with interviews from 10 survey participants. Surface acting and deep acting were positively associated with burnout and turnover intention, whereas genuine emotion was positively associated with job satisfaction. The benefits of job satisfaction weakened as surface acting increased. Qualitative findings showed that providers used deep acting to transform emotions they could not appropriately express, relied on surface acting when those emotions could not be changed, and experienced genuine emotion as a source of meaning and reward. Integrated findings conceptualize emotional labor as a relational communication process with implications for provider well-being."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43219792/",
+   "doi": "https://doi.org/10.1080/10410236.2026.2782003",
+   "data": "2026-12-21T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
+  },
+  {
+   "id": "pmid-43219207",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Association Between Empathy Subdomains and Burnout Indicators Among Caregivers of Older Adults",
+   "revista": "J Gerontol Soc Work",
+   "autores": "Maximiano-Barreto MA, de Lima Osório F",
+   "tipo_estudo": "",
+   "destaque": "Empathic concern was not significantly associated with burnout indicators. The results show that the empathy subdomains have distinct associations with burnout indicators.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "This study aimed to analyze the associations of empathy subdomains affective and cognitive with burnout indicators among caregivers of older adults. This cross-sectional study included 347 caregivers of older adults. Caregivers completed a questionnaire assessing caregiver and caregiving characteristics and the following measures: the Interpersonal Reactivity Index (IRI: empathy dimensions) and the Burnout Assessment Tool (BAT-12: burnout indicators). The findings showed that perspective taking was negatively associated with burnout indicators, whereas personal distress was positively associated with them. Empathic concern was not significantly associated with burnout indicators. The results show that the empathy subdomains have distinct associations with burnout indicators."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43219207/",
+   "doi": "https://doi.org/10.1080/01634372.2026.2780799",
+   "data": "2026-12-21T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
+  },
+  {
+   "id": "pmid-43219067",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Crochet, gender and care: a mixed-methods feasibility study of a Complementary Arts activity for informal caregivers in paediatric oncology (Colombia)",
+   "revista": "Arts Health",
+   "autores": "Gómez-Durán DC, Quevedo-Otero MF, Pineres-Villarreal MP et al.",
+   "tipo_estudo": "",
+   "destaque": "A single crochet session appears acutely safe in this paediatric chemotherapy setting and was associated with meaningful experiences of relief, agency, and temporal reframing, warranting evaluation in a larger confirmatory trial. The total absence of male participants, while precluding broad generalisation, offers a vivid illustrative case of the structural feminisation of informal care in this setting, with implications worth testing in future gender-sensitive programme design.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Informal caregivers of children with cancer in Colombia face significant psychosocial burdens and limited institutional support. This study addresses three gaps: the lack of feasibility evidence for structured crochet in Colombian oncology; the mechanisms of attentional distraction in chemotherapy settings; and the structural feminization of informal care."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "A convergent parallel mixed-methods feasibility-pilot was conducted at an oncological social support foundation affiliated with a private high-complexity clinic in Bucaramanga, Colombia. A guided crochet session was administered to 32 informal caregivers during their child's active chemotherapy. Quantitative outcomes were change in state anxiety (STAI-State, pre-post) and chronic stress context (PSS-10). Qualitative data were collected via semi-structured interviews with a convenience subsample of 17 caregivers and analysed using RTA."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "The STAI-State showed no statistically significant acute change (p = .564). In exploratory sensitivity analyses, baseline chronic stress and trait anxiety were negatively correlated with change in state anxiety; these descriptive associations are hypothesis-generating and require confirmatory replication. Reflexive thematic analysis of the complete interview corpus yielded five themes, most notably sense of achievement and economic agency, and gendered care and craft as resistance, with additional boundary conditions and negative/ambivalent cases developed in greater depth than previously reported."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "A single crochet session appears acutely safe in this paediatric chemotherapy setting and was associated with meaningful experiences of relief, agency, and temporal reframing, warranting evaluation in a larger confirmatory trial. The total absence of male participants, while precluding broad generalisation, offers a vivid illustrative case of the structural feminisation of informal care in this setting, with implications worth testing in future gender-sensitive programme design."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43219067/",
+   "doi": "https://doi.org/10.1080/17533015.2026.2780167",
+   "data": "2026-12-21T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
+  },
+  {
+   "id": "pmid-43219257",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Avenanthramide-C Ameliorates Propofol-Elicited Neuronal Cuproptosis and Cognitive Impairment Through Modulation of the PLIN4/Nrf2 Pathway",
+   "revista": "Drug Dev Res",
+   "autores": "Ma Z, Tian J, Chen Y et al.",
+   "tipo_estudo": "",
+   "destaque": "Avenanthramide-C modulates propofol-elicited cuproptosis in HT22 cells by suppressing PLIN4 to activate the Nrf2 pathway. Our research implicated that Avenanthramide-C represses PLIN4 expression, consequently initiating Nrf2 pathway activation, substantially reducing neuronal cuproptosis and propofol-induced cognitive impairment.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Cuproptosis is implicated in cognitive dysfunction of various etiologies. Our previous study demonstrated that Avenanthramide-C alleviates propofol-induced cognitive impairment; however, whether Avenanthramide-C mitigates propofol-induced cognitive impairment via modulating neuronal cuproptosis remains unknown. Propofol-induced cognitive impairment models were established by treating HT22 cells and aged C57BL/6 mice with propofol. Gene/protein expression profiles were evaluated using qRT-PCR, immunoblotting, and immunohistochemical assays. Cellular proliferation was examined via CCK-8 assay and EdU staining. Levels of LDH, GSH, and copper ions were quantified with kits. Mitochondrial ultrastructure was visualized by transmission electron microscopy. Hippocampal tissue injury was assessed through HE staining. Cognitive function in mice was evaluated using the Morris water maze test. Propofol induces cuproptosis in HT22 cells, which was relieved by Avenanthramide-C treatment. Meanwhile, Avenanthramide-C also attenuates propofol-elicited hippocampal neuronal cuproptosis and cognitive impairment in mice. Mechanically, Avenanthramide-C activates Nrf2 pathway via inhibition of PLIN4. Avenanthramide-C modulates propofol-elicited cuproptosis in HT22 cells by suppressing PLIN4 to activate the Nrf2 pathway. Our research implicated that Avenanthramide-C represses PLIN4 expression, consequently initiating Nrf2 pathway activation, substantially reducing neuronal cuproptosis and propofol-induced cognitive impairment."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43219257/",
+   "doi": "https://doi.org/10.1002/ddr.70425",
+   "data": "2026-12-21T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
+  },
+  {
+   "id": "pmid-43219677",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Impact of exercise intensity on hippocampal MOTS-c levels and cognition in a D-galactose-induced aging-like model",
+   "revista": "Aging Brain",
+   "autores": "Alizade S, Faramarzi M",
+   "tipo_estudo": "",
+   "destaque": "In the probe trial, SIT fully restored time in target quadrant to control levels. Our findings show that high-intensity exercise (SIT and HIIT) increases hippocampal MOTS-c levels and reverses cognitive impairment, suggesting MOTS-c as a candidate pathway contributing to exercise-induced cognitive protection in this aging-like model.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Mitochondrial dysfunction is a hallmark of aging, contributing to cognitive decline. MOTS-c, a mitochondrial-derived peptide, regulates metabolism and neuroprotection. Exercise increases MOTS-c levels, but the intensity-dependent effects on hippocampal MOTS-c and cognition remain unclear. This study compared the effects of Moderate-Intensity Continuous Training (MICT), High-Intensity Interval Training (HIIT), and Sprint Interval Training (SIT) on hippocampal MOTS-c levels and spatial memory in male rats subjected to a D-galactose-induced aging-like model. Male Wistar rats (n = 7/group) received D-galactose (150 mg/kg/day, 8 weeks) except controls. Exercise was performed 5 days/week for 8 weeks. Hippocampal MOTS-c levels were measured by ELISA; spatial learning/memory was assessed using the Morris water maze. D-galactose reduced hippocampal MOTS-c levels and impaired spatial learning/memory. All exercise protocols increased hippocampal MOTS-c levels and improved cognition; MICT produced the highest MOTS-c levels, while SIT had the strongest effect on memory retention. HIIT and SIT reversed learning deficits, with escape latencies comparable to controls by day 3. In the probe trial, SIT fully restored time in target quadrant to control levels. Our findings show that high-intensity exercise (SIT and HIIT) increases hippocampal MOTS-c levels and reverses cognitive impairment, suggesting MOTS-c as a candidate pathway contributing to exercise-induced cognitive protection in this aging-like model."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43219677/",
+   "doi": "https://doi.org/10.1016/j.nbas.2026.100178",
+   "data": "2026-12-21T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
+  },
+  {
+   "id": "rss-https-www-sciencedaily-com-releases-2026-12-261219011213-htm",
+   "fonte": "ScienceDaily",
+   "tipo_fonte": "noticia",
+   "titulo": "Two natural molecules could rival Ozempic with fewer side effects",
+   "revista": "",
+   "autores": "",
+   "tipo_estudo": "",
+   "destaque": "Two naturally occurring peptides discovered by Stanford researchers can suppress appetite and promote weight loss in animals through entirely different pathways from Ozempic, without triggering signs of nausea. The findings could pave the way for more targeted weight-loss drugs with fewer unwanted side effects.",
+   "resumo": [],
+   "link": "https://www.sciencedaily.com/releases/2026/12/261219011213.htm",
+   "doi": "",
+   "data": "2026-12-20T07:06:44-05:00",
+   "temas": [
+    "obesidade"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
+  },
   {
    "id": "pmid-43217011",
    "fonte": "PubMed",
@@ -553,6 +1455,106 @@
     "cognicao"
    ],
    "visto_em": "2026-12-20T15:35:53.765133+00:00"
+  },
+  {
+   "id": "pmid-43218109",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Subjective dietary change and its associations with wellbeing, life satisfaction, and 1-year weight change in older adults",
+   "revista": "J Oral Sci",
+   "autores": "Tonosaki K, Yonenaga K, Ono S et al.",
+   "tipo_estudo": "",
+   "destaque": "Subjective dietary change was associated with 1-year weight change in older adults. Its associations with wellbeing and life satisfaction differed by age. Subjective dietary change may be a simple screening indicator of nutritional risk.",
+   "resumo": [
+    {
+     "rotulo": "Purpose",
+     "texto": "To examine the associations of subjective dietary change with wellbeing, life satisfaction, subjective health, and 1-year weight change in adults aged 65 years or older."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "This cross-sectional study included adults aged 65 years or older who underwent community health checkups. Subjective dietary change was assessed as self-reported current intake relative to intake 1 year earlier. Outcomes were wellbeing, life satisfaction, subjective health, and 1-year weight change. Correlation and regression analyses were performed."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Of 966 eligible participants, 588 were included in the analysis. Subjective dietary change was positively associated with 1-year weight change. Significant interactions between age and subjective dietary change were observed for wellbeing and life satisfaction. No significant association was found between subjective dietary change and subjective health. Older age and lower walking frequency were also associated with lower subjective dietary change."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "Subjective dietary change was associated with 1-year weight change in older adults. Its associations with wellbeing and life satisfaction differed by age. Subjective dietary change may be a simple screening indicator of nutritional risk."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43218109/",
+   "doi": "https://doi.org/10.2334/josnusd.26-0218",
+   "data": "2026-12-20T00:00:00+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
+  },
+  {
+   "id": "pmid-43218066",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Clinical Applications of Cedarwood Essential Oil in Humans: A Systematic Review",
+   "revista": "Clin Nurs Res",
+   "autores": "Diogo Gonçalves S, Miranda N, Caramelo A",
+   "tipo_estudo": "Revisão",
+   "destaque": "Limited and inconsistent adverse-event reporting also prevents definitive conclusions about safety. Larger, methodologically rigorous randomized controlled trials are needed to establish clinical effectiveness, safety, and reproducibility.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Stress-related psychological and behavioral disturbances contribute to adverse mental and physical health outcomes in both healthy and clinical populations. Aromatherapy has been proposed as a complementary strategy for stress management. Cedarwood essential oil is traditionally associated with calming effects, but human clinical evidence remains limited. To systematically evaluate the effects of cedarwood essential oil administered via inhalation or aromatherapy, compared with control or alternative conditions, on psychological, behavioral, and physiological outcomes in healthy and clinical populations. A systematic search of PubMed, Web of Science, and Scopus was conducted from inception to January 2026. Human experimental and quasi-experimental studies evaluating inhaled cedarwood essential oil with a comparator condition were eligible. Risk of bias was assessed independently by two reviewers using the ROBINS-I tool. Due to heterogeneity in populations, interventions, and outcome measures, findings were synthesized narratively. Three studies (total n = 71) met inclusion criteria, comprising one randomized controlled trial, one controlled pretest-posttest study, and one crossover experiment. In healthy university students (n = 26), cedarwood aromatherapy significantly reduced perceived stress and depressive symptoms. In patients with Alzheimer-type dementia (n = 36), cedar fragrance exposure significantly reduced behavioral and psychological symptoms and caregiver burden, but not cognitive function. In healthy workers (n = 9), cedarwood exposure increased salivary dehydroepiandrosterone sulfate levels, with no significant effects on cortisol or other stress biomarkers. Meta-analysis was not feasible. The findings provide preliminary indications of the potential therapeutic value of cedarwood aromatherapy for selected stress-related psychological and behavioral outcomes. However, given that only 3 heterogeneous studies involving 71 participants were identified, these results should be considered exploratory and hypothesis-generating rather than confirmatory evidence of efficacy. Limited and inconsistent adverse-event reporting also prevents definitive conclusions about safety. Larger, methodologically rigorous randomized controlled trials are needed to establish clinical effectiveness, safety, and reproducibility."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43218066/",
+   "doi": "https://doi.org/10.1177/10547738261511509",
+   "data": "2026-12-20T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
+  },
+  {
+   "id": "pmid-43217960",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Cognitive functioning as a moderator of the relationship between cortisol and affectivity in drug-resistant temporal lobe epilepsy: Associations with quality of life",
+   "revista": "Prog Neuropsychopharmacol Biol Psychiatry",
+   "autores": "Citherlet D, González-Bono E, Catalán-Aguilar J et al.",
+   "tipo_estudo": "",
+   "destaque": "Our findings identify cognitive status as a moderator of the relationship between cortisol and affectivity in TLE and suggest that preserved cognition may serve as a protective buffer against the psychological impact of endocrine dysregulation. These results highlight that optimizing QOL in epilepsy requires a multidimensional approach that concurrently addresses neurocognitive health and stress-regulation systems.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "People with drug-resistant temporal lobe epilepsy (TLE) are exposed to chronic stress from unpredictable and uncontrollable seizures, a burden frequently compounded by significant cognitive and affective comorbidities. The disruption of limbic and prefrontal networks can impair hypothalamic-pituitary-adrenal (HPA) axis regulation, leading to cortisol dysregulation. While cognitive integrity is a known buffer against neurological decline, its role in modulating cortisol secretion and protecting against negative affectivity in TLE remains poorly understood. This study investigates whether cognitive status modulates the relationship between cortisol and affectivity, influencing quality of life (QOL). A total of 122 adults with TLE underwent a neuropsychological assessment, during which nine salivary samples were collected to evaluate total cortisol output (AUCg). Cognitively impaired patients exhibited higher depression scores and poorer QOL. Their cortisol trajectories were divergent, failing to maintain a normal circadian decline during the evaluation. A structural equation model revealed that AUCg was indirectly associated with QOL via affectivity, and this relationship was moderated by cognitive status. Specifically, in impaired patients, lower AUCg was significantly associated with higher depression and anxiety, which may be indicative of a possible pattern of neuroendocrine exhaustion. This relationship was not found in cognitively unimpaired patients. Our findings identify cognitive status as a moderator of the relationship between cortisol and affectivity in TLE and suggest that preserved cognition may serve as a protective buffer against the psychological impact of endocrine dysregulation. These results highlight that optimizing QOL in epilepsy requires a multidimensional approach that concurrently addresses neurocognitive health and stress-regulation systems."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43217960/",
+   "doi": "https://doi.org/10.1016/j.pnpbp.2026.112063",
+   "data": "2026-12-20T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
+  },
+  {
+   "id": "rss-https-www-sciencedaily-com-releases-2026-12-261218015847-htm",
+   "fonte": "ScienceDaily",
+   "tipo_fonte": "noticia",
+   "titulo": "Japanese scientists discover a powerful anti-aging compound in aged garlic",
+   "revista": "",
+   "autores": "",
+   "tipo_estudo": "",
+   "destaque": "Scientists have discovered that a natural compound in aged garlic extract activates a surprising biological pathway connecting fat tissue, the brain, and muscles. The compound significantly improved muscle strength and reduced frailty in aging mice, offering a promising new avenue for combating age-related physical decline.",
+   "resumo": [],
+   "link": "https://www.sciencedaily.com/releases/2026/12/261218015847.htm",
+   "doi": "",
+   "data": "2026-12-19T22:56:33-05:00",
+   "temas": [
+    "cognicao",
+    "sarcopenia"
+   ],
+   "visto_em": "2026-12-21T19:42:19.331614+00:00"
   },
   {
    "id": "rss-https-www-sciencedaily-com-releases-2026-12-261216074037-htm",
@@ -22179,29 +23181,6 @@
    "visto_em": "2026-11-29T10:48:38.418936+00:00"
   },
   {
-   "id": "pmid-43103916",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Ambient digital scribes in health care: a scoping review and evaluation checklist",
-   "revista": "Lancet Digit Health",
-   "autores": "Ke Y, Liew JCK, Yap C et al.",
-   "tipo_estudo": "Revisão",
-   "destaque": "Tier 1 (Simulation or Bench) prioritises technical validation and error taxonomy; Tier 2 (Clinical and Health System Deployment) adds requirements for workflow integration, patient consent, safety governance, equity, economics, and longitudinal monitoring. Prospective validation across diverse ADS use cases, followed by multistakeholder Delphi refinement, is the next step in the development of REDI-ADS.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Clinical documentation is essential to quality care, although the shift to electronic health records has increased documentation burden, contributing to clinician burnout and workforce attrition. Ambient digital scribes (ADSs), artificial intelligence (AI)-enabled systems that passively capture clinician-patient encounters and automatically generate draft clinical notes, have been rapidly adopted across health systems as a potential solution. However, adoption has outpaced rigorous evaluation and existing guidance does not provide reporting standards that enable consistent assessment of ADSs across technical performance, clinical safety, equity, governance, and implementation domains. We conducted a scoping review to evaluate how ADS implementations are reported across technical performance, human oversight, sociotechnical implementation, and clinical outcomes and to identify reporting gaps to inform development of an evaluation framework. We included peer-reviewed, English-language empirical studies evaluating AI-enabled ambient documentation or scribing tools used by clinicians in simulated, hybrid, or real-world clinical settings and reporting quantitative, qualitative, or mixed-methods outcomes relevant to documentation or workflow. We searched PubMed, Scopus, Web of Science, and Embase from database inception to Feb 10, 2026. We identified 52 studies published between 2023 and 2026. Most studies were observational or pilot implementations; only four randomised controlled trials were identified. Clinician satisfaction with ADSs was generally high, although evidence on durability and patient-level outcomes remained limited. Formal accuracy audits were uncommon, and when undertaken, reported substantial error rates, with omissions prominent in several evaluations. Structured error taxonomies and harm grading were rarely implemented in real-world studies. Acoustic capture conditions, including microphone placement and environmental noise, were under-reported despite their potential influence on downstream documentation safety. Governance reporting was inconsistent, and patient perspectives were largely absent. Most current ADS evaluations focus on reducing documentation burden and clinician burnout, whereas safety, equity, patient perspectives, and long-term monitoring remain underexamined. In response to the identified reporting gaps, we developed the Readiness of Deployment and Implementation for ADS (REDI-ADS), a two-tier reporting and evaluation checklist spanning nine domains across four layers: technical architecture, operational infrastructure, clinical implementation, and institutional considerations. Tier 1 (Simulation or Bench) prioritises technical validation and error taxonomy; Tier 2 (Clinical and Health System Deployment) adds requirements for workflow integration, patient consent, safety governance, equity, economics, and longitudinal monitoring. Prospective validation across diverse ADS use cases, followed by multistakeholder Delphi refinement, is the next step in the development of REDI-ADS."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43103916/",
-   "doi": "https://doi.org/10.1016/j.landig.2026.101109",
-   "data": "2026-11-28T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-29T10:48:38.418936+00:00"
-  },
-  {
    "id": "pmid-43106120",
    "fonte": "PubMed",
    "tipo_fonte": "artigo",
@@ -22576,243 +23555,6 @@
    "visto_em": "2026-11-27T10:51:19.087319+00:00"
   },
   {
-   "id": "pmid-43099770",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Effects of Ganaxolone on Anxiety-Like Behaviors in Single Prolonged Stress-Exposed Mice",
-   "revista": "Fundam Clin Pharmacol",
-   "autores": "Bal K, Avkıran M, Topuz RD",
-   "tipo_estudo": "",
-   "destaque": "Ganaxolone showed anxiolytic-like effects in single prolonged stress-exposed mice, particularly in the elevated plus maze. These findings suggest that ganaxolone may be further investigated as a potential non-benzodiazepine treatment approach for anxiety-dominant symptoms in post-traumatic stress disorder.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "Current post-traumatic stress disorder treatments, primarily selective serotonin reuptake inhibitors, show suboptimal efficacy. Ganaxolone, a synthetic neurosteroid and positive allosteric modulator of GABAA receptors, may offer a novel therapeutic approach by enhancing both synaptic and extrasynaptic GABAergic inhibition."
-    },
-    {
-     "rotulo": "Objectives",
-     "texto": "This study investigated the effects of ganaxolone on anxiety-like behaviors and late post-stress corticolimbic allopregnanolone and corticosterone levels in a mouse model of single prolonged stress."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "Male BALB/c mice underwent single prolonged stress. After a 14-day incubation period, ganaxolone (3.75, 7.5, or 15 mg/kg, i.p.) or vehicle was administered daily for five consecutive days (Days 15-19). The rotarod, open field, elevated plus maze, forced swim, and social interaction tests were performed. Allopregnanolone and corticosterone levels in the prefrontal cortex and amygdala were assessed using ELISA."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Single prolonged stress induced a distinct anxiety-like phenotype in open field and elevated plus maze tests. Ganaxolone treatment significantly attenuated anxiety-like behaviors. Ganaxolone at 7.5 mg/kg significantly increased open field center time, while all three ganaxolone doses significantly increased elevated plus maze open-arm time. No statistically significant differences were observed in locomotor activity, social interaction, forced swim test immobility, or corticolimbic allopregnanolone and corticosterone levels."
-    },
-    {
-     "rotulo": "Conclusion",
-     "texto": "Ganaxolone showed anxiolytic-like effects in single prolonged stress-exposed mice, particularly in the elevated plus maze. These findings suggest that ganaxolone may be further investigated as a potential non-benzodiazepine treatment approach for anxiety-dominant symptoms in post-traumatic stress disorder."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43099770/",
-   "doi": "https://doi.org/10.1111/fcp.70124",
-   "data": "2026-11-27T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-27T10:51:19.087319+00:00"
-  },
-  {
-   "id": "pmid-43099658",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Reducing Parenting Stress and Children's Problem Behavior: Child-Adult Relationship Enhancement (CARE) for Mothers in Community Health: Randomized Control Trial",
-   "revista": "Jpn J Nurs Sci",
-   "autores": "Kimura H, Yonezawa H, Ishigaki K et al.",
-   "tipo_estudo": "Ensaio clínico randomizado",
-   "destaque": "The 6-h, 2-session CARE program in community health demonstrated a decrease in the intensity of children's problem behaviors and alleviated mothers' difficulties in managing these behaviors. Once the effectiveness of CARE is confirmed in Japan, childcare professionals, such as public health nurses, may implement it within community health settings, potentially leading to strengthened mother-child relationships.",
-   "resumo": [
-    {
-     "rotulo": "Aim",
-     "texto": "Child-adult relationship enhancement (CARE) is designed to strengthen the bond between children and adults in the United States and to provide guidance for adults on appropriate interactions with children. This study aimed to examine the effects of CARE on reducing children's problem behaviors and parenting stress among mothers within the context of community and public health in Japan."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "The survey evaluated the outcomes of a CARE program, including children's problem behavior, mothers' parenting stress and depressive tendencies in childcare, and inappropriate childcare practices. The program consisted of two 6-h interventions (Session 1 = 3.5 h and session 2 = 2.5 h, with a 2-week interval). We conducted a randomized controlled trial (RCT) with mothers of children aged 2-6 years between 2018 and 2019."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Seventy-one mothers were randomly assigned to the intervention (n = 35) and control (n = 36) groups; the intervention group participated in the CARE program. The two community health interventions resulted in a significant reduction in children's problem behaviors (both in severity and number) and mothers' childcare-related stress."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "The 6-h, 2-session CARE program in community health demonstrated a decrease in the intensity of children's problem behaviors and alleviated mothers' difficulties in managing these behaviors. Once the effectiveness of CARE is confirmed in Japan, childcare professionals, such as public health nurses, may implement it within community health settings, potentially leading to strengthened mother-child relationships."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43099658/",
-   "doi": "https://doi.org/10.1111/jjns.70085",
-   "data": "2026-11-27T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-27T10:51:19.087319+00:00"
-  },
-  {
-   "id": "pmid-43100003",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "The Hidden Burden: High Prevalence of Psychosocial Distress Among Caregivers of Hematologic Malignancy Patients and Its Clinical Implications",
-   "revista": "Brain Behav",
-   "autores": "Lijun S, Zhongrui M, Li W et al.",
-   "tipo_estudo": "",
-   "destaque": "The mental health of patients with hematological malignancies, particularly anxiety and depression, significantly influences caregivers' psychological well-being. Caregivers' economic status and social support act as key moderators. These findings support establishing a \"patient-caregiver collaborative psychological intervention model\" that addresses patients' psychological states, strengthens caregivers' support networks, and enhances their coping resources to improve mental health outcomes for both groups.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "Family caregivers (FCs) are crucial for cancer patients but may experience psychological distress due to caregiving demands. This study describes depression and anxiety rates in FCs of hematological malignancy patients and identifies associated factors to guide targeted psychological interventions."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "We conducted a cross-sectional analysis, assessing depression and anxiety with the Hamilton Scale in hematological malignancies patients and their FCs. We also evaluated patients' quality of life, social support, and social activity. Using linear regression with purposeful covariate selection, we identified factors associated with FC depression and anxiety symptoms."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "We enrolled 416 eligible FCs and patients. Among caregivers, 48.6% were female and 53.8% were married to patients. Anxiety (34.6% vs. 45.7%, p < 0.001) and depression (17.3% vs. 38.9%, p < 0.001) prevalence differed significantly between FCs and patients. Key factors affecting caregiver anxiety included patient's anxiety score (β = 0.375, p < 0.001), ECOG performance status (β = 0.145, p < 0.001), caregiver gender (β = 0.110, p = 0.007), caregiver-perceived financial distress score (β = 0.250, p < 0.001), and the caregiver total social network score (β = -0.340, p < 0.001). For depression, key factors were patient's depression score (β = 0.228, p < 0.001), patient age (β = -0.163, p < 0.001), patient gender (β = 0.156, p < 0.001), caregiver-perceived financial distress score (β = 0.111, p = 0.048) and caregiver total social network score (β = -0.149, p = 0.006)."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "The mental health of patients with hematological malignancies, particularly anxiety and depression, significantly influences caregivers' psychological well-being. Caregivers' economic status and social support act as key moderators. These findings support establishing a \"patient-caregiver collaborative psychological intervention model\" that addresses patients' psychological states, strengthens caregivers' support networks, and enhances their coping resources to improve mental health outcomes for both groups."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43100003/",
-   "doi": "https://doi.org/10.1002/brb3.71973",
-   "data": "2026-11-27T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-27T10:51:19.087319+00:00"
-  },
-  {
-   "id": "pmid-43100204",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Aligning incentives to sustain the hospital medicine workforce: A framework for staffing less desirable shifts",
-   "revista": "J Hosp Med",
-   "autores": "Kuhn EC, Bryant M, Carlson D et al.",
-   "tipo_estudo": "",
-   "destaque": "We propose a stepwise framework to help leaders define staffing challenges, assess workforce preferences, align incentives with institutional priorities, and implement sustainable multi-domain incentive portfolios. Incentivization should not be viewed as a transactional solution, but as a strategic tool to improve workforce stability, long-term career satisfaction, operational performance, and alignment with diverse clinician priorities.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Sustaining 24-h inpatient pediatric care requires reliable coverage of nights, weekends, and holidays, yet these shifts remain among the most difficult to staff. Hospital Medicine leaders must balance institutional priorities, including patient access and financial sustainability, with clinician experience, including fatigue, work-life integration, and burnout. Incentivization is often approached narrowly as a financial request; however, financial incentives alone are rarely sufficient. Effective strategies require two complementary frameworks: clinician-facing domains that address individual values, including time, financial compensation, and control, and structural approaches that redesign and align the work itself. Using a longitudinal case example, we highlight common pitfalls, including assuming workforce preferences are uniform, relying exclusively on financial incentives, and offering unsustainable commitments. We also discuss strategies to address common institutional concerns, including cost and equity. We propose a stepwise framework to help leaders define staffing challenges, assess workforce preferences, align incentives with institutional priorities, and implement sustainable multi-domain incentive portfolios. Incentivization should not be viewed as a transactional solution, but as a strategic tool to improve workforce stability, long-term career satisfaction, operational performance, and alignment with diverse clinician priorities."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43100204/",
-   "doi": "https://doi.org/10.1002/jhm.70568",
-   "data": "2026-11-27T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-27T10:51:19.087319+00:00"
-  },
-  {
-   "id": "pmid-43100121",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Artificial Intelligence, Motivation, and Burnout Among Radiologists and Radiation Oncologists",
-   "revista": "J Med Imaging Radiat Oncol",
-   "autores": "Oldmeadow JA, Elphinstone B, McNeill I et al.",
-   "tipo_estudo": "",
-   "destaque": "AI use is common among RANZCR members, and the burnout rate is prevalent. These preliminary findings highlight the potential importance of supporting autonomous motivation when implementing AI, while recognising that larger and more context-specific studies are required to confirm this relationship.",
-   "resumo": [
-    {
-     "rotulo": "Introduction",
-     "texto": "Burnout is a major concern across medical professions, with radiologists and radiation oncologists among the most affected. Artificial intelligence (AI) has the potential to reduce burnout by decreasing workload; however, previous research has shown inconsistent associations between AI use and burnout. These relationships may depend on clinicians' motivation for using AI."
-    },
-    {
-     "rotulo": "Method",
-     "texto": "A 6.5 min anonymous online survey was distributed to members of the Royal Australian and New Zealand College of Radiologists (RANZCR) over a 2 month period (May-July 2025). Measures included demographics and work-related variables (hours, level of training), burnout, AI use (frequency and task type), and motivation to use AI (based on Self-Determination Theory). Motivation was examined as a moderator of the relationship between AI use and burnout."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Responses were received from 121 clinicians (90 radiologists, 31 radiation oncologists), including 21 trainees. Clinically significant burnout was reported by 42.1% (51/121) of respondents. Ninety-one (75.2%) respondents reported using AI, primarily for image analysis and interpretation (radiologists) and treatment planning (radiation oncologists). There was no overall significant relationship between AI use and burnout. However, AI use was positively associated with burnout among those reporting lower autonomy in AI use. This relationship was not mediated by need satisfaction or frustration."
-    },
-    {
-     "rotulo": "Conclusion",
-     "texto": "AI use is common among RANZCR members, and the burnout rate is prevalent. These preliminary findings highlight the potential importance of supporting autonomous motivation when implementing AI, while recognising that larger and more context-specific studies are required to confirm this relationship."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43100121/",
-   "doi": "https://doi.org/10.1111/1754-9485.70230",
-   "data": "2026-11-27T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-27T10:51:19.087319+00:00"
-  },
-  {
-   "id": "pmid-43099459",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Early detection and proportion of child risk for mental health problems and parental stress in routine school entry exams: a pilot study",
-   "revista": "BMC Public Health",
-   "autores": "Oliveira Kilb H, Domke D, Fink A et al.",
-   "tipo_estudo": "",
-   "destaque": "The detection of child risk for MHP with the SDQ-P at two different sites in Germany revealed discrepancies when compared with the routine SEE procedures and significant variations between the study centers in terms of agreement patterns and detection rates were observed. In order to enhance the comparability of results and improve identification rates of children at risk for MHP, standardizing the routine SEE assessment in the field of mental health should be considered as a future step. The results underscore the interdependence of child, family and social risk factors, which is why a combination of those should be considered when assessing the need for preventive measures or intervention.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "Early childhood is a crucial period for subsequent psychological development and young children are highly sensitive to adversities such as parental stress. Screening for risk factors and mental health problems (MHP) in preschool-aged children could enhance early prevention and intervention and lower the detrimental impact of persistent emotional and behavioral difficulties. The school entry examination (SEE) as the only mandatory public health screening in Germany during childhood has extensive reach but currently neglects the area of mental health assessment."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "To test the potential added value, the Strengths and Difficulties Questionnaire (SDQ-P) and the Parental Stress Scale (PSS) were used to assess child risk for MHP and parental stress across two German study centers in addition to the routine SEE procedure. The study determined the proportion of preschool children (n = 561) with elevated risk for MHP according to the SDQ-P vs. the routine SEE procedure. Potentially associated factors with preschool risk for MHP, such as parental stress, were analyzed through a multiple linear regression model."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "The proportion of children at risk for MHP was 15.8%, the SDQ-P identified children that were not identified through the routine SEE process and the patterns of agreement varied significantly between the study centers. The overall mean PSS total score was 35.86. Parental stress had the strongest association with the SDQ-P total difficulties score, followed by lower parental educational status and male sex (child)."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "The detection of child risk for MHP with the SDQ-P at two different sites in Germany revealed discrepancies when compared with the routine SEE procedures and significant variations between the study centers in terms of agreement patterns and detection rates were observed. In order to enhance the comparability of results and improve identification rates of children at risk for MHP, standardizing the routine SEE assessment in the field of mental health should be considered as a future step. The results underscore the interdependence of child, family and social risk factors, which is why a combination of those should be considered when assessing the need for preventive measures or intervention."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43099459/",
-   "doi": "https://doi.org/10.1186/s12889-026-30510-w",
-   "data": "2026-11-27T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-27T10:51:19.087319+00:00"
-  },
-  {
-   "id": "pmid-43099191",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Examining caregiver burden, health-related quality of life, psychological distress, and positive aspects of caregiving of older caregivers to a spouse with cancer: results from a mixed-methods study",
-   "revista": "Support Care Cancer",
-   "autores": "Donison V, McGilton KS, Alibhai SMH et al.",
-   "tipo_estudo": "",
-   "destaque": "Older spousal cancer caregivers in Bulgaria experience psychological challenges as well as positive caregiving experiences. Future research should incorporate routine assessment of these outcomes in oncology settings and expand research in other collectivist cultures.",
-   "resumo": [
-    {
-     "rotulo": "Purpose",
-     "texto": "Older adult caregivers to a spouse with cancer may be at risk of experiencing adverse caregiver outcomes such as increased burden, distress, and reduced health-related quality of life. This study examined how caregiving for a spouse in active treatment is associated with these outcomes in Bulgaria."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "Exploratory mixed-methods convergent parallel research design using a cross-sectional survey (n = 90) and in-depth interviews (n = 13). Participants were recruited from the University Specialized Hospital for Active Treatment in Oncology in Sofia, Bulgaria. The Zarit Burden Interview (ZBI), Distress Thermometer, Health-Related Quality of Life (HRQOL) Short Form-12v2, and the Positive Aspects of Caregiving Scale (PACS) were used to measure caregiver burden, psychological distress, HRQOL, and positive caregiving experiences. Multivariable regression analyses were used to examine the association between predictors and each outcome. Open-ended interviews were analyzed using thematic analysis."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "The mean age of caregivers was 70.3 (SD = 4.8) years, and more caregivers were female (58.6%). On average, caregivers experienced relatively low caregiver burden (mean ZBI score = 19.3); however, they reported clinically significant distress (mean distress score = 5.0). The mean HRQOL Physical Component Score (PCS) was 49.6, while the mean HRQOL Mental Component Summary Score (MCS) was 46.2, and PACS was 37.1. Convergent findings showed that caregivers experienced low burden, clinically significant distress, and high positive aspects of caregiving. However, caregivers reported lower mental health and average physical health."
-    },
-    {
-     "rotulo": "Conclusion",
-     "texto": "Older spousal cancer caregivers in Bulgaria experience psychological challenges as well as positive caregiving experiences. Future research should incorporate routine assessment of these outcomes in oncology settings and expand research in other collectivist cultures."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43099191/",
-   "doi": "https://doi.org/10.1007/s00520-026-11532-x",
-   "data": "2026-11-27T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-27T10:51:19.087319+00:00"
-  },
-  {
    "id": "pmid-43100118",
    "fonte": "PubMed",
    "tipo_fonte": "artigo",
@@ -22999,29 +23741,6 @@
    "data": "2026-11-27T00:00:00+00:00",
    "temas": [
     "tirzepatida"
-   ],
-   "visto_em": "2026-11-28T10:46:39.916799+00:00"
-  },
-  {
-   "id": "pmid-43102558",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Shotgun Proteomics as a Tool for Assessing Fish Welfare in Aquaculture",
-   "revista": "Methods Mol Biol",
-   "autores": "Rodrigues PM, Schrama D, Cerqueira M et al.",
-   "tipo_estudo": "",
-   "destaque": "The resulting data are processed through label-free quantification, statistical differential expression analysis, and biomarker discovery using recursive feature elimination coupled with ROC curve validation. By targeting both invasive and minimally invasive biological matrices, these protocols support the discovery of validated, species-specific molecular welfare indicators directly applicable to practical aquaculture welfare assessment.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "As the global aquaculture industry shifts its focus from rapid expansion toward operational consolidation and process optimization, international frameworks such as the FAO Blue Transformation Roadmap and the EU Green Deal have prioritized the establishment of robust, species-specific fish welfare indicators. Meeting this demand has relied largely on traditional physiological markers such as cortisol, glucose, and lactate, yet these often lack reliability in cases of chronic stress, underscoring the need for more accurate molecular tools. Proteomics has established itself as a powerful technology for identifying reproducible, species-specific welfare biomarkers in farmed fish through large-scale protein analysis in biological tissues and fluids. This chapter describes three validated protocols for comparative proteome analysis of blood plasma, liver, and skin mucus in gilthead seabream (Sparus aurata) and European seabass (Dicentrarchus labrax), two key Mediterranean aquaculture species. These protocols follow a Single-Pot, Solid-Phase-enhanced Sample Preparation (SP3) cleanup workflow, followed by nano-liquid chromatography separation and data-dependent acquisition tandem mass spectrometry. The resulting data are processed through label-free quantification, statistical differential expression analysis, and biomarker discovery using recursive feature elimination coupled with ROC curve validation. By targeting both invasive and minimally invasive biological matrices, these protocols support the discovery of validated, species-specific molecular welfare indicators directly applicable to practical aquaculture welfare assessment."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43102558/",
-   "doi": "https://doi.org/10.1007/978-1-0716-5755-3_17",
-   "data": "2026-11-27T00:00:00+00:00",
-   "temas": [
-    "estresse"
    ],
    "visto_em": "2026-11-28T10:46:39.916799+00:00"
   },
@@ -23518,191 +24237,6 @@
    "visto_em": "2026-11-26T10:54:57.560938+00:00"
   },
   {
-   "id": "pmid-43094063",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Social identities as conduits for harm: Inequality and secondary stressors among minority ethnic mothers during the COVID-19 pandemic",
-   "revista": "Br J Soc Psychol",
-   "autores": "Ntontis E, Malovic A, Myers R et al.",
-   "tipo_estudo": "",
-   "destaque": "Our analysis extends models of secondary stressors beyond material and institutional conditions, integrates the social identity approach with systems thinking and specifies circumstances in which social identities were protective. We discuss implications for disaster responses that address structural inequalities and not only their symptoms.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Research on the mental health impacts of extreme events has traditionally examined the prevalence of stressors and the macro-level factors that shape outcomes. However, it says little about the psychosocial processes through which secondary stressors, rooted in pre-existing inequalities and institutional arrangements or in inadequate responses to extreme events, become distressing. In response to calls for psychosocial systems thinking, we examine how mothers from minority ethnic backgrounds experienced the COVID-19 pandemic in the UK. Reflexive thematic analysis of semi-structured interviews with 15 mothers, informed by the social identity approach and systems thinking, produced five themes. These suggest four social identity processes through which stressors became distressing and, in some accounts, cascaded: the individualization of structural failure, identity-based role overload and captivity, the rupture of social connectedness and the erosion of standing and agency. We argue that social identities, rooted in people's structural positions within systems, are a psychosocial link between secondary stressors. Our analysis extends models of secondary stressors beyond material and institutional conditions, integrates the social identity approach with systems thinking and specifies circumstances in which social identities were protective. We discuss implications for disaster responses that address structural inequalities and not only their symptoms."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43094063/",
-   "doi": "https://doi.org/10.1111/bjso.70159",
-   "data": "2026-11-26T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-26T10:54:57.560938+00:00"
-  },
-  {
-   "id": "pmid-43094167",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Corporate Medicine and Medical Education: Balancing Mission and Margin in Contemporary Healthcare",
-   "revista": "J Eval Clin Pract",
-   "autores": "Okabayashi T, Inada R, Tabuchi M et al.",
-   "tipo_estudo": "Revisão",
-   "destaque": "Future academic health systems should integrate educational excellence into organisational strategy by protecting faculty development, promoting professionalism and leadership, and leveraging technological innovation without compromising patient-centred care. Aligning organisational efficiency with educational integrity will be essential for preparing physicians for increasingly complex healthcare systems.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "The corporatization of healthcare has emerged as a defining feature of contemporary health systems, driven by organisational consolidation, digital transformation, value-based care, and increasing managerial accountability. Although these structural changes have profoundly influenced healthcare delivery, their implications for medical education remain incompletely understood. This narrative review examines how corporatization reshapes medical education through organisational mechanisms affecting clinical training, physician professional identity formation, educational systems, and institutional priorities. Rather than directly altering curricula, corporatization changes the organisational context in which physicians are trained by increasing productivity expectations, administrative responsibilities, standardised clinical pathways, and digital integration. These changes may reduce supervised autonomy, reshape professional identity, and challenge traditional educational practices while simultaneously creating opportunities through enhanced educational infrastructure, competency-based assessment, learning health systems, quality improvement initiatives, and technology-enhanced learning. The available evidence suggests that corporatization should not be viewed solely as a threat to medical education but as a structural transformation requiring deliberate educational adaptation. Future academic health systems should integrate educational excellence into organisational strategy by protecting faculty development, promoting professionalism and leadership, and leveraging technological innovation without compromising patient-centred care. Aligning organisational efficiency with educational integrity will be essential for preparing physicians for increasingly complex healthcare systems."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43094167/",
-   "doi": "https://doi.org/10.1111/jep.70758",
-   "data": "2026-11-26T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-26T10:54:57.560938+00:00"
-  },
-  {
-   "id": "pmid-43086591",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Emotional Struggles of Women Living With Primary Infertility in the Tamale Metropolis",
-   "revista": "Nurs Open",
-   "autores": "Awuni C, Naab F, Kyei JM et al.",
-   "tipo_estudo": "",
-   "destaque": "Conversely, they also reported profound negative experiences such as loneliness, persistent worry, jealousy triggered by the presence of other children and heightened stress, all of which exacerbated their vulnerability. Fertility healthcare providers should provide holistic and patient-centred care that assesses and supports the emotional well-being of women with infertility, while focusing on culturally sensitive support that recognizes faith and coping resources.",
-   "resumo": [
-    {
-     "rotulo": "Aim",
-     "texto": "The study explored the emotional experiences of women living with primary infertility."
-    },
-    {
-     "rotulo": "Design",
-     "texto": "A qualitative exploratory descriptive design was adopted to explore the emotional experiences of women with primary infertility."
-    },
-    {
-     "rotulo": "Method",
-     "texto": "Data were collected using semi-structured, one-on-one interviews with 18 women diagnosed with primary infertility, recruited from selected hospitals. Each interview lasted 45-60 min, with an average duration of about 52 min. Interviews were audio-recorded with participants' consent, transcribed verbatim and analysed using qualitative content analysis to explore participants' emotional experiences."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Women with infertility described notable positive experiences, including resilience, faith in God, hope and positive feedback from medical professionals, which collectively supported their capacity to cope with infertility-related challenges. Conversely, they also reported profound negative experiences such as loneliness, persistent worry, jealousy triggered by the presence of other children and heightened stress, all of which exacerbated their vulnerability. Fertility healthcare providers should provide holistic and patient-centred care that assesses and supports the emotional well-being of women with infertility, while focusing on culturally sensitive support that recognizes faith and coping resources."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43086591/",
-   "doi": "https://doi.org/10.1002/nop2.71048",
-   "data": "2026-11-26T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-26T10:54:57.560938+00:00"
-  },
-  {
-   "id": "pmid-43094091",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Impact of single-ventricle heart disease on ethnically diverse families",
-   "revista": "Cardiol Young",
-   "autores": "Bhat DP, Duran N, Baglieri M et al.",
-   "tipo_estudo": "",
-   "destaque": "Single-ventricle heart disease imposes substantial social, financial, and self-reported psychological burdens on families. These findings highlight opportunities to improve anticipatory guidance and counselling at diagnosis. Expanding cost-effective, multidisciplinary care models, including comprehensive Fontan programs, may help mitigate these challenges. As advances in care improve survival, greater attention to caregivers and family well-being remains essential.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "Care for patients with single-ventricle heart disease requires lifelong, multidisciplinary management; however, its impact on caregivers' socio-economic and psychological well-being remains inadequately explored."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "We conducted a survey of caregivers of patients with single-ventricle heart disease who presented to our tertiary centre from November 2024 to November 2025, collecting anonymous responses on the self-reported social, economic, and psychological impact of the disease on families."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "A total of 104 caregivers completed the survey (response rate > 96%). Most respondents were of non-White ethnicity (64%), with 47% identifying as Hispanic. Approximately one-third of families lived remotely, including 60% in rural communities and nearly 20% at high elevation. One-quarter of parents reported high out-of-pocket medical expenses. Hispanic parents more frequently reported income loss due to reduced work hours compared with White parents (58% vs 35%, p = 0.03). Self-reported mental health disease burden was high amongst caregivers (40%), siblings (30%), and spouses (15%), regardless of ethnicity or educational level. Survey identified several actionable items such as topics that were not adequately discussed during peri-natal counselling, including high medical cost of disease (65%), caregiver burnout (75%), and anticipated mental health disorders in children (56%)."
-    },
-    {
-     "rotulo": "Conclusion",
-     "texto": "Single-ventricle heart disease imposes substantial social, financial, and self-reported psychological burdens on families. These findings highlight opportunities to improve anticipatory guidance and counselling at diagnosis. Expanding cost-effective, multidisciplinary care models, including comprehensive Fontan programs, may help mitigate these challenges. As advances in care improve survival, greater attention to caregivers and family well-being remains essential."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43094091/",
-   "doi": "https://doi.org/10.1017/S1047951126124366",
-   "data": "2026-11-26T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-26T10:54:57.560938+00:00"
-  },
-  {
-   "id": "pmid-43094496",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Thermal tolerance, swimming capacity and stress recovery of invasive pink salmon across marine life stages",
-   "revista": "Conserv Physiol",
-   "autores": "Morin A, Solberg MF, Oppedal F et al.",
-   "tipo_estudo": "",
-   "destaque": "Life stage-dependent differences were most apparent in plasma Na+ and glucose, where mature fish showed greater and more prolonged disturbances than juveniles, likely reflecting differences in gill osmoregulation and utilization of energetic reserves. Collectively, these findings provide the first controlled physiological performance and recovery data for pink salmon in their invaded Atlantic range.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "As pink salmon rapidly invade the North Atlantic and Arctic Oceans, their physiological performance in newly colonized systems remains largely uncharacterized, limiting our ability to predict their ecological impact on native species. Here, we measured thermal tolerance, swimming capacity and stress recovery in two marine life stages of Atlantic-colonizing pink salmon. Juvenile and mature pink salmon (0.4 and 1.5 kg, respectively) were acclimated to 9°C and 34‰ seawater before completing standardized critical thermal maximum (CTmax) and critical swimming speed (U crit) protocols. Blood plasma metrics were measured in unstressed controls, immediately following each stressor and after overnight recovery. Both life stages reached a CTmax of ~26.1°C and a U crit range of 113-130 cm s-1. As pink salmon grew, absolute U crit increased while relative U crit decreased, whereas CTmax tended to decline with size. Both life stages demonstrated robust recovery capacity, with most blood plasma metrics returning towards unstressed levels following overnight recovery. Post-stress mortality was low across both life stages and stressors. Acute warming induced more severe osmoregulatory and acid-base disturbances, while exhaustive exercise elicited a greater cortisol response. Life stage-dependent differences were most apparent in plasma Na+ and glucose, where mature fish showed greater and more prolonged disturbances than juveniles, likely reflecting differences in gill osmoregulation and utilization of energetic reserves. Collectively, these findings provide the first controlled physiological performance and recovery data for pink salmon in their invaded Atlantic range."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43094496/",
-   "doi": "https://doi.org/10.1093/conphys/coag097",
-   "data": "2026-11-26T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-26T10:54:57.560938+00:00"
-  },
-  {
-   "id": "pmid-43094072",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Seasonal welfare variation in outdoor group-housed horses: a two-year longitudinal study",
-   "revista": "J Anim Sci",
-   "autores": "Atallah E, Cerasoli F, Antognoli V et al.",
-   "tipo_estudo": "",
-   "destaque": "Overall, welfare-related indicators in outdoor group-housed horses varied across seasons and years. Repeated multidimensional monitoring may help identify periods and indicators requiring targeted management attention in year-round outdoor systems.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Outdoor group-housed horses are exposed to seasonal environmental variation, but longitudinal data on welfare-related indicators in these systems remain limited. This observational study described seasonal and interannual variation in welfare-related indicators in 80 horses kept at six Italian outdoor group-housing stables over two years. Across eight seasonal visits, animal- and resource-based indicators from an adapted Animal Welfare Indicators (AWIN)-based protocol were recorded; an exploratory cumulative animal-based measure score (cABM score) and first-year hair cortisol concentrations were also analyzed. Environmental conditions varied markedly across seasons and between years, particularly temperature, humidity, and precipitation. Abnormal breathing and coughing were rarely observed, while stereotypies and human-animal relationship responses showed little temporal variation; however, body condition, integumentary and hoof-related indicators, and water cleanliness identified welfare-relevant management priorities. The cABM score differed among seasons (P = 0.026) and showed a significant year × season interaction (P < 0.001), indicating seasonal and interannual variation in the cumulative number of altered animal-based indicators. Hair cortisol concentrations varied by season (P < 0.001), with seasonal patterns differing among stables (season × stable, P < 0.001). After adjustment for stable and the season × stable interaction, neither the association between cABM score and hair cortisol concentrations (P = 0.648) nor the season × cABM score interaction (P = 0.258) was statistically significant. None of the season-specific slopes differed significantly from zero. Hair cortisol was therefore interpreted as a contextual physiological marker of hypothalamic-pituitary-adrenal (HPA) axis activity rather than a direct indicator of welfare state. Overall, welfare-related indicators in outdoor group-housed horses varied across seasons and years. Repeated multidimensional monitoring may help identify periods and indicators requiring targeted management attention in year-round outdoor systems."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43094072/",
-   "doi": "https://doi.org/10.1093/jas/skag381",
-   "data": "2026-11-26T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-26T10:54:57.560938+00:00"
-  },
-  {
-   "id": "pmid-43086513",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "FMF-TrackR: real-time digital monitoring of attack triggers in children with Familial Mediterranean Fever",
-   "revista": "Eur J Pediatr",
-   "autores": "Menentoğlu B, Dudaklı A, Prencuva Akyürek P et al.",
-   "tipo_estudo": "",
-   "destaque": "Infection and psychological stress were the most frequently reported triggers. The close temporal relationship between infection onset and FMF attacks highlights the value of contemporaneous monitoring for capturing transient exposures and attack patterns in pediatric FMF.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Familial Mediterranean Fever (FMF) attacks may be influenced by environmental and physiological factors, but evidence on potential triggers is largely retrospective. We aimed to prospectively characterize FMF attacks and their temporal relationship with patient-attributed potential triggers using a real-time digital monitoring platform. Children aged 8-18 years with FMF were prospectively followed from October 2025 to May 2026 using FMF-TrackR, a web-based platform combining weekly assessments with event-based real-time attack reporting. Attack characteristics, potential triggers, and infection onset were recorded contemporaneously. Eighty-five children were followed for 2620 person-weeks; 96.4% of scheduled weekly entries were completed. Forty-nine patients (57.6%) reported 79 attacks, corresponding to 3.02 attacks per 100 person-weeks. Median attack duration was 2.0 days (IQR 2.0-3.0). A potential trigger was reported in 46 attacks (58.2%). Infection was the most frequent trigger (24.1%), followed by psychological stress (17.7%). Infectious symptoms preceded attack onset by a median of 2.0 days (IQR 2.0-3.0). Arthralgia was more frequent in infection-attributed than stress-attributed attacks (57.9% vs. 28.6%, p = 0.048). All six hospital presentations occurred during infection-attributed attacks. Conclusions: Real-time digital monitoring enabled prospective, event-level characterization of FMF attacks and patient-attributed potential triggers with high completion rates. Infection and psychological stress were the most frequently reported triggers. The close temporal relationship between infection onset and FMF attacks highlights the value of contemporaneous monitoring for capturing transient exposures and attack patterns in pediatric FMF."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43086513/",
-   "doi": "https://doi.org/10.1007/s00431-026-07662-3",
-   "data": "2026-11-26T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-26T10:54:57.560938+00:00"
-  },
-  {
    "id": "pmid-43095988",
    "fonte": "PubMed",
    "tipo_fonte": "artigo",
@@ -23990,52 +24524,6 @@
    "visto_em": "2026-11-27T10:51:19.087319+00:00"
   },
   {
-   "id": "pmid-43098607",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Social determinants of health and well-being in the general population of Jordan: A PLS-SEM analysis of psychological distress and health behavior pathways",
-   "revista": "Arch Psychiatr Nurs",
-   "autores": "Shdaifat E, Harb EM, Shudayfat T et al.",
-   "tipo_estudo": "",
-   "destaque": "SDOH influences well-being indirectly by affecting psychological distress and health behaviors. Addressing social conditions alongside mental health and lifestyle factors is crucial to enhance overall population well-being.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "This study examined the impact of social determinants of health (SDOH) on well-being in the general population and assessed whether psychological distress and health behaviors mediate this relationship. This cross-sectional study was conducted in central Jordan using an online survey of adults. Individuals with diagnosed mental or psychiatric disorders were excluded. The final sample (N = 262) was slightly below the target (N = 295); however, post-hoc power analysis confirmed adequate statistical power (1 - β = 0.78). Data were gathered using validated instruments to assess SDOH (PRAPARE), psychological distress (K6), health behaviors, and flourishing. Partial Least Squares Structural Equation Modeling (PLS-SEM) was used to analyze direct and indirect relationships. Psychological distress negatively predicted flourishing, while healthy lifestyle behaviors positively predicted flourishing. SDOH influenced flourishing indirectly through distress and health behaviors, with full mediation confirmed. Age did not significantly moderate relationships, except for the marginal effect of health behaviors among younger adults. SDOH influences well-being indirectly by affecting psychological distress and health behaviors. Addressing social conditions alongside mental health and lifestyle factors is crucial to enhance overall population well-being."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43098607/",
-   "doi": "https://doi.org/10.1016/j.apnu.2026.152260",
-   "data": "2026-11-26T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-27T10:51:19.087319+00:00"
-  },
-  {
-   "id": "pmid-43098605",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "A multifaceted approach to mitigating psychiatric nurse burnout: Exercise, journaling, and virtual reality",
-   "revista": "Arch Psychiatr Nurs",
-   "autores": "Holland L",
-   "tipo_estudo": "",
-   "destaque": "Findings suggest that mindfulness interventions can effectively reduce burnout symptoms among psychiatric RNs. Though further research with larger, more diverse samples is recommended, the project findings support the integration of structured mindfulness programs to promote nurse well-being and prevent burnout symptoms.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Occupational burnout among registered nurses (RNs) is a critical issue that affects job satisfaction, retention, and overall well-being. This quality improvement project assessed whether participation in an intentional mindfulness program could reduce burnout symptoms among psychiatric RNs. A quasi-experimental, pre-post design was conducted with 21 psychiatric RNs working in a 25-bed acute care psychiatric unit at a Midwestern hospital. Participants engaged in mindfulness practices including exercise, journaling, and virtual reality at least three times per week for eight weeks. Burnout symptoms were measured using the Maslach Burnout Inventory (MBI). Due to attrition, results included 17 paired-sample t-tests finding statistically significant improvements (p < 0.001) across all three MBI domains: (a) emotional exhaustion +0.98, (b) personal accomplishment -0.66, and (c) depersonalization +0.60. Findings suggest that mindfulness interventions can effectively reduce burnout symptoms among psychiatric RNs. Though further research with larger, more diverse samples is recommended, the project findings support the integration of structured mindfulness programs to promote nurse well-being and prevent burnout symptoms."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43098605/",
-   "doi": "https://doi.org/10.1016/j.apnu.2026.152264",
-   "data": "2026-11-26T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-11-27T10:51:19.087319+00:00"
-  },
-  {
    "id": "pmid-43097529",
    "fonte": "PubMed",
    "tipo_fonte": "artigo",
@@ -24055,29 +24543,6 @@
    "data": "2026-11-26T00:00:00+00:00",
    "temas": [
     "cognicao",
-    "estresse"
-   ],
-   "visto_em": "2026-11-27T10:51:19.087319+00:00"
-  },
-  {
-   "id": "pmid-43094079",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Causal Computational Modeling of Interpersonal Autonomic Synchrony Reveals the Bidirectional Influence of Dyadic Emotional Co-Regulation During Stress",
-   "revista": "Psychophysiology",
-   "autores": "Maffei A, Del Popolo Cristaldi F, Sessa P et al.",
-   "tipo_estudo": "",
-   "destaque": "In romantic couples, low personal distress in the Observer fostered co-regulation, whereas in strangers, higher personal distress facilitated synchronization. In conclusion, this new computational framework provides a robust tool for quantifying bidirectional physiological synchrony and offers mechanistic insights into how social relationships promote emotional co-regulation and allostatic balance during stress.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Interpersonal physiological synchrony (IPS) is a promising field of investigation for understanding complex inter-individual processes involved with behavioral and emotional co-regulation. Nonetheless, advancement in this area has been halted by the lack of a robust framework for a precise quantification of IPS, with the majority of research relying on model-free correlational approaches lacking the theoretical and computational foundations necessary to capture the bidirectional and causal nature of these interactions. This study introduces a novel, physiologically-grounded computational model based on coupled integral pulse frequency modulation model and Granger-causality-based estimates to quantify time-resolved, directional autonomic interactions between subjects. The model was validated using a dyadic version of the Trier Social Stress Test (TSST), involving 141 dyads where one participant was actively involved in the stress task (target) and the other participant (observer) sat next to them acting as a source of passive support. Results show that significant synchronization occurs primarily within the parasympathetic component of autonomic nervous system activity. During acute stress, the directional coupling strength from the Target to the Observer (IPSTRG → OBS) decreased, reflecting the target's physiological recruitment and allostatic upregulation to cope with the stressor. Conversely, the coupling strength from the Observer to the Target (IPSOBS → TRG) increased, suggesting that emotional contagion and the Observer's vicarious arousal may drive the dyadic system toward a state of efficient co-regulation. Exploratory analyses further revealed that individual differences in trait empathy, specifically personal distress, differentially moderate these dynamics based on relationship type. In romantic couples, low personal distress in the Observer fostered co-regulation, whereas in strangers, higher personal distress facilitated synchronization. In conclusion, this new computational framework provides a robust tool for quantifying bidirectional physiological synchrony and offers mechanistic insights into how social relationships promote emotional co-regulation and allostatic balance during stress."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43094079/",
-   "doi": "https://doi.org/10.1111/psyp.70469",
-   "data": "2026-11-26T00:00:00+00:00",
-   "temas": [
     "estresse"
    ],
    "visto_em": "2026-11-27T10:51:19.087319+00:00"
@@ -25613,64 +26078,6 @@
    "visto_em": "2026-11-25T10:53:58.339822+00:00"
   },
   {
-   "id": "pmid-43077490",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Beyond blood ammonia: Intestinal ammonia emerges as an early microbial driver of mild cognitive impairment",
-   "revista": "Proc Natl Acad Sci U S A",
-   "autores": "Chen H, Wang Z, Tang Y et al.",
-   "tipo_estudo": "",
-   "destaque": "Therapeutically, supplementation with the ammonia-assimilating bacterium Limosilactobacillus mucosae or treatment with the clinically used ammonia-lowering agent L-ornithine-L-aspartate reduces intestinal ammonia levels and ameliorates early cognitive deficits. Together, these findings define an ammonia-SMAD7-JAK2 axis linking gut metabolism to brain function and highlight intestinal ammonia as a promising therapeutic target for early cognitive impairment.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Mild cognitive impairment (MCI) is an early and potentially reversible stage of neurodegenerative disease, yet its initiating pathogenic signal remains unclear. Here, we identify gut microbiota-derived, urease-dependent intestinal ammonia as an early functional contributor to cognitive impairment. Analyses of human MCI-related cohorts revealed increased fecal urease activity and ammonia-related microbial features associated with cognitive performance. Importantly, intestinal ammonia accumulation precedes detectable elevations in blood ammonia, indicating that local intestinal dysregulation occurs before systemic hyperammonemia. Mechanistically, ammonia suppresses colonic SMAD7 and activates JAK2 signaling in the brain, thereby promoting cognitive dysfunction independently of systemic ammonia toxicity. This signaling pattern was further supported in 5xFAD mice. Therapeutically, supplementation with the ammonia-assimilating bacterium Limosilactobacillus mucosae or treatment with the clinically used ammonia-lowering agent L-ornithine-L-aspartate reduces intestinal ammonia levels and ameliorates early cognitive deficits. Together, these findings define an ammonia-SMAD7-JAK2 axis linking gut metabolism to brain function and highlight intestinal ammonia as a promising therapeutic target for early cognitive impairment."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43077490/",
-   "doi": "https://doi.org/10.1073/pnas.2606418123",
-   "data": "2026-11-24T00:00:00+00:00",
-   "temas": [
-    "cognicao"
-   ],
-   "visto_em": "2026-11-25T10:53:58.339822+00:00"
-  },
-  {
-   "id": "pmid-43077486",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Associations Between the Indicator of Sedation Need and Patient-Reported Desired Awareness During Dental Treatment: A Cross-Sectional Study of Chinese Adults",
-   "revista": "Clin Exp Dent Res",
-   "autores": "Jing WD, Wan K, Jing Q et al.",
-   "tipo_estudo": "",
-   "destaque": "IOSN categories and patient-reported desired awareness states address related but distinct constructs. Their distributional differences should be interpreted as associations rather than exact concordance. IOSN should be integrated with formal pre-sedation safety assessment and direct discussion of patient preferences.",
-   "resumo": [
-    {
-     "rotulo": "Objectives",
-     "texto": "The Indicator of Sedation Need (IOSN) provides a structured assessment of dental sedation need. This study evaluated the associations and distributional differences between IOSN categories and patient-reported desired awareness during dental treatment, and examined factors associated with this outcome."
-    },
-    {
-     "rotulo": "Materials And Methods",
-     "texto": "In this single-center cross-sectional study, 153 adult dental patients completed assessments including the IOSN, Modified Dental Anxiety Scale, Medical and Behavioural Indicator Score, Dental Treatment Complexity Score, demographic and clinical characteristics, and a five-category patient-reported desired-awareness item. Because the outcome included a nonordered \"Uncertain\" category and the proportional-odds assumption was not met, the primary adjusted analysis was nominal multinomial logistic regression."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "The multinomial model was statistically significant (likelihood-ratio chi-square = 99.577, df = 24, p < 0.001; McFadden pseudo-R2 = 0.222). Higher DTCS grades were associated with \"Uncertain\" and \"Completely asleep\" versus \"Fully awake,\" higher MDAS grades were associated with \"Uncertain,\" \"Drowsy, unaware of the process,\" and \"Completely asleep,\" and previous treatment experience was associated with lower odds of \"Drowsy, unaware of the process.\" Estimates for the small \"Uncertain\" group were imprecise."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "IOSN categories and patient-reported desired awareness states address related but distinct constructs. Their distributional differences should be interpreted as associations rather than exact concordance. IOSN should be integrated with formal pre-sedation safety assessment and direct discussion of patient preferences."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43077486/",
-   "doi": "https://doi.org/10.1002/cre2.70509",
-   "data": "2026-11-24T00:00:00+00:00",
-   "temas": [
-    "cognicao"
-   ],
-   "visto_em": "2026-11-25T10:53:58.339822+00:00"
-  },
-  {
    "id": "pmid-43069731",
    "fonte": "PubMed",
    "tipo_fonte": "artigo",
@@ -25785,29 +26192,6 @@
    "data": "2026-11-23T00:00:00+00:00",
    "temas": [
     "tirzepatida"
-   ],
-   "visto_em": "2026-11-23T11:00:11.059337+00:00"
-  },
-  {
-   "id": "pmid-43070028",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Design and rationale of a prospective cohort study integrating cardiovascular, metabolic, and cognitive outcomes across the spectrum of chronic kidney disease: the Vasc-CKD study",
-   "revista": "Ren Fail",
-   "autores": "Neofytou IE, Roumeliotis A, Roumeliotis S et al.",
-   "tipo_estudo": "",
-   "destaque": "By capturing various phenotypic data across CKD stages, it aims to enhance understanding of the interactions between cardiovascular pathology, metabolic disturbances, and cognitive impairment in CKD. If the proposed associations are confirmed, the resulting dataset may support improved risk stratification, facilitate the identification of high-risk phenotypes, and generate testable hypotheses for future interventional studies targeting oxidative stress, vascular calcification propensity, or arterial stiffness in the CKD population.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "We present the study design and protocol of a single-center, prospective cohort study in patients with chronic kidney disease (CKD) (n = 497). The objective of this study is to provide an integrated and comprehensive characterization of cardiovascular disease, oxidative stress, mineral and bone disorder, vascular calcification propensity, and cognitive function across the full spectrum of CKD, including non-dialysis CKD, hemodialysis, and peritoneal dialysis. Participants will be followed systematically for two years, with the collection of hard clinical endpoints, including major adverse cardiovascular events (MACE), initiation of dialysis, and all-cause mortality.Previous research in CKD has largely examined these domains in isolation-for example, studies focusing on arterial stiffness and cognitive decline, or investigations into the prognostic value of individual biomarkers of calcification and mineral metabolism, such as fibroblast growth factor-23, fetuin-A, or matrix GLA protein (MGP), for cardiovascular outcomes and renal disease progression. In contrast, the present protocol is designed to integrate these interrelated pathophysiological pathways within a single, unified framework.This protocol provides a transparent methodological reference for planned longitudinal and nested analyses arising from this large cohort. By capturing various phenotypic data across CKD stages, it aims to enhance understanding of the interactions between cardiovascular pathology, metabolic disturbances, and cognitive impairment in CKD. If the proposed associations are confirmed, the resulting dataset may support improved risk stratification, facilitate the identification of high-risk phenotypes, and generate testable hypotheses for future interventional studies targeting oxidative stress, vascular calcification propensity, or arterial stiffness in the CKD population."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43070028/",
-   "doi": "https://doi.org/10.1080/0886022X.2026.2749910",
-   "data": "2026-11-23T00:00:00+00:00",
-   "temas": [
-    "cognicao"
    ],
    "visto_em": "2026-11-23T11:00:11.059337+00:00"
   },
@@ -29979,227 +30363,6 @@
    "visto_em": "2026-11-13T10:52:53.059537+00:00"
   },
   {
-   "id": "pmid-43020203",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Reframing the gut-muscle axis through the lens of functional redundancy: A conceptual framework for chronic sarcopenia, acute muscle wasting, and microbiota-related interventions",
-   "revista": "Exp Gerontol",
-   "autores": "Li SY, Ma YF, Tian S et al.",
-   "tipo_estudo": "Revisão",
-   "destaque": "Microbiota-related interventions are candidate adjuncts to nutrition and exercise. Purified metabolites are distinguished from postbiotics, and direct clinical efficacy in acute critical-illness sarcopenia remains unestablished.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Sarcopenia is a progressive systemic skeletal muscle disorder that predominantly affects older adults, and its pathogenesis remains incompletely understood. Research on sarcopenia has largely followed two lines of inquiry. The first concerns chronic, age-associated sarcopenia, which involves anabolic resistance, chronic low-grade inflammation, neuromuscular junction degeneration, and hormonal alterations. The second concerns acute sarcopenia and related rapid muscle wasting during severe illness (e.g. sepsis, trauma, major surgery), which must be distinguished from ICU-acquired weakness and cancer cachexia. The gut-muscle axis has attracted interest as a potential contributor to sarcopenia onset and progression. This narrative review integrates heterogeneous cell, animal, observational human, and intervention evidence through four proposed functional modules: anabolic support, anti-catabolic protection, redox/mitochondrial homeostasis, and inflammatory-immune regulation. From the perspective of functional redundancy, we discuss a hypothetical \"sarcopenia-susceptible state\" and stage-informed research questions; these are conceptual constructs rather than validated disease stages or treatment algorithms. Microbiota-related interventions are candidate adjuncts to nutrition and exercise. Purified metabolites are distinguished from postbiotics, and direct clinical efficacy in acute critical-illness sarcopenia remains unestablished."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43020203/",
-   "doi": "https://doi.org/10.1016/j.exger.2026.113376",
-   "data": "2026-11-12T00:00:00+00:00",
-   "temas": [
-    "sarcopenia"
-   ],
-   "visto_em": "2026-11-13T10:52:53.059537+00:00"
-  },
-  {
-   "id": "pmid-43020182",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "α-Actinin-3 deficiency protects skeletal muscle function from the effects of acute cold exposure",
-   "revista": "J Sport Health Sci",
-   "autores": "Houweling PJ, Tiong CF, Kiriaev L et al.",
-   "tipo_estudo": "",
-   "destaque": "This work emphasizes the important role that skeletal muscle plays in mammalian thermogenesis. Deficiency of the fast-muscle fibre protein α-actinin-3 protects skeletal muscle mass and function following acute cold exposure - providing a potential explanation for the increased frequency of the ACTN3 577X allele during the evolution of modern-day humans.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "Homozygosity for a nonsense polymorphism in the ACTN3 gene (rs1815739; ACTN3 577X) results in the loss of the fast-twitch skeletal muscle protein α-actinin-3 in an estimated 1.5 billion humans worldwide. α-Actinin-3 deficiency does not cause disease but is detrimental to elite sprint/power performance through a metabolic and physiological \"slowing\" of fast twitch muscle fibers. We have previously shown that α-actinin-3 deficiency is also associated with improved cold tolerance in humans following acute cold-water immersion."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "Using published archaic and modern human DNA data we assessed the frequency of the ACTN3 577X allele. To further understand the mechanisms behind improved cold tolerance we examined the molecular and physiological impacts of acute cold exposure using the Actn3 knockout mouse model."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Here we inferred that ACTN3 577X arose ∼135,000 years ago and increased in frequency in European and Asian populations around 42,000 years ago, a period that aligns with modern human migration into cooler climates. Haplotype analyses around the ACTN3 R577X locus confirmed distinct inheritance patterns in different ethnic groups. Following acute cold exposure (4° C for 5 h), Actn3 knockout mice show lower muscle mass loss and improved fatigue resistance compared to wildtype. Actn3 knockout mouse muscles also exhibit higher levels of mitochondrial oxidative phosphorylation, with reduced activation of metabolic and protein breakdown pathways following cold exposure."
-    },
-    {
-     "rotulo": "Conclusion",
-     "texto": "This work emphasizes the important role that skeletal muscle plays in mammalian thermogenesis. Deficiency of the fast-muscle fibre protein α-actinin-3 protects skeletal muscle mass and function following acute cold exposure - providing a potential explanation for the increased frequency of the ACTN3 577X allele during the evolution of modern-day humans."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43020182/",
-   "doi": "https://doi.org/10.1016/j.jshs.2026.101192",
-   "data": "2026-11-12T00:00:00+00:00",
-   "temas": [
-    "sarcopenia"
-   ],
-   "visto_em": "2026-11-13T10:52:53.059537+00:00"
-  },
-  {
-   "id": "pmid-43019533",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "NutriA-Senior, a Mobile App to Enhance Nutritional Awareness in Older Adults: Design and Pilot Usability Study",
-   "revista": "JMIR Form Res",
-   "autores": "Bosoni P, Vincenti A, Bolpagni F et al.",
-   "tipo_estudo": "",
-   "destaque": "This pilot usability study shows encouraging results, suggesting that NutriA-S is a highly usable, intuitive, and credible digital health tool for older adults. The identified limitations in items like customizability, willingness to pay, and willingness to use the app frequently, which received lower scores, will guide app refinements before deploying NutriA-S in an upcoming randomized controlled trial for older adults with sarcopenia or probable sarcopenia.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "Mobile health is emerging as a ubiquitous paradigm for delivering health care interventions when self-management is feasible. However, interventions targeting older or frail participants should account for age-related cognitive, visual, and physical needs to optimize usability and long-term retention."
-    },
-    {
-     "rotulo": "Objective",
-     "texto": "This paper describes the rationale, design, and implementation of Nutritional App-Senior (NutriA-S), a theory-informed mobile app developed to enhance nutritional education in older adults with sarcopenia or probable sarcopenia. Moreover, we present the results of a usability study conducted in a cohort of age-matched healthy volunteers."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "NutriA-S was designed as a self-instructional app built on the Moodle e-learning platform. It includes 24 progression modules containing interactive quizzes and associated informational items aimed at engaging users by sustaining attention and improving nutritional knowledge. A 4-week pilot usability study was conducted with 35 healthy volunteers aged 65 to 85 years, recruited through flyers posted in 2 outpatient settings. After recruitment, participants used the app remotely at home with telemedicine-based monitoring and support. At the end of the study, usability was quantitatively assessed using the Italian version of the standard System Usability Scale (SUS) and the User Version of the Mobile Application Rating Scale (uMARS)."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "The SUS questionnaire yielded a median total score of 80 out of 100 (IQR 55.00-92.50), indicating good perceived usability, with more than half of the participants rating the app as acceptable (above the threshold of 68). The overall median uMARS score was 4.083 (IQR 3.68-4.30), with the functionality and information domains achieving the highest median scores of 4.5 (with IQRs of 4.00-4.50 and 4.13-4.75, respectively), confirming that older adults perceived the tool as technically reliable and highly credible."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "This pilot usability study shows encouraging results, suggesting that NutriA-S is a highly usable, intuitive, and credible digital health tool for older adults. The identified limitations in items like customizability, willingness to pay, and willingness to use the app frequently, which received lower scores, will guide app refinements before deploying NutriA-S in an upcoming randomized controlled trial for older adults with sarcopenia or probable sarcopenia."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43019533/",
-   "doi": "https://doi.org/10.2196/89551",
-   "data": "2026-11-12T00:00:00+00:00",
-   "temas": [
-    "sarcopenia"
-   ],
-   "visto_em": "2026-11-13T10:52:53.059537+00:00"
-  },
-  {
-   "id": "pmid-43018852",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Causal effects of connective tissue diseases on sarcopenia-related traits and the mediating role of immune cell phenotypes: a mediation Mendelian randomization study",
-   "revista": "Clin Rheumatol",
-   "autores": "Kang H, Wang Q, Zhou Y et al.",
-   "tipo_estudo": "",
-   "destaque": "This mediation MR study provides genetic evidence that DM, MCTD, PM and RA are causally associated with specific sarcopenia-related traits. The partial mediation of RA's effects through HLA-DR up-regulation on CD14⁻CD16⁻ cells suggests a potential immune pathway linking RA to muscle loss, though these findings require confirmation in independent cohorts. Key Points • The first mediation MR study to quantifies the mediating role of a specific immune cell phenotype in the causal pathway from CTDs to sarcopenia-related traits. • DM, MCTD, PM, and RA were causally associated with sarcopenia-related traits, with PM and RA showing the most consistent detrimental effects. • HLA-DR expression on CD14-CD16- cells may partially mediate the effect 3 of RA on appendicular lean mass and whole body fat free mass.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "Sarcopenia is increasingly recognized as a common comorbidity of connective tissue diseases (CTDs). However, the causal relationships between CTDs and sarcopenia-related traits, and whether immune cells mediate these effects, remain unclear."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "We performed a three-step Mendelian randomization (MR) analysis using genome-wide association study summary data of European ancestry. Step 1 evaluated the causal effects of seven CTDs on five sarcopenia-related traits. Step 2 screened 731 immune cell phenotypes for associations with these traits. Step 3 assessed the causal effects of the selected CTDs on the selected immune cell phenotypes. For each exposure-mediator-outcome triplet, the indirect effect and the mediation proportion were estimated using a two-step MR approach."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Dermatomyositis (DM), mixed connective tissue disease (MCTD), polymyositis (PM), and rheumatoid arthritis (RA) were causally associated with at least one sarcopenia-related trait. Among 731 immune traits, 15 were significantly associated with at least three traits after FDR correction. In patients with RA, mediation analysis indicated that HLA-DR expression on CD14-CD16- cells partially mediated the effect on appendicular lean mass (mediation proportion = 9.76%, P = 0.040, q = 0.099) and whole-body-fat-free mass (mediation proportion = 5.76%, P = 0.039, q = 0.099), though these mediation findings did not survive FDR correction and should therefore be considered exploratory."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "This mediation MR study provides genetic evidence that DM, MCTD, PM and RA are causally associated with specific sarcopenia-related traits. The partial mediation of RA's effects through HLA-DR up-regulation on CD14⁻CD16⁻ cells suggests a potential immune pathway linking RA to muscle loss, though these findings require confirmation in independent cohorts. Key Points • The first mediation MR study to quantifies the mediating role of a specific immune cell phenotype in the causal pathway from CTDs to sarcopenia-related traits. • DM, MCTD, PM, and RA were causally associated with sarcopenia-related traits, with PM and RA showing the most consistent detrimental effects. • HLA-DR expression on CD14-CD16- cells may partially mediate the effect 3 of RA on appendicular lean mass and whole body fat free mass."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43018852/",
-   "doi": "https://doi.org/10.1007/s10067-026-08534-9",
-   "data": "2026-11-12T00:00:00+00:00",
-   "temas": [
-    "sarcopenia"
-   ],
-   "visto_em": "2026-11-13T10:52:53.059537+00:00"
-  },
-  {
-   "id": "pmid-43018784",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Chronic cholestatic liver disease impairs skeletal muscle regeneration: partial modulation by ursodeoxycholic acid of satellite cells and innate immunity",
-   "revista": "Mol Biol Rep",
-   "autores": "Cifuentes-Silva E, Tacchi F, Portal-Rodríguez M et al.",
-   "tipo_estudo": "",
-   "destaque": "UDCA at 15 mg/kg/day altered selected myogenic and immune marker-defined readouts and MyHC-IIB abundance but did not improve histological indices of post-cryoinjury repair at day 12. A single endpoint cannot distinguish delayed progression, differences in initial injury burden, or persistently incomplete regeneration. These data do not support a clinical recommendation of UDCA for muscle repair.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "Chronic cholestatic liver disease (CCLD) is associated with skeletal muscle dysfunction, but its effects on muscle regeneration and the response to ursodeoxycholic acid (UDCA) remain incompletely characterized."
-    },
-    {
-     "rotulo": "Methods And Results",
-     "texto": "Male C57BL/6 mice received standard chow or a 0.1% 3,5-diethoxycarbonyl-1,4-dihydrocollidine (DDC) diet, with vehicle or UDCA (15 mg/kg/day); tibialis anterior cryoinjury at week 6 was followed by a 12-day recovery (n = 3-6 per group, depending on the assay). We assessed histology, fiber morphometry, embryonic myosin heavy chain (MyHC-emb) staining, flow cytometry, and adult MyHC isoforms. CCLD + UDCA exhibited more histologically altered tissue, more centrally nucleated fibers (both p < 0.0001), and more MyHC-emb⁺ fibers (p = 0.0002) than CCLD at day 12. The Pax7⁺ fraction was greater in CCLD than in controls (18.55% vs. 4.67%; adjusted p = 0.0001) and lower in CCLD + UDCA than in CCLD (4.63%; p = 0.0001), without a change in Myf5/MyoD composition within Pax7⁺ cells. CCLD + UDCA did not differ significantly from CCLD for MHC-II⁺, M1-like, or M2-like macrophage-associated frequencies, whereas the CD11b⁺Ly6G⁺ fraction was higher (p = 0.0043). MyHC-IIB abundance was greater in CCLD + UDCA than in CCLD (p = 0.0436)."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "UDCA at 15 mg/kg/day altered selected myogenic and immune marker-defined readouts and MyHC-IIB abundance but did not improve histological indices of post-cryoinjury repair at day 12. A single endpoint cannot distinguish delayed progression, differences in initial injury burden, or persistently incomplete regeneration. These data do not support a clinical recommendation of UDCA for muscle repair."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43018784/",
-   "doi": "https://doi.org/10.1007/s11033-026-13137-3",
-   "data": "2026-11-12T00:00:00+00:00",
-   "temas": [
-    "sarcopenia"
-   ],
-   "visto_em": "2026-11-13T10:52:53.059537+00:00"
-  },
-  {
-   "id": "pmid-43018780",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Small bites for big risks: efficacy of the small-bites closure technique in a real-world laparotomy cohort",
-   "revista": "Hernia",
-   "autores": "Açar S, Karaevli Ç, Aydın C et al.",
-   "tipo_estudo": "",
-   "destaque": "The small-bites technique is a safe and comparably effective closure method for real-world cohorts. It maintains fascial integrity in high-risk patients and significantly reduces incisional hernia risk in non-malignant cases.",
-   "resumo": [
-    {
-     "rotulo": "Purpose",
-     "texto": "This study aimed to evaluate the clinical outcomes of the continuous small-bites fascial closure technique compared to standard large-bites closure in an unselected, consecutive series of high-risk patients undergoing midline laparotomy. The primary objective was to investigate whether the small-bites approach remains effective and safe in a real-world surgical population burdened with systemic comorbidities."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "A retrospective analysis of a prospectively maintained clinical database was conducted on 101 patients assigned via an institutional protocol (53 small-bites, 48 large-bites). The primary outcome was the one-year incidence of incisional hernia (IH). Secondary outcomes included surgical site infections and operative metrics. Multivariable binary logistic regression was utilized to adjust for baseline confounding factors, specifically variations in abdominal muscle quality as measured by the L3 cross-sectional mass ratio."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "At the one-year follow-up, overall IH occurred in 7.5% of the small-bites group versus 12.5% of the large-bites group (p = 0.405). The small-bites approach required significantly longer fascial closure times (p = 0.016) but resulted in non-significant reductions in surgical site infections (30.2% vs. 39.6%, p = 0.322) and early evisceration (5.4% vs. 15.8%, p = 0.072). Additionally, baseline L3 cross-sectional mass ratio did not independently predict herniation (p = 0.142). Subgroup analyses revealed no significant differences in IH rates between the closure techniques in high-risk patients presenting with underlying malignancy (p = 0.632), sarcopenia (p = 0.689), or stomas (p = 1.000). However, in patients without malignancy, the small-bites technique yielded a significantly lower incidence of IH compared to the standard approach (p = 0.022). Adjusted multivariable regression indicated a non-significant decreased risk of IH development with small-bites (p = 0.360)."
-    },
-    {
-     "rotulo": "Conclusion",
-     "texto": "The small-bites technique is a safe and comparably effective closure method for real-world cohorts. It maintains fascial integrity in high-risk patients and significantly reduces incisional hernia risk in non-malignant cases."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43018780/",
-   "doi": "https://doi.org/10.1007/s10029-026-03901-6",
-   "data": "2026-11-12T00:00:00+00:00",
-   "temas": [
-    "sarcopenia"
-   ],
-   "visto_em": "2026-11-13T10:52:53.059537+00:00"
-  },
-  {
-   "id": "pmid-43018676",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "A pilot study on the impact of Hydroxiram D supplementation on nutritional status and sarcopenia-related parameters",
-   "revista": "J Physiol Biochem",
-   "autores": "Gallo P, Flagiello V, Di Cola S et al.",
-   "tipo_estudo": "Ensaio clínico randomizado",
-   "destaque": "Six months of Hydroxiram D was associated with a more favorable change in PA in patients with compensated MASLD-related cirrhosis, with favorable trends in muscle parameters. These hypothesis-generating findings warrant confirmation in larger, prospectively registered, double-blind trials to confirm efficacy and long-term outcomes.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Sarcopenia is a frequent and prognostically relevant complication of chronic liver disease. The SARCIRAM pilot trial investigated the effect of Hydroxiram D, a formulation of branched-chain amino acids (BCAAs), β-hydroxy-β-methylbutyrate (HMB), and vitamin D, on nutritional status and sarcopenia-related parameters in patients with compensated cirrhosis due to metabolic dysfunction-associated steatotic liver disease (MASLD). In this single-center, randomized pilot study, adults with compensated MASLD-related cirrhosis (Child-Pugh A) received Hydroxiram D plus standard care or standard care alone for 6 months. The primary outcome was phase angle (PA), while secondary outcomes were appendicular skeletal muscle mass (ASMM)/height², handgrip strength (HGS), and 4-meter walk test (4-mWT). Between-group comparisons used baseline-adjusted models. Post-hoc simulation analyses were used exploratorily to inform the design of future studies. Thirty-two patients were analyzed. After 6 months, the adjusted change in PA was significantly more favorable in the treated group versus controls (+ 0.36° vs. - 0.45°, p = 0.046). Between-group differences in muscle mass, HGS, and gait speed were not statistically significant, although effect estimates directionally favoured the intervention. No treatment-related adverse events were observed. Six months of Hydroxiram D was associated with a more favorable change in PA in patients with compensated MASLD-related cirrhosis, with favorable trends in muscle parameters. These hypothesis-generating findings warrant confirmation in larger, prospectively registered, double-blind trials to confirm efficacy and long-term outcomes."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43018676/",
-   "doi": "https://doi.org/10.1007/s13105-026-01253-4",
-   "data": "2026-11-12T00:00:00+00:00",
-   "temas": [
-    "sarcopenia"
-   ],
-   "visto_em": "2026-11-13T10:52:53.059537+00:00"
-  },
-  {
    "id": "pmid-43020464",
    "fonte": "PubMed",
    "tipo_fonte": "artigo",
@@ -34006,29 +34169,6 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/42920024/",
    "doi": "https://doi.org/10.1007/s11657-026-01785-8",
    "data": "2026-10-24T00:00:00+00:00",
-   "temas": [
-    "obesidade"
-   ],
-   "visto_em": "2026-11-05T21:02:06.788010+00:00"
-  },
-  {
-   "id": "pmid-42912803",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Gut virome remodeling after fecal microbiota transplantation is associated with virus-bacteria co-variation and metabolic response in obesity and type 2 diabetes",
-   "revista": "Gut Microbes",
-   "autores": "Jiang H, Peng Y, Lam B et al.",
-   "tipo_estudo": "Ensaio clínico randomizado",
-   "destaque": "FMT-responsive viral contigs that were shared between the two FMT groups were predicted to infect Roseburia and Bifidobacterium, while contigs associated with clinical responses were predicted to infect Escherichia, Roseburia, Blautia, and Enterococcus. These findings suggest that the gut virome is a complementary ecological component associated with FMT responses and metabolic outcomes in ObT2.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Fecal microbiota transplantation (FMT) modifies gut bacterial composition and improves metabolic outcomes in subjects with obesity and type 2 diabetes (ObT2), but bacterial changes alone do not fully explain the heterogeneity in clinical response. We performed virus-like particle (VLP)-enriched metagenomic sequencing coupled with bulk-DNA metagenomic sequencing on longitudinal fecal samples from a randomized controlled FMT trial in ObT2. Using random forest classification, post-FMT virome changes showed accuracy comparable to bacteriome changes (84.8% vs 81.4%) in distinguishing LDL responders from non-responders. Donor-derived viral contig engraftment was detected in 64.7% (11/17) of recipients receiving FMT alone and 58.8% (10/17) receiving FMT with lifestyle intervention (LSI), versus 5.6% (1/18) in the sham with LSI group. FMT was associated with increased virome diversity, compositional shifts toward the donor virome, and coordinated virus-bacteria associations, with most responsive viral contigs classified as Caudoviricetes. FMT-responsive viral contigs that were shared between the two FMT groups were predicted to infect Roseburia and Bifidobacterium, while contigs associated with clinical responses were predicted to infect Escherichia, Roseburia, Blautia, and Enterococcus. These findings suggest that the gut virome is a complementary ecological component associated with FMT responses and metabolic outcomes in ObT2."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42912803/",
-   "doi": "https://doi.org/10.1080/19490976.2026.2746820",
-   "data": "2026-10-23T00:00:00+00:00",
    "temas": [
     "obesidade"
    ],
