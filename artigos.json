@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24T17:05:35.161626+00:00",
+ "atualizado_em": "2026-12-25T17:07:20.135686+00:00",
  "titulo": "Feed Científico Cabeça de Dona",
  "subtitulo": "Ciência nova, todo dia, sobre o que move a sua saúde",
  "temas": [
@@ -30,6 +30,113 @@
   }
  ],
  "artigos": [
+  {
+   "id": "pmid-43241279",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Impact of nutrient-gut-brain axis on eating behavior in obesity",
+   "revista": "Chin Med J (Engl)",
+   "autores": "Wu S, Guo F, Yuan F",
+   "tipo_estudo": "",
+   "destaque": "We also discuss disorders of the gut-brain axis, nutrient-sensing in obesity, and potential therapeutic strategies. These insights may improve our understanding of the relationship between feeding regulation and the development of obesity, providing a basis for future research on the gut-brain axis.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "The global prevalence of obesity is rising, imposing substantial health and economic burden. Treating obesity remains challenging due to its complex physiological regulation. The gut-brain axis plays a pivotal role in identifying nutrients and driving food intake. Intestinal cells possess a variety of membrane receptors, transporters, and signaling pathways that sense changes in intracellular and extracellular nutrients and regulate hormone secretion. Intestinal nutritional signals are transmitted to the central nervous system (CNS) via neural and humoral pathways. Multiple brain regions integrate these signals to regulate feeding behavior. Dysregulation of nutrient-sensing components within the gut-brain axis is associated with the development and progression of obesity. Clinical interventions targeting nutrient-sensing of the gut-brain axis have been explored for obesity treatment. In this review, we summarize recent advances in understanding the nutrient-gut-brain axis, including intestinal nutrient-sensing, gut-brain signal transmission, and central regulation of eating behavior. We also discuss disorders of the gut-brain axis, nutrient-sensing in obesity, and potential therapeutic strategies. These insights may improve our understanding of the relationship between feeding regulation and the development of obesity, providing a basis for future research on the gut-brain axis."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43241279/",
+   "doi": "https://doi.org/10.1097/CM9.0000000000004393",
+   "data": "2026-12-25T00:00:00+00:00",
+   "temas": [
+    "obesidade"
+   ],
+   "visto_em": "2026-12-25T17:07:20.135686+00:00"
+  },
+  {
+   "id": "pmid-43241281",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Barriers and Facilitators to Exercise Engagement Among Older Adults With or at Risk of Sarcopenia: A Qualitative Evidence Synthesis",
+   "revista": "J Clin Nurs",
+   "autores": "Tang X, Liu X, Lin M et al.",
+   "tipo_estudo": "Revisão",
+   "destaque": "Exercise engagement among community-dwelling older adults with or at risk of sarcopenia is influenced by interacting individual, intervention-related, and environmental factors. The findings provided insights into participants' experiences of exercise-related barriers and facilitators and may inform future evaluation of community-based exercise opportunities and support.",
+   "resumo": [
+    {
+     "rotulo": "Objective",
+     "texto": "With the rapid growth of the ageing population, sarcopenia has become an important public health concern among older adults. Although exercise engagement is an important component of sarcopenia prevention and management, sustained exercise engagement among community-dwelling older adults remains challenging. This study aimed to synthesise qualitative evidence on the barriers and facilitators influencing exercise engagement among community-dwelling older adults with or at risk of sarcopenia."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "A systematic search was conducted in six electronic databases: PubMed, Web of Science, Embase, CINAHL, PsycINFO and SPORTDiscus, covering publications from database inception to September 12, 2026. Methodological quality was assessed using the Critical Appraisal Skills Programme (CASP) Qualitative Checklist. Data were synthesised using thematic synthesis, and the resulting analytical themes were subsequently organised using the Socio-Ecological Model (SEM)."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "A total of 1561 records were identified. Of these, 964 unique records underwent title and abstract screening, and 10 reports were assessed for eligibility at the full-text stage. Five studies were ultimately included in the qualitative evidence synthesis. Through inductive analysis, three overarching core themes and seven sub-themes were identified based on the SEM: (1) Individual-level factors (disease knowledge and exercise literacy, physical conditions and psychological security, and health motivation and established habits); (2) intervention-related factors (flexibility and adaptability of exercise programs, and professional and digital exercise support) and (3) environmental-level factors (multidimensional social support, and community exercise environments and accessibility)."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "Exercise engagement among community-dwelling older adults with or at risk of sarcopenia is influenced by interacting individual, intervention-related, and environmental factors. The findings provided insights into participants' experiences of exercise-related barriers and facilitators and may inform future evaluation of community-based exercise opportunities and support."
+    },
+    {
+     "rotulo": "Prospero Registration",
+     "texto": "This review was prospectively registered with the International Prospective Register of Systematic Reviews (PROSPERO) on July 2026."
+    },
+    {
+     "rotulo": "Registration Number",
+     "texto": "CRD420261442024. https://www.crd.york.ac.uk/PROSPERO/view/CRD420261442024."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43241281/",
+   "doi": "https://doi.org/10.1111/jocn.70730",
+   "data": "2026-12-25T00:00:00+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-12-25T17:07:20.135686+00:00"
+  },
+  {
+   "id": "pmid-43241284",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "GLP-1 Receptor Agonists in Obstructive Sleep Apnea: Emerging Evidence and Cardiometabolic Implications",
+   "revista": "Cardiol Rev",
+   "autores": "Htwe S, Gesese R, Frishman WH",
+   "tipo_estudo": "",
+   "destaque": "Clinical trials, including SCALE Sleep Apnea and SURMOUNT-OSA, have demonstrated clinically meaningful reductions in OSA severity, body weight, blood pressure, and metabolic risk factors, with tirzepatide subsequently becoming the first Food & Drug Administration approved medication for moderate-to-severe OSA in adults with obesity. This narrative review summarizes the pathophysiologic links between OSA, obesity, and cardiometabolic disease and reviews current evidence supporting incretin-based therapies in OSA management.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Obstructive sleep apnea (OSA) is a sleep-related breathing disorder leading to intermittent hypoxia, fragmented sleep, excessive daytime sleepiness, and fatigue. Although continuous positive airway pressure remains the gold-standard treatment, adherence is often suboptimal and its effects on cardiometabolic outcomes are variable. Glucagon-like peptide-1 receptor agonists and dual glucose-dependent insulinotropic polypeptide/glucagon-like peptide-1 receptor agonists have emerged as promising therapies that address obesity, a major modifiable risk factor for OSA, while simultaneously improving cardiometabolic health. Clinical trials, including SCALE Sleep Apnea and SURMOUNT-OSA, have demonstrated clinically meaningful reductions in OSA severity, body weight, blood pressure, and metabolic risk factors, with tirzepatide subsequently becoming the first Food & Drug Administration approved medication for moderate-to-severe OSA in adults with obesity. This narrative review summarizes the pathophysiologic links between OSA, obesity, and cardiometabolic disease and reviews current evidence supporting incretin-based therapies in OSA management."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43241284/",
+   "doi": "https://doi.org/10.1097/CRD.0000000000001584",
+   "data": "2026-12-25T00:00:00+00:00",
+   "temas": [
+    "tirzepatida"
+   ],
+   "visto_em": "2026-12-25T17:07:20.135686+00:00"
+  },
+  {
+   "id": "rss-https-www-sciencedaily-com-releases-2026-12-261218221310-htm",
+   "fonte": "ScienceDaily",
+   "tipo_fonte": "noticia",
+   "titulo": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+   "revista": "",
+   "autores": "",
+   "tipo_estudo": "",
+   "destaque": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential new way to combat cognitive aging.",
+   "resumo": [],
+   "link": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+   "doi": "",
+   "data": "2026-12-24T00:33:48-05:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-12-25T17:07:20.135686+00:00"
+  },
   {
    "id": "pmid-43236742",
    "fonte": "PubMed",
@@ -517,6 +624,249 @@
     "cognicao"
    ],
    "visto_em": "2026-12-24T17:05:35.161626+00:00"
+  },
+  {
+   "id": "pmid-43240954",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Proximal stomach necrosis 48 hours after intragastric balloon placement",
+   "revista": "BMJ Case Rep",
+   "autores": "Mertens M, Jense M, Teikemeier F et al.",
+   "tipo_estudo": "",
+   "destaque": "In our case, we hypothesised that restricted IGB mobility likely caused prolonged pressure, leading to ischaemia and perforation within 48 hours. Other similar cases reported only tears in the stomach without necrosis.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "The intragastric balloon (IGB) is a minimally invasive device designed to manage obesity. Gastric perforation after IGB placement is rare (0.1%) and mostly occurs after a longer period of time. It is hypothesised to result from chronic localised pressure causing ulcerations which can subsequently result in perforation. We present the first case of a patient with a fully necrotic proximal stomach, resulting in gastric perforation 2 days after IGB placement. In our case, we hypothesised that restricted IGB mobility likely caused prolonged pressure, leading to ischaemia and perforation within 48 hours. Other similar cases reported only tears in the stomach without necrosis."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43240954/",
+   "doi": "https://doi.org/10.1136/bcr-2025-268691",
+   "data": "2026-12-24T00:00:00+00:00",
+   "temas": [
+    "obesidade"
+   ],
+   "visto_em": "2026-12-25T17:07:20.135686+00:00"
+  },
+  {
+   "id": "pmid-43240827",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Muscle fiber heterogeneity: A Proposed amplifier of inflammation in metabolically toxic diseases",
+   "revista": "Clin Nutr ESPEN",
+   "autores": "Varrica S, Cannarella R, Geraci G et al.",
+   "tipo_estudo": "Revisão",
+   "destaque": "Operating within an \"inflammatory circuit\" where other factors such as lifestyle, individual redox capacity, and the primary disease interact, we proposed that muscle acts as a \"capacitor\" that charges with oxidized products, potentially amplifying and propagating stable inflammatory mediators and secondary oxidative markers systemically. Muscle heterogeneity, necessary for adapting to movement and dynamic situations, would thus under pathological conditions enable the triggering of an inflammatory amplification potential, with a significant impact on patient quality of life and survival.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "The association of altered muscle quality-a phenomenon present in both myosteatosis and sarcopenia-with chronic inflammatory or autoimmune diseases, metabolic toxicity such as kidney or liver failure, and oncological diseases has often been viewed as an unfavorable prognostic marker. However, when present, muscle alteration is hypothesized to exert a synergistic action with the primary disease, worsening and increasing the presence of systemic complications, as well as impacting patient survival and mortality. In this review, we propose a pathophysiological mechanism that can explain the major impact of altered muscle quality across a diverse spectrum of diseases, analyzing the role of muscle microenvironment alterations and the resilience of type I and type II fibers when facing an oxidative environment. We discuss how an alteration of the muscle microenvironment may lead to an immunophenotypic shift in muscle fibers, transitioning from a systemic antioxidant and anti-inflammatory role to a pro-inflammatory one, with the amplification of the underlying inflammatory or toxic state-specifically through the functional isolation of the most vulnerable fibers, specifically the type II fibers. Operating within an \"inflammatory circuit\" where other factors such as lifestyle, individual redox capacity, and the primary disease interact, we proposed that muscle acts as a \"capacitor\" that charges with oxidized products, potentially amplifying and propagating stable inflammatory mediators and secondary oxidative markers systemically. Muscle heterogeneity, necessary for adapting to movement and dynamic situations, would thus under pathological conditions enable the triggering of an inflammatory amplification potential, with a significant impact on patient quality of life and survival."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43240827/",
+   "doi": "https://doi.org/10.1016/j.clnesp.2026.105308",
+   "data": "2026-12-24T00:00:00+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-12-25T17:07:20.135686+00:00"
+  },
+  {
+   "id": "pmid-43240326",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Sclerostin is associated with liver fibrosis and skeletal muscle alterations in chronic liver disease: Potential therapeutic effects of romosozumab",
+   "revista": "Biomed Pharmacother",
+   "autores": "Iwasa M, Eguchi A, Yoshikawa K et al.",
+   "tipo_estudo": "",
+   "destaque": "These findings suggest that sclerostin may contribute to liver fibrosis and skeletal muscle alterations in CLD and provide additional prognostic information. Sclerostin inhibition warrants further investigation as a potential therapeutic strategy for CLD.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Sclerostin, a regulator of bone metabolism, has been implicated in skeletal muscle and brain function, but its role in chronic liver disease (CLD) remains largely unexplored. This study investigated the clinical significance and potential involvement of sclerostin in hepatic and extrahepatic alterations in CLD using a translational approach. Serum sclerostin levels were measured in CLD patients to assess associations with disease severity, survival (n = 227), and neuropsychological performance (n = 179). The effects of sclerostin on hepatic stellate cells and myoblasts and of romosozumab, an anti-sclerostin antibody, in cirrhotic rats were examined. Serum sclerostin levels were associated with disease severity (all p < 0.01) and were higher in patients with liver cirrhosis (p < 0.01). Sclerostin remained associated with mortality after ALBI adjustment, supporting its potential incremental prognostic value. An exploratory association with neuropsychological performance was attenuated after age adjustment. In CLD rats, hepatic Sost expression was increased and correlated with markers of liver injury and fibrosis (p < 0.05-0.0001) and skeletal muscle protein degradation-related genes. Sclerostin increased fibrogenic gene and COL1A1 protein expression in LX-2 cells, impaired myotube formation, and altered preformed myotube morphology in C2C12 cells. Romosozumab significantly reduced hepatic expression of several fibrosis-related genes and altered skeletal muscle-related gene expression in cirrhotic rats. These findings suggest that sclerostin may contribute to liver fibrosis and skeletal muscle alterations in CLD and provide additional prognostic information. Sclerostin inhibition warrants further investigation as a potential therapeutic strategy for CLD."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43240326/",
+   "doi": "https://doi.org/10.1016/j.biopha.2026.120134",
+   "data": "2026-12-24T00:00:00+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-12-25T17:07:20.135686+00:00"
+  },
+  {
+   "id": "pmid-43239737",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Feasibility and Preliminary Effects of a Comprehensive Oral Frailty Prevention Program Targeting Behavioral Change in Oral Health, Mastication, and Nutrition in a Super-Aged Rural Mountain Community: Protocol for a Multidistrict Pre-Post Study in Chizu Town, Japan",
+   "revista": "JMIR Res Protoc",
+   "autores": "Kubo K, Taguchi-Kubo Y, Kunioka A et al.",
+   "tipo_estudo": "",
+   "destaque": "This study will provide feasibility evidence and preliminary signals on whether a behavior-change oral frailty prevention program can be delivered and sustained in a super-aged, depopulated rural community. These findings can lay the foundation for future controlled trials and inform sustainable, community-based strategies for similar settings.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Japan has become a super-aged society, with rural mountain areas experiencing particularly pronounced aging. In Chizu Town, Tottori Prefecture, 46.3% of residents were aged 65 years or older as of February 2026, well above the national average of 29.4%. Oral frailty, defined as the accumulation of minor oral problems, including reduced oral function, is closely associated with sarcopenia, physical frailty, disability, and increased mortality in older adults. However, in such severely aged, depopulated rural settings, combined intervention programs targeting behavioral change in oral health, mastication, and nutrition remain scarce."
+    },
+    {
+     "rotulo": "Objective",
+     "texto": "This study aims (1) to evaluate the feasibility and preliminary effects of a comprehensive oral frailty prevention program targeting behavioral change in oral health, mastication, and nutrition-on oral frailty (the primary outcome) and on oral function, dietary variety, physical function, and health-related quality of life (secondary outcomes)-among community-dwelling older adults in Chizu Town, and (2) to explore the program's cost-effectiveness."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "A single-arm, multidistrict, pre-post pilot study will be conducted across 4 districts of Chizu Town, enrolling approximately 110 community-dwelling adults aged 60 years or older. The intervention is a community-adapted version of the CAMCAM (Comprehensive Awareness Modification of Mouth, Chewing and Meal) program: in the first year, 4 monthly group sessions promote behavioral change through education and experiential learning with meals designed to encourage chewing; from the second year onward, the program continues as an annual consolidated session, held 5 times at 12 to 60 months. Assessments will be conducted at baseline, 3 months, and annually for 5 years thereafter. The primary outcome is oral frailty assessed using the Oral Frailty Index-8 (OFI-8). Secondary outcomes include oral diadochokinesis, the dietary variety score, grip strength, and health-related quality of life (EQ-5D-5L). Long-term outcomes-long-term care certification, hospitalization for aspiration pneumonia or pneumonia, and survival-will be tracked through administrative data for up to 10 years."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "As of November 2026, this protocol has been approved by the Public Health Research Foundation (PHRF) Ethics Review Committee, and the study has been registered in the UMIN Clinical Trials Registry (UMIN-CTR). Enrollment in the first district began in September 2026, and 45 participants have been enrolled; the 3-month primary assessment is scheduled for December 2026, and the 5-year program and the administrative follow-up of up to 10 years will continue thereafter."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "This study will provide feasibility evidence and preliminary signals on whether a behavior-change oral frailty prevention program can be delivered and sustained in a super-aged, depopulated rural community. These findings can lay the foundation for future controlled trials and inform sustainable, community-based strategies for similar settings."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239737/",
+   "doi": "https://doi.org/10.2196/108946",
+   "data": "2026-12-24T00:00:00+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-12-25T17:07:20.135686+00:00"
+  },
+  {
+   "id": "pmid-43240765",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "L-theanine enhances stress resilience and suppresses endothelial FN1-mediated neutrophil extracellular trap formation under chronic social defeat stress",
+   "revista": "Brain Behav Immun",
+   "autores": "Yuan L, Huang H, Kang X et al.",
+   "tipo_estudo": "",
+   "destaque": "L-theanine suppressed endothelial FN1 induction under chronic stress, reduced NETosis, and attenuated neurovascular inflammation. These findings identify a neurovascular FN1-related NETosis signature that correlates with stress susceptibility and nominate L-theanine as a dietary strategy to promote stress resilience.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Growing evidence links chronic stress to neurovascular inflammation and innate immune dysregulation that are associated with susceptibility to depression, yet interventions capable of normalizing stress-evoked immune-vascular alterations and promoting resilience remain limited. L-theanine, a key non-protein amino acid in green tea with proven anxiolytic bioactivity, has also been reported to modulate immune responses. However, whether it protects against chronic stress-induced depression is still unclear. Here we show that sustained L-theanine supplementation during chronic social defeat stress (CSDS) alleviated social avoidance as well as anxiety- and depression-like behaviors. Mechanistically, bulk RNA-seq and scRNA-seq revealed upregulation of Fn1 in cerebrovascular endothelial cells under chronic stress, which enhanced neutrophil adhesion and amplified chronic stress-associated NETosis. L-theanine suppressed endothelial FN1 induction under chronic stress, reduced NETosis, and attenuated neurovascular inflammation. These findings identify a neurovascular FN1-related NETosis signature that correlates with stress susceptibility and nominate L-theanine as a dietary strategy to promote stress resilience."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43240765/",
+   "doi": "https://doi.org/10.1016/j.bbi.2026.107356",
+   "data": "2026-12-24T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-25T17:07:20.135686+00:00"
+  },
+  {
+   "id": "pmid-43240598",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Special Issue on Technology-related Stress and Burnout: Streamlining Chart Review with Sub-Specialty Summary Views",
+   "revista": "Appl Clin Inform",
+   "autores": "Harper SB, Nagaraja V, Benitez P et al.",
+   "tipo_estudo": "",
+   "destaque": "Engaging end users in co-development of customized disease-specific summary views improves perceived EHR time savings in practices where subspecialists conduct pre-encounter chart review to manage chronic conditions. Key words: Electronic health records and systems; Disease-focused information retrieval; Previsit review; Chart review; Burnout; Efficiency improvement; Cognitive Workload.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Objectives To evaluate perceived time savings amongst clinicians using custom sub-specialty summary views (SSSVs) developed in the electronic health record (EHR) for chart review prior to and during clinical encounters with patients presenting for management of chronic conditions in a multi-state, sub-specialty academic clinical practice. Methods A team of sub-specialist physicians and software engineers codeveloped disease-specific, EHR-embedded views tailored to specific needs of subspecialists in nephrology and rheumatology. To assess the perceived time savings of the chart review workflow after implementation of the SSSVs, we collaborated with our Survey Research Center to design a six-question survey distributed at 30- and 90-days after go-live. Results In nephrology, 44.4% of total (n=18) respondents reported spending less time on chart review prior to the clinical encounter at 30-days post go-live, which increased to 77.8% at 90-days (n=20). The corresponding results in rheumatology were 68.8% at 30-days (n=17) and 63.6% at 90-days (n=16). Conclusions Most respondents reported perceived time savings in pre-encounter chart review workflow - an important finding in the context of rising clinician burnout rates associated with EHR use and related to split attention and cognitive overload. Engaging end users in co-development of customized disease-specific summary views improves perceived EHR time savings in practices where subspecialists conduct pre-encounter chart review to manage chronic conditions. Key words: Electronic health records and systems; Disease-focused information retrieval; Previsit review; Chart review; Burnout; Efficiency improvement; Cognitive Workload."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43240598/",
+   "doi": "https://doi.org/10.1055/a-3038-6496",
+   "data": "2026-12-24T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-25T17:07:20.135686+00:00"
+  },
+  {
+   "id": "pmid-43240454",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "A randomized waitlist control trial of the PRACTICE Course for Personal, Professional, and Organizational Well-being",
+   "revista": "Child Abuse Negl",
+   "autores": "Deblinger E, Pollio E, Harrison JP et al.",
+   "tipo_estudo": "",
+   "destaque": "The PRACTICE course was found to significantly improve coping skills and burnout among trauma professionals, and decrease STS and increase feelings of TF-CBT competency among direct service providers.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Trauma professionals are at high risk for experiencing burnout and secondary traumatic stress (STS)."
+    },
+    {
+     "rotulo": "Objective",
+     "texto": "A randomized waitlist control trial was used to evaluate the efficacy of an eight-session virtual self-care and relationship-care course for trauma mental health professionals (PRACTICE course). This course encouraged the use of evidence-based coping skills (e.g., cognitive coping) to reduce burnout and STS, while enhancing feelings of competency when implementing Trauma-Focused Cognitive Behavioral Therapy (TF-CBT), and included a focus on organizational factors and relationship-care practices."
+    },
+    {
+     "rotulo": "Participants And Setting",
+     "texto": "Participants were 120 mental health professionals in clinician, supervisor, and/or senior leader roles at agencies providing TF-CBT."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "Participants completed measures before random assignment to condition (intervention or waitlist) and again following the intervention condition's course participation. PRACTICE sessions included didactics, interactive activities, assignments, and breakout groups."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Using a mixed-effects ANCOVA, results indicate that compared to the waitlist condition, intervention condition participants reported significantly greater PRACTICE coping skill use (β = 6.43, p < .001) and significantly greater improvements in burnout (β = -2.49, p = .006)-the primary outcome of interest. Direct service providers in the intervention condition reported significantly greater improvements in STS ((β = -3.58, p = .033) and feelings of TF-CBT competency (β = 3.52, p = .033). Qualitative results (n = 44) provided insight into how course participation positively impacted relationships."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "The PRACTICE course was found to significantly improve coping skills and burnout among trauma professionals, and decrease STS and increase feelings of TF-CBT competency among direct service providers."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43240454/",
+   "doi": "https://doi.org/10.1016/j.chiabu.2026.108437",
+   "data": "2026-12-24T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-25T17:07:20.135686+00:00"
+  },
+  {
+   "id": "pmid-43239727",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Transitional management of adolescents with 21-hydroxylase deficiency: a review of medication switch, fertility, genetic counseling and adult-care planning",
+   "revista": "Endocr Connect",
+   "autores": "Ihara K",
+   "tipo_estudo": "",
+   "destaque": "Recent therapeutic developments, including modified-release hydrocortisone and corticotropin-releasing factor type 1 receptor antagonism, may reduce the historical trade-off between androgen suppression and glucocorticoid excess. Nevertheless, the central clinical challenge is as much interpersonal as it is biochemical: enabling adolescent patients to transform anxiety, poor treatment adherence, and uncertainty regarding reproduction into developmentally appropriate self-care grounded in adequate competence and confidence in their self-care.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Congenital adrenal hyperplasia caused by 21-hydroxylase deficiency (21-OHD) is a lifelong disorder in which cortisol and aldosterone deficiency and ACTH-driven adrenal androgen excess must be simultaneously controlled. Adolescence is a particularly vulnerable stage because pubertal physiology increases cortisol clearance and adrenal androgen production, while psychosocial development shifts the responsibility from parent-led pediatric care to patient-led adult self-management. Therefore, clinicians must balance two opposite hazards: under-treatment, which may accelerate skeletal maturation, compromise final height, promote testicular adrenal rest tumors, suppress the hypothalamic-pituitary-gonadal axis, and impair fertility, and over-treatment, which causes growth suppression, obesity, insulin resistance, hypertension, low bone mineral density, and iatrogenic Cushingoid morbidity. This review provides a practical outline for the adolescent and transitional management of 21-OHD. It emphasizes hydrocortisone-based physiological replacement during growth, consideration of longer-acting glucocorticoids in late adolescence and adulthood, age-appropriate stress-dosing education, reproductive surveillance in males and females, and genetic counseling before family planning. We also propose a multidisciplinary adult care architecture that includes specialists in endocrinology, reproductive medicine, urology, mental health, and clinical genetics. Recent therapeutic developments, including modified-release hydrocortisone and corticotropin-releasing factor type 1 receptor antagonism, may reduce the historical trade-off between androgen suppression and glucocorticoid excess. Nevertheless, the central clinical challenge is as much interpersonal as it is biochemical: enabling adolescent patients to transform anxiety, poor treatment adherence, and uncertainty regarding reproduction into developmentally appropriate self-care grounded in adequate competence and confidence in their self-care."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239727/",
+   "doi": "https://doi.org/10.1530/EC-26-0531",
+   "data": "2026-12-24T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-25T17:07:20.135686+00:00"
+  },
+  {
+   "id": "pmid-43239668",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Rapamycin enhances synaptic and cognitive function via brain-derived neurotrophic factor-tropomyosin receptor kinase B signaling in an experimental Alzheimer's disease model",
+   "revista": "Behav Pharmacol",
+   "autores": "Benade VS, Jayarajan P, Nandakumar K et al.",
+   "tipo_estudo": "",
+   "destaque": "Notably, the therapeutic effects of rapamycin appear to be mediated, at least in part, through the BDNF-TrkB signaling axis, as evidenced by its effects on pCREB levels, acetylcholine restoration, and electrophysiological normalization. These results support the potential of rapamycin as a disease-modifying therapeutic strategy for Alzheimer's disease and underscore the relevance of mTOR inhibition and BDNF signaling in the preservation of synaptic function and memory.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Alzheimer's disease is a progressive neurodegenerative disorder characterized by cognitive decline, amyloid-β accumulation, and synaptic dysfunction. Dysregulation of the mammalian target of rapamycin (mTOR) signaling pathway has emerged as a critical contributor to Alzheimer's disease pathogenesis, as it impairs autophagic clearance and exacerbates neurodegeneration. This study evaluated the therapeutic potential of rapamycin, a selective mTORC1 inhibitor, in an amyloid-β(1-40)-infused rat model of Alzheimer's disease. Behavioral testing using a radial arm maze revealed that rapamycin significantly improved working memory performance in a dose-dependent manner. Biochemical analyses showed restoration of brain-derived neurotrophic factor (BDNF) levels, increased phosphorylated cAMP response element-binding protein (pCREB), and reduced striatal amyloid-β accumulation following rapamycin treatment. Electrophysiological recordings demonstrated normalization of the theta-to-alpha power ratio, a marker of cognitive impairment, with this effect abolished by ANA12 [a tropomyosin receptor kinase B (TrkB) receptor antagonist], suggesting that BDNF-TrkB signaling is involved in the mechanism of action of rapamycin. Rapamycin also reversed amyloid-β-induced upregulation of mTOR expression and showed modest improvement in acetylcholine levels. Collectively, these findings demonstrate that rapamycin not only alleviates cognitive deficits but also modulates key neuroplasticity-related pathways and reduces amyloid pathology in an amyloid-β-infused rat model of Alzheimer's disease. Notably, the therapeutic effects of rapamycin appear to be mediated, at least in part, through the BDNF-TrkB signaling axis, as evidenced by its effects on pCREB levels, acetylcholine restoration, and electrophysiological normalization. These results support the potential of rapamycin as a disease-modifying therapeutic strategy for Alzheimer's disease and underscore the relevance of mTOR inhibition and BDNF signaling in the preservation of synaptic function and memory."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239668/",
+   "doi": "https://doi.org/10.1097/FBP.0000000000000914",
+   "data": "2026-12-24T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-12-25T17:07:20.135686+00:00"
   },
   {
    "id": "pmid-43229785",
@@ -22276,87 +22626,6 @@
    "visto_em": "2026-12-03T12:14:15.786649+00:00"
   },
   {
-   "id": "pmid-43122484",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Well-being and thriving in the veterinary profession: a positive psychology perspective",
-   "revista": "N Z Vet J",
-   "autores": "Cantley C, Gardner DH, Gordon S et al.",
-   "tipo_estudo": "Revisão",
-   "destaque": "Thriving at work is best understood as a complementary workplace perspective rather than a replacement for broader well-being concepts such as flourishing. Extending veterinary well-being research beyond the prevention of distress to include positive functioning may provide a more complete understanding of how veterinarians can remain energised, continue to develop, and sustain meaningful careers.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Veterinary well-being research has largely focused on workplace stress, burnout, and poor mental health. Although this work has been essential in identifying risk, reducing stress does not necessarily result in positive functioning. This narrative review examines positive well-being in the veterinary profession and considers the relevance of thriving at work alongside broader, established well-being constructs such as flourishing. Veterinary and interdisciplinary literature was narratively reviewed and critically synthesised through a positive psychology lens, drawing on research on well-being, flourishing, and thriving, as well as relevant motivational theories and workplace frameworks. Flourishing provides a broad, multidimensional account of psychological and social well-being across all life domains but is not specifically focused on the workplace. In contrast, thriving at work is a narrower occupational construct defined by the joint experience of vitality and learning. This focus may be particularly relevant to veterinary work, where sustained energy coexists with continual learning, clinical challenge, and professional development. The existing veterinary literature identifies recurring contributors to positive well-being, including meaning and purpose, supportive relationships, autonomy, competence, and opportunities for learning and development. These findings highlight the importance of individual, relational, and organisational conditions in supporting positive functioning and provide a rationale for examining thriving at work more explicitly within the veterinary context. Thriving at work is best understood as a complementary workplace perspective rather than a replacement for broader well-being concepts such as flourishing. Extending veterinary well-being research beyond the prevention of distress to include positive functioning may provide a more complete understanding of how veterinarians can remain energised, continue to develop, and sustain meaningful careers."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43122484/",
-   "doi": "https://doi.org/10.1080/00480169.2026.2762910",
-   "data": "2026-12-02T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-12-03T12:14:15.786649+00:00"
-  },
-  {
-   "id": "pmid-43122397",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Direct payment models in headache medicine: A narrative review of an alternative model in headache subspecialty care",
-   "revista": "Headache",
-   "autores": "Kuruvilla DE, Cohen F, Klein BC et al.",
-   "tipo_estudo": "Revisão",
-   "destaque": "DPMs offer a viable pathway for sustainable headache subspecialty practice, potentially improving both clinician satisfaction and patient access to expert care. However, successful transition requires specific entrepreneurial competencies and systematic implementation strategies.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "The convergence of increasing administrative burden, declining reimbursement rates, and growing demand for subspecialty headache care has created an urgent need for improving healthcare delivery. Direct payment (direct care) models are an increasingly popular alternative to traditional insurance-based medical practices. In this innovative approach, patients pay their healthcare providers directly, bypassing third-party insurance billing while potentially improving both physician satisfaction and patient outcomes."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "This narrative review synthesizes evidence from peer-reviewed literature (2010-2024), expert interviews with direct care practitioners, implementation case studies, and economic analyses to evaluate the feasibility and operational framework of direct payment models specifically within headache neurology subspecialty practice."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Evidence suggests that direct care models can address key challenges in headache medicine including access barriers, physician burnout, and financial sustainability. Successful implementation requires systematic planning across clinical, operational, financial, and regulatory domains, with most practices achieving profitability within 12-18 months when properly structured."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "DPMs offer a viable pathway for sustainable headache subspecialty practice, potentially improving both clinician satisfaction and patient access to expert care. However, successful transition requires specific entrepreneurial competencies and systematic implementation strategies."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43122397/",
-   "doi": "https://doi.org/10.1111/head.70206",
-   "data": "2026-12-02T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-12-03T12:14:15.786649+00:00"
-  },
-  {
-   "id": "pmid-43121843",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Effects of Dietary Intact and Fermented Green Cumin, Cuminum cyminum, on Growth Performance, Antioxidant Responses, and Heat Stress Resistance in Common Carp, Cyprinus carpio",
-   "revista": "Aquac Nutr",
-   "autores": "Hoseini SM, Adineh H, Abdollahpour H et al.",
-   "tipo_estudo": "",
-   "destaque": "Collectively, the findings indicate that dietary FGC improves physiological robustness, stress resilience, and economic efficiency in carp production, with hepatic TAC emerging as a dominant statistical mediator of the association between FGC supplementation and growth/feed-utilization responses. Although mediation analysis cannot establish causality from observational data, these findings are consistent with an integrated antioxidant-mediated pathway and highlight FGC as a promising functional feed additive for sustainable common carp production.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "This study investigated the effects of dietary fermented green cumin (FGC) on growth performance, antioxidant status, immune response, economic efficiency, and thermal stress resilience in common carp, Cyprinus carpio. Green cumin (GC) seeds were fermented with Saccharomyces cerevisiae for 96 h to enhance their bioactivity. Diets containing GC or FGC were administered to fish to evaluate physiological responses and production outcomes. Fermentation markedly increased the in vitro antioxidant capacity and bactericidal activity of GC against Aeromonas hydrophila. Fish fed FGC diets showed significantly improved digestive enzyme activities, growth performance, production/economic efficiency, and hepatic/erythrocyte antioxidative capacity compared with the control group (CT). Innate immune responses were modulated by FGC supplementation, as indicated by increased white blood cell (WBC), elevated neutrophil proportion, enhanced lysozyme activity, and higher plasma bactericidal activity. Mediation analysis identified hepatic total antioxidant capacity (TAC) as the dominant statistical mediator of growth performance, showing complete (statistical) mediation for both specific growth rate (SGR) and feed conversion ratio (FCR). Amylase exhibited partial mediation for FCR only, whereas cortisol, glucose, and malondialdehyde (MDA) showed no significant mediation effects. Under acute thermal stress (96 h), the FGC groups and GC5 exhibited significantly higher survival rates than the CT group. Poststress cortisol and glucose concentrations were markedly reduced in these groups. Correlation and network analyses revealed strong negative associations between antioxidant parameters (particularly glutathione peroxidase (GPx) and TAC) and heat-stress mortality, whereas stress indicators and MDA showed strong positive correlations. Receiver operating characteristic (ROC) analysis demonstrated high predictive performance of poststress glucose, cortisol, TAC, and MDA for survival outcomes. Collectively, the findings indicate that dietary FGC improves physiological robustness, stress resilience, and economic efficiency in carp production, with hepatic TAC emerging as a dominant statistical mediator of the association between FGC supplementation and growth/feed-utilization responses. Although mediation analysis cannot establish causality from observational data, these findings are consistent with an integrated antioxidant-mediated pathway and highlight FGC as a promising functional feed additive for sustainable common carp production."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43121843/",
-   "doi": "https://doi.org/10.1155/anu/7738136",
-   "data": "2026-12-02T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-12-03T12:14:15.786649+00:00"
-  },
-  {
    "id": "pmid-43122228",
    "fonte": "PubMed",
    "tipo_fonte": "artigo",
@@ -22542,29 +22811,6 @@
    "data": "2026-12-02T00:00:00+00:00",
    "temas": [
     "obesidade"
-   ],
-   "visto_em": "2026-12-10T11:38:18.973150+00:00"
-  },
-  {
-   "id": "pmid-43125344",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Casein Hexapeptide YPVEPF Ameliorates Neuroinflammation and Gut-Brain Dysfunction in Chronically Stressed Mice by Modulating Neurotransmitter Systems and cAMP-PI3K/AKT/FoxO1 Signaling Pathways",
-   "revista": "J Agric Food Chem",
-   "autores": "Qian J, Huang Z, Liu Z et al.",
-   "tipo_estudo": "",
-   "destaque": "Our study demonstrated that YPVEPF could act as a potent modulator of sleep, anxiety, and gut-brain dysfunction through both direct and indirect effects on the gut-brain axis. It provided new perspectives that YPVEPF treatment is a promising therapeutic strategy for chronic stress-induced neuroinflammation and insomnia.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Casein-derived hexapeptide YPVEPF has been proven to exert strong sleep-enhancing and anxiolytic effects under chronic stress. However, the complex mechanisms of YPVEPF remain unclear. This study aims to systematically investigate the potential mechanism of YPVEPF through multiomics and its anti-inflammatory effects on chronically stressed mice. The results showed that YPVEPF significantly alleviated neuroinflammation in brain and colon tissues in a dose-dependent manner from 0.36 to 1.8 mg/kg, particularly in the targets GABA/Glu and IL-6. Moreover, the multiomics conjoint analysis and Western blot results showed that YPVEPF interactively regulated GABAergic/serotoninergic systems, PI3K/AKT/FOXO1, and cAMP-BDNF/CREB/TrκB signaling pathways, further increasing hippocampal plasticity and suppressing inflammatory damage to alleviate insomnia and anxiety/depression. Our study demonstrated that YPVEPF could act as a potent modulator of sleep, anxiety, and gut-brain dysfunction through both direct and indirect effects on the gut-brain axis. It provided new perspectives that YPVEPF treatment is a promising therapeutic strategy for chronic stress-induced neuroinflammation and insomnia."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43125344/",
-   "doi": "https://doi.org/10.1021/acs.jafc.6c08138",
-   "data": "2026-12-02T00:00:00+00:00",
-   "temas": [
-    "estresse"
    ],
    "visto_em": "2026-12-10T11:38:18.973150+00:00"
   },
@@ -26438,52 +26684,6 @@
    "visto_em": "2026-11-25T10:53:58.339822+00:00"
   },
   {
-   "id": "pmid-43079903",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Language-Specific and Bilingual Influences in Chinese-English Children's Neural Bases for Morphological Awareness",
-   "revista": "Dev Sci",
-   "autores": "Lin WH, Chen SY, Fan LY et al.",
-   "tipo_estudo": "",
-   "destaque": "Importantly, bilinguals with stronger English morphological skills showed reduced activation in this region, suggesting greater automaticity in phonological analyses during Chinese morphological awareness. These findings highlight the neural bases associated with bilingual experience in word recognition skills foundational for reading, and provide new insights into how bilingualism interacts with the neural mechanisms underlying children's literacy development.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "This study investigates how early and balanced bilingual instruction shapes children's literacy development by examining the neural bases of morphological awareness, a foundational skill in word reading. Universally, words convey meaning. Crosslinguistically, English and Chinese differ in how words are structured, particularly in the use of morphemes-the smallest units of meaning. We leveraged these crosslinguistic differences to explore language-specific and bilingual effects in word recognition among Chinese-English bilinguals and Chinese monolinguals in Taiwan. Fifty-three bilingual and thirty-nine monolingual children completed an auditory morphological judgment task while undergoing functional near-infrared spectroscopy (fNIRS) neuroimaging. The results revealed language-specific effects. Specifically, Chinese morphology elicited stronger parietal activation, whereas English morphology elicited stronger left inferior frontal activation. Evidence of crosslinguistic influence also emerged. Relative to monolinguals, bilingual children showed stronger left posterior superior/middle temporal activation during the Chinese morphology task. Importantly, bilinguals with stronger English morphological skills showed reduced activation in this region, suggesting greater automaticity in phonological analyses during Chinese morphological awareness. These findings highlight the neural bases associated with bilingual experience in word recognition skills foundational for reading, and provide new insights into how bilingualism interacts with the neural mechanisms underlying children's literacy development."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43079903/",
-   "doi": "https://doi.org/10.1111/desc.70314",
-   "data": "2026-11-25T00:00:00+00:00",
-   "temas": [
-    "cognicao"
-   ],
-   "visto_em": "2026-11-25T10:53:58.339822+00:00"
-  },
-  {
-   "id": "pmid-43079583",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Hyperhomocysteinemia Drives Accelerated Brain Aging Through H3K27ac-Mediated Repression of MAPK-ERK Signaling",
-   "revista": "Aging Cell",
-   "autores": "Fu Y, Gu X, Liu M et al.",
-   "tipo_estudo": "",
-   "destaque": "Importantly, pharmacological restoration of histone acetylation using the HDAC inhibitor SAHA reversed both molecular and behavioral deficits, supporting a causal role for H3K27ac loss. Collectively, our data demonstrate that hHcy promotes H3K27ac-mediated attenuation of the MAPK-ERK pathway to impair cognition, and identify H3K27ac as a potential mediator of accelerated brain aging.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Brain aging is accompanied by progressive cognitive decline, with epigenetic dysregulation as a core hallmark. Homocysteine, a key intermediate in one-carbon metabolism, is closely linked to aging-related cognitive impairment. However, it is unclear whether hyperhomocysteinemia (hHcy) drives aging-like molecular processes in the brain through epigenetic dysregulation. Here, we demonstrate that chronic high-methionine diet-induced hHcy is sufficient to induce key pathological features of brain aging in young mice, and that this model shows transcriptomic convergence with cognitively resilient aged mice and behavioral similarity to cognitively impaired aged mice. Mechanistically, we observed hippocampal pantothenic acid depletion and transcriptional activation of cholesterol biosynthesis pathway genes, which were accompanied by reduced histone H3 lysine 27 acetylation (H3K27ac). Furthermore, H3K27ac loss at ERK-responsive gene promoters was paralleled by repressed hippocampal MAPK-ERK signaling, resulting in impaired synaptic plasticity and cognitive decline. Importantly, pharmacological restoration of histone acetylation using the HDAC inhibitor SAHA reversed both molecular and behavioral deficits, supporting a causal role for H3K27ac loss. Collectively, our data demonstrate that hHcy promotes H3K27ac-mediated attenuation of the MAPK-ERK pathway to impair cognition, and identify H3K27ac as a potential mediator of accelerated brain aging."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43079583/",
-   "doi": "https://doi.org/10.1111/acel.70831",
-   "data": "2026-11-25T00:00:00+00:00",
-   "temas": [
-    "cognicao"
-   ],
-   "visto_em": "2026-11-25T10:53:58.339822+00:00"
-  },
-  {
    "id": "pmid-43086065",
    "fonte": "PubMed",
    "tipo_fonte": "artigo",
@@ -29909,76 +30109,6 @@
    "visto_em": "2026-11-18T10:56:34.917001+00:00"
   },
   {
-   "id": "pmid-43042482",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "When feeling active is not enough: the gap between perceived and real-world physical activity in axial spondyloarthritis",
-   "revista": "Reumatismo",
-   "autores": "Lukovic S, Tomonjic N, Vujovic Sestakov M et al.",
-   "tipo_estudo": "",
-   "destaque": "A substantial proportion of patients with axSpA in remission or low disease activity demonstrated discordance between self-reported PA and objectively recorded ambulatory activity. The history of peripheral arthritis and psychobehavioral factors were associated with reduced real-world movement despite inflammatory control.",
-   "resumo": [
-    {
-     "rotulo": "Objective",
-     "texto": "To assess physical activity (PA) in patients with axial spondyloarthritis (axSpA) using both self-reported and objectively measured parameters, quantify discordance between these measures, and identify factors associated with discrepant activity patterns."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "In this exploratory cross-sectional study, 63 patients with axSpA in remission or low disease activity according to ASDAS criteria were included. Self-reported PA was assessed using the International Physical Activity Questionnaire (IPAQ), while objectively recorded ambulatory activity was assessed using daily step count over seven consecutive days. A threshold of 7000 steps/day was applied. Patients reporting moderate-to-high IPAQ levels were stratified into concordant (≥7000 steps/day) and discordant (<7000 steps/day) activity patterns. Fatigue (FACIT-F), depressive symptoms, kinesiophobia (Tampa Scale), and sarcopenia risk (SARC-F) were assessed. Multivariable logistic regression was used to identify factors independently associated with discordance."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "The cohort included 40 men (63.5%) and 23 women (36.5%), with a median age of 46 years [interquartile range (IQR) 37-53]. Median daily step count was 5924 steps/day (IQR 4138-8112), and 41 patients (65.1%) performed <7000 steps/day despite most reporting moderate-to-high PA by IPAQ. Lower objectively recorded ambulatory activity was associated with older age, longer disease duration, greater fatigue, depressive symptoms, and higher SARC-F scores (all p<0.05). Step count correlated positively with FACIT-F and inversely with SARC-F. Among patients reporting moderate-to-high PA (n=56), 35 (62.5%) demonstrated a discordant activity pattern. Peripheral arthritis was independently associated with discordance after adjustment for age and disease duration (odds ratio 8.98, 95% confidence interval 1.99-40.58; p=0.004)."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "A substantial proportion of patients with axSpA in remission or low disease activity demonstrated discordance between self-reported PA and objectively recorded ambulatory activity. The history of peripheral arthritis and psychobehavioral factors were associated with reduced real-world movement despite inflammatory control."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43042482/",
-   "doi": "https://doi.org/10.4081/reumatismo.2026.2414",
-   "data": "2026-11-17T00:00:00+00:00",
-   "temas": [
-    "sarcopenia"
-   ],
-   "visto_em": "2026-11-18T10:56:34.917001+00:00"
-  },
-  {
-   "id": "pmid-43044527",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Mechanisms linking sarcopenia to adverse outcomes following pancreatic cancer resection: A systematic review",
-   "revista": "Eur J Surg Oncol",
-   "autores": "Miążek A, Zmysłowska N, Frańczak P et al.",
-   "tipo_estudo": "Revisão",
-   "destaque": "Sarcopenia is associated with poor postoperative outcomes through multiple, potentially interrelated pathways. However, mechanistic hypotheses are often inferred rather than directly investigated, and data on complications specific to pancreatic resection remain limited. Further research is needed to clarify causal pathways and inform targeted perioperative interventions.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "Sarcopenia, a progressive loss of skeletal muscle mass and function, is particularly common in patients with pancreatic cancer. Its negative impact on the postoperative course is well known. However, the underlying mechanisms are heterogeneous and inconsistently reported across studies. We aimed to systematically synthesize and critically evaluate the current literature on the proposed mechanisms linking sarcopenia to adverse outcomes following pancreatic cancer resection."
-    },
-    {
-     "rotulo": "Materials And Methods",
-     "texto": "We followed the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines. We searched Embase, Scopus, PubMed, Cochrane Library, Web of Science, and ClinicalTrials.gov from their inception through August 2025. We included English-language observational and interventional studies involving surgically treated patients with pancreatic cancer that not only reported associations between sarcopenia and surgical outcomes, but also discussed possible explanations."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "The search identified 3944 records (3886 from databases and registers and 58 through citation searching), of which 38 studies met the inclusion criteria. We identified eight main categories of mechanisms: chronic systemic inflammation (23% of all reported mechanisms), association with aggressive tumor biology or advanced disease stage (17%), immune dysfunction (17%), metabolic dysregulation and hypercatabolism (14%), reduced functional reserve (11%), altered muscle-derived endocrine signaling (7%), malnutrition (6%), and impaired tissue healing (6%). Most studies reported survival outcomes, while relatively few examined postoperative complications."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "Sarcopenia is associated with poor postoperative outcomes through multiple, potentially interrelated pathways. However, mechanistic hypotheses are often inferred rather than directly investigated, and data on complications specific to pancreatic resection remain limited. Further research is needed to clarify causal pathways and inform targeted perioperative interventions."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43044527/",
-   "doi": "https://doi.org/10.1016/j.ejso.2026.112380",
-   "data": "2026-11-17T00:00:00+00:00",
-   "temas": [
-    "sarcopenia"
-   ],
-   "visto_em": "2026-11-18T10:56:34.917001+00:00"
-  },
-  {
    "id": "pmid-43045435",
    "fonte": "PubMed",
    "tipo_fonte": "artigo",
@@ -30142,80 +30272,6 @@
    "data": "2026-11-16T00:00:00+00:00",
    "temas": [
     "obesidade"
-   ],
-   "visto_em": "2026-11-16T11:13:33.551000+00:00"
-  },
-  {
-   "id": "pmid-43036224",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Effectiveness of a Nutritional Supplement With Anti-Inflammatory Compounds and Olive Oil in Malnourished Patients",
-   "revista": "J Cachexia Sarcopenia Muscle",
-   "autores": "Vidal-Casariego A, Gómez JJL, Almeida JMG et al.",
-   "tipo_estudo": "",
-   "destaque": "In this post hoc analysis, the use of an ONS enriched with EPA, DHA and EVOO, combined with physical activity and dietary counselling, was associated with greater gains in muscle mass, lower-limb strength and quality of life in patients with inflammation-associated DRM, but also with higher short-term mortality. Because residual confounding cannot be excluded, these findings are hypothesis-generating; randomized controlled trials with prespecified safety outcomes are needed.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "Disease-related malnutrition (DRM) with systemic inflammation is associated with poor clinical outcomes and muscle mass loss. This study in a real-world clinical practice examined whether an oral nutritional supplement (ONS) enriched with anti-inflammatory compounds-eicosapentaenoic acid (EPA), docosahexaenoic acid (DHA) and extra-virgin olive oil (EVOO)-was associated with improvements in nutritional status, muscle mass and functional performance in patients with inflammation-related DRM."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "In this 12-week prospective multicenter cohort study, adults diagnosed with DRM and elevated C-reactive protein (CRP > 3 mg/L) received either an anti-inflammatory ONS or standard ONS, both combined with dietary counselling and a structured physical activity programme. Outcomes included anthropometry, body composition (bioimpedance and ultrasound), muscle function, inflammatory markers and quality of life."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Of 266 participants (mean age 66.6 ± 12.9 years; 61.7% male), those receiving the anti-inflammatory ONS (n = 165) achieved significantly greater increases in fat-free mass (Δ +1.20 vs. -0.85 kg; p = 0.022), skeletal muscle index (Δ +0.12 vs. -0.21 kg/m2; p = 0.022) and rectus femoris circumference by ultrasound (Δ +0.43 vs. -0.13 cm; p = 0.042) compared with controls (n = 101). Functional improvements were also superior: Chair stand repetitions increased significantly (Δ +0.90 vs. +0.03 times; p = 0.025), with a trend toward reduced Timed Up and Go time. Quality of life improved significantly across physical and mental domains in the anti-inflammatory group (e.g."
-    },
-    {
-     "rotulo": ", Vas",
-     "texto": "Δ +11.1 vs. -10.8; p < 0.001). After adjustment for baseline values, age, sex, GLIM severity, CRP and primary diagnosis, differences remained significant for SMI (0.10 kg/m2; 95% CI, 0.01-0.19), fat-free mass, muscle circumference, chair stand and EQ VAS (12.85 points; 95% CI, 5.61-20.08), but not for handgrip strength. Twelve-week mortality was higher with the anti-inflammatory ONS (11.5% vs. 4.95%; adjusted OR, 3.35; 95% CI, 1.06-13.81)."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "In this post hoc analysis, the use of an ONS enriched with EPA, DHA and EVOO, combined with physical activity and dietary counselling, was associated with greater gains in muscle mass, lower-limb strength and quality of life in patients with inflammation-associated DRM, but also with higher short-term mortality. Because residual confounding cannot be excluded, these findings are hypothesis-generating; randomized controlled trials with prespecified safety outcomes are needed."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43036224/",
-   "doi": "https://doi.org/10.1002/jcsm.70417",
-   "data": "2026-11-16T00:00:00+00:00",
-   "temas": [
-    "sarcopenia"
-   ],
-   "visto_em": "2026-11-16T11:13:33.551000+00:00"
-  },
-  {
-   "id": "pmid-43035891",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "ISarcoPRM-Defined Sarcopenia in Radiographic Axial Spondyloarthritis: Beyond Disease-Specific Clinical Factors",
-   "revista": "Am J Phys Med Rehabil",
-   "autores": "Başoluk BT, Bayram KB, Şengül İ et al.",
-   "tipo_estudo": "",
-   "destaque": "ISarcoPRM-defined sarcopenia was more frequent in men with r-axSpA than in age-matched male controls. Interpretation should consider the cross-sectional design, incomplete characterization of cumulative disease burden, and the potential influence of disease-related lower-extremity limitations and BMI adjustment within the ISarcoPRM algorithm.",
-   "resumo": [
-    {
-     "rotulo": "Objective",
-     "texto": "To determine the frequency of ISarcoPRM-defined sarcopenia in men with radiographic axial spondyloarthritis (r-axSpA) versus age-matched male controls and to assess associated disease-specific clinical characteristics."
-    },
-    {
-     "rotulo": "Design",
-     "texto": "In this single-center, cross-sectional study, 108 men with r-axSpA and 108 age-matched male controls were evaluated. ISarcoPRM-defined sarcopenia required reduced handgrip strength, prolonged Chair Stand Test (CST) time, or both, together with a low sonographic thigh adjustment ratio (sTAR). Conditional logistic regression assessed the association with r-axSpA; multivariable logistic regression examined associated factors within r-axSpA."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "ISarcoPRM-defined sarcopenia was significantly more frequent in men with r-axSpA than in controls (32.4% vs. 7.4%, P <0.001). The adjusted conditional model showed an association between r-axSpA and ISarcoPRM-defined sarcopenia, although imprecisely estimated (adjusted OR 16.4; 95% CI, 2.5-108.3; P=0.004). Within the r-axSpA group, older age and higher BMI were independently associated with ISarcoPRM-defined sarcopenia, whereas BASMI-lin and ASAS-HI were not independently associated in the adjusted model."
-    },
-    {
-     "rotulo": "Conclusion",
-     "texto": "ISarcoPRM-defined sarcopenia was more frequent in men with r-axSpA than in age-matched male controls. Interpretation should consider the cross-sectional design, incomplete characterization of cumulative disease burden, and the potential influence of disease-related lower-extremity limitations and BMI adjustment within the ISarcoPRM algorithm."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43035891/",
-   "doi": "https://doi.org/10.1097/PHM.0000000000003201",
-   "data": "2026-11-16T00:00:00+00:00",
-   "temas": [
-    "sarcopenia"
    ],
    "visto_em": "2026-11-16T11:13:33.551000+00:00"
   },
@@ -33814,45 +33870,6 @@
    "temas": [
     "obesidade",
     "tirzepatida"
-   ],
-   "visto_em": "2026-11-05T21:02:06.788010+00:00"
-  },
-  {
-   "id": "pmid-42956272",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Improving Materials for a Technology-Based Childhood Obesity Intervention for Hispanic/Latino Families in Rural Nebraska: Mixed Methods Usability Test",
-   "revista": "JMIR Form Res",
-   "autores": "Alves TF, Santos N, Rossi Squarcini CF et al.",
-   "tipo_estudo": "",
-   "destaque": "The UT results, combined with systematic documentation using FRAME, allowed us to identify and prioritize the adaptations needed to improve the intervention materials. These refinements will prepare the HFC intervention for implementation in a subsequent feasibility study.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "Childhood obesity remains a public health concern in the United States, disproportionately affecting Hispanic/Latino and rural populations. Despite this disparity, there is a lack of culturally relevant programs specifically designed to reach this population. To address this gap, our team culturally adapted a technology-based childhood obesity intervention, Hispanic Family Connections (HFC), targeting Hispanic/Latino families living in rural areas. The intervention comprises 2 main components: interactive voice response (IVR) calls and a workbook with at-home activities to promote family engagement."
-    },
-    {
-     "rotulo": "Objective",
-     "texto": "The objectives were to (1) evaluate the usability of the IVR calls and workbook included in the HFC intervention and (2) document and plan adaptations to these components using the FRAME (Framework for Reporting Adaptations and Modifications-Enhanced)."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "We conducted 5 mixed methods, task-based usability tests (UTs) using the think-aloud procedure. All 5 participants were women, self-identified as Hispanic/Latino, and were Spanish literate. Each participant completed 3 think-aloud tasks designed to evaluate the usability of the IVR calls and workbook chapters. Usability was assessed using the After-Scenario Questionnaire (ASQ) at the end of each task and the System Usability Scale (SUS) at the end of the UT session. All sessions were recorded, and data were organized into two primary categories: (1) quantitative results (ASQ and SUS) and (2) qualitative data (participants' comments and researchers' observations). Findings were compiled and analyzed following the 8 main domains of FRAME."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "For the workbook, ASQ scores showed a high level of ease in task completion (mean 1.1, SD 0.32), satisfaction with completion time (mean 1.0, SD 0.00), and satisfaction with support information (mean 1.5, SD 0.97). For the IVR calls, participants reported a higher level of ease in task completion (mean 1.0, SD 0.00), satisfaction with completion time (mean 1.0, SD 0.00), and satisfaction with support information (mean 1.2, SD 0.45). SUS results were positive for 80% (4/5) of participants, with an average usability score above the benchmark (mean 75.5, SD 15.04). Using FRAME, we identified and documented 30 suggestions for adaptations and improvements to the workbook and IVR calls. The majority of suggestions were content-related (n=26, 86.67%), with most focusing on tailoring/tweaking, or refining existing materials."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "The UT results, combined with systematic documentation using FRAME, allowed us to identify and prioritize the adaptations needed to improve the intervention materials. These refinements will prepare the HFC intervention for implementation in a subsequent feasibility study."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42956272/",
-   "doi": "https://doi.org/10.2196/84388",
-   "data": "2026-10-29T00:00:00+00:00",
-   "temas": [
-    "obesidade"
    ],
    "visto_em": "2026-11-05T21:02:06.788010+00:00"
   },
