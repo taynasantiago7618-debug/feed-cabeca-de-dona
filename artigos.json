@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-25T17:07:20.135686+00:00",
+ "atualizado_em": "2026-12-26T16:04:14.397320+00:00",
  "titulo": "Feed Científico Cabeça de Dona",
  "subtitulo": "Ciência nova, todo dia, sobre o que move a sua saúde",
  "temas": [
@@ -30,6 +30,64 @@
   }
  ],
  "artigos": [
+  {
+   "id": "pmid-43242394",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "A Reproducibility Audit of Skeletal Muscle Transcriptomes in Sarcopenia: Limited Gene-Level Generalizability and Method-Dependent Pathway Concordance",
+   "revista": "OMICS",
+   "autores": "Guo X, Wang P, Wang Y",
+   "tipo_estudo": "",
+   "destaque": "The source effect structure reproduced closely. The observed gene coverage and precision limit inference about effects in other cohorts and related phenotypes.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "We audited skeletal muscle transcriptomes from three source-study populations, two independent sarcopenia cohorts, and one cohort defined by Fried (pre-)frailty criteria. Nine of 10 frozen panel genes were testable in GSE226151 and two in GSE167186. Reimplementation recovered 178 of 179 published GSE111016 genes at a false discovery rate below 0.10, with genome-wide effect and rank correlations above 0.99. Age adjustment reduced threshold-positive genes from 413 to zero. Under conservative random-effects and directional partial-conjunction analyses, no gene met the prespecified multiplicity-controlled cross-cohort criterion. No testable panel gene survived Holm adjustment in either independent sarcopenia cohort. Supportive fast gene set enrichment analysis (fgsea) identified myogenesis and four related mitochondrial pathways, whereas primary correlation-adjusted mean rank gene set test (CAMERA) supported none, indicating method-dependent concordance. In GSE144304, all 10 genes were testable, and none passed Holm adjustment. Only Hallmark Allograft Rejection met the supportive fgsea criterion in the predicted direction, and CAMERA supported no pathway. The source effect structure reproduced closely. The observed gene coverage and precision limit inference about effects in other cohorts and related phenotypes."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43242394/",
+   "doi": "https://doi.org/10.1177/15578100261517985",
+   "data": "2026-12-26T00:00:00+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-12-26T16:04:14.397320+00:00"
+  },
+  {
+   "id": "pmid-43242395",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Association of Cognitive and Brain Reserve Proxies With High Cognitive Performance in Older Adults From South Korea",
+   "revista": "Psychogeriatrics",
+   "autores": "da Costa AB, Damián A, Chen D et al.",
+   "tipo_estudo": "",
+   "destaque": "Our results highlight the complexity of the proxies related to reserve in HPOA from diverse populations and the limitations of current approaches to their measurement.",
+   "resumo": [
+    {
+     "rotulo": "Objective",
+     "texto": "Brain and cognitive reserve describe certain individuals' resistance to clinical manifestations of cognitive decline despite pre-existing neuropathology. However, most studies on these concepts have been conducted in high-income countries in predominantly White and Western samples. The aim of this study was to evaluate brain and cognitive reserve proxies in high performing older adults (HPOA) compared to non-HPOA older adults in a South Korean sample from the Korean Brain Aging Study for the Early Diagnosis and Prediction of Alzheimer's Disease (KBASE)."
+    },
+    {
+     "rotulo": "Method",
+     "texto": "Participants were classified into two groups based on their cognitive performance. HPOA were defined as adults 70+ years of age with standardized memory residual > 1.35 SD and the standardized language, executive, and visuospatial residuals > -1.35 SD. Non-HPOA older adults were those who did not meet these criteria. Intracranial volume and regional brain volumes were used as proxies for brain reserve. Years of education were used as a proxy for cognitive reserve. Linear and logistic regression models were used to investigate the association of brain and cognitive reserve with high cognitive performance."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Among 245 participants of ages 70 years or older, mean age was 76.4 (SD 4.2) years, 45.3% were women, mean education was 10.8 (SD 5.1) years, and 17 participants were classified as HPOA. We found no statistically significant association of intracranial volume, grey matter volume, cortical thickness, and cortical volume with high cognitive performance. Hippocampal volume was not associated with HPOA status after multiplicity correction in the main analysis, but was significant after correction in the sensitivity analysis. More years of education were associated with better cognitive performance, but there was no interaction with HPOA status."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "Our results highlight the complexity of the proxies related to reserve in HPOA from diverse populations and the limitations of current approaches to their measurement."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43242395/",
+   "doi": "https://doi.org/10.1111/psyg.70259",
+   "data": "2026-12-26T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-12-26T16:04:14.397320+00:00"
+  },
   {
    "id": "pmid-43241279",
    "fonte": "PubMed",
@@ -118,6 +176,68 @@
     "tirzepatida"
    ],
    "visto_em": "2026-12-25T17:07:20.135686+00:00"
+  },
+  {
+   "id": "pmid-43241967",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Testing a Conceptual Model of Nurses' Practice Readiness: New Nurses' Occupational Self-Efficacy, Stress, Patient Safety Actions, and Resilience in the First 2 Years of Practice",
+   "revista": "Res Theory Nurs Pract",
+   "autores": "LaFond CM, Romero AM, Mullet M et al.",
+   "tipo_estudo": "",
+   "destaque": "Findings demonstrate the important role of resilience for new nurses for their level of stress and occupational self-efficacy. Additional interventional studies are needed to determine ways to better close the preparation-to-practice gap and support NGNs' stress during this critical time of their careers.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Background and Purpose: Hospitals are more often relying on new graduate nurses (NGNs) to fill vacancies and provide care for medically complex patients. Previous research overwhelmingly demonstrates that new nurses experience high levels of stress in their first years of employment due to discordance between their educational preparation and real-life practice demands. This stress impacts nurse retention, hospital costs, and may impact patient safety. This cross-sectional survey aimed to evaluate relationships proposed in a conceptual model of nurses' practice readiness, including their personal/professional demographics, occupational self-efficacy, resilience, stress, patient safety actions, and intent to leave their position or the profession. Methods: Nurses with 2 years of experience or less, working in three community hospitals, were recruited to complete an electronic survey. Statistical analyses included descriptive statistics, Pearson correlations, t test, χ², and Fisher's exact test. Results: A total of 91 nurses initiated the survey (38% response). Health care experience prior to becoming a nurse, higher occupational self-efficacy, and higher resilience were each associated with lower levels of stress. Nurses who intended to stay in their position in the next year reported significantly higher resilience and lower stress. There was no relationship between nurses' patient safety actions and the other study measures. Implications for Practice: Our findings supported some of the relationships proposed in the conceptual model. Findings demonstrate the important role of resilience for new nurses for their level of stress and occupational self-efficacy. Additional interventional studies are needed to determine ways to better close the preparation-to-practice gap and support NGNs' stress during this critical time of their careers."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43241967/",
+   "doi": "https://doi.org/10.1891/RTNP-2026-0004",
+   "data": "2026-12-25T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-26T16:04:14.397320+00:00"
+  },
+  {
+   "id": "pmid-43242065",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Systematic Review on Stressors among Nurses and the Effect of Occupational Stress on Physical and Mental Health of Nurses",
+   "revista": "Ann Afr Med",
+   "autores": "Adnan SA, Jamadar K, Adhyapak S",
+   "tipo_estudo": "",
+   "destaque": "Occupational stress among nurses is highly prevalent and has serious physical and psychological consequences. Organizational reforms, adequate staffing, supportive leadership, and structured stress-management interventions are essential to protect nurses' health and improve healthcare delivery.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Nursing is a demanding profession associated with significant occupational stress. Prolonged exposure to workplace stressors adversely affects nurses' physical health, mental wellbeing, job satisfaction, and quality of patient care. Understanding the nature of stressors and their health consequences is essential for developing effective interventions."
+    },
+    {
+     "rotulo": "Objective",
+     "texto": "The objective of this study is to systematically review the literature on occupational stressors among nurses and examine the effects of stress on their physical and mental health."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "A systematic review was conducted in accordance with Preferred Reporting Items for Systematic Reviews and Meta-Analyses 2020 guidelines. Electronic databases including PubMed, Google Scholar, Scopus, and CINAHL were searched for studies published between 2017 and 2023. Studies focusing on occupational stress among nurses and its physical or psychological outcomes were included. Data extraction and qualitative synthesis were performed."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Fourteen studies met the inclusion criteria. Nurses experienced moderate to high levels of occupational stress, primarily due to heavy workload, staff shortages, shift work, inadequate organizational support, and role conflict. Stress was associated with adverse physical health outcomes such as hypertension and altered autonomic function, and mental health outcomes including burnout, depression, anxiety, psychological distress, and sleep disturbances. Occupational stress was also negatively associated with job satisfaction and perceived quality of patient care."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "Occupational stress among nurses is highly prevalent and has serious physical and psychological consequences. Organizational reforms, adequate staffing, supportive leadership, and structured stress-management interventions are essential to protect nurses' health and improve healthcare delivery."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43242065/",
+   "doi": "https://doi.org/10.4103/aam.aam_153_26",
+   "data": "2026-12-25T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-26T16:04:14.397320+00:00"
   },
   {
    "id": "rss-https-www-sciencedaily-com-releases-2026-12-261218221310-htm",
@@ -1471,15 +1591,15 @@
    "id": "pmid-43234087",
    "fonte": "PubMed",
    "tipo_fonte": "artigo",
-   "titulo": "Acetyl CoA-Synthetase 2 Inhibition Promotes and Maintains Resilience to Social Stress",
+   "titulo": "Acetyl CoA-Synthetase 2 inhibition promotes and maintains resilience to social stress",
    "revista": "Neuropharmacology",
    "autores": "Arocho A, Bush BJ, Sebastian EJ et al.",
    "tipo_estudo": "",
-   "destaque": "Longitudinal tracking showed that these pro-resilient improvements were not only present immediately following the stressor but persisted after seven days. These findings demonstrate that mid-stress ACSS2 inhibition prevents social defeat-induced avoidance and exploratory deficits in male mice-potentially by promoting adaptive resilience or attenuating stressor memory-and position ACSS2 as a candidate target for mitigating the long-term behavioral consequences of chronic stress.",
+   "destaque": "Longitudinal tracking showed that these pro-resilient improvements were not only present immediately following the stressor but also persisted after seven days. These findings demonstrate that mid-stress ACSS2 inhibition prevents social defeat-induced avoidance and exploratory deficits in male mice-potentially by promoting adaptive resilience or attenuating stressor memory-and position ACSS2 as a candidate target for mitigating the long-term behavioral consequences of chronic stress.",
    "resumo": [
     {
      "rotulo": "",
-     "texto": "Chronic exposure to repeated social stressors contributes to the development of anxiety and depressive-related behavioral phenotypes. Identifying molecular pathways that can be targeted during stress exposure to bias behavioral outcomes toward resilience is therefore a major goal of neuropsychiatric research. This study investigated the behavioral impact of inhibiting Acetyl-CoA Synthetase Short Chain Family Member 2 (ACSS2), an enzyme that links cellular metabolism to epigenetic signaling, in a mouse model of chronic social defeat stress. To evaluate the therapeutic potential of ACSS2 inhibition, male mice were treated with either an ACSS2 inhibitor (ACSS2i) or vehicle starting at the midpoint of a 10-day defeat protocol. Behavioral assays revealed that ACSS2 inhibition exerted a potent, context-dependent pro-resilient effect. Specifically, ACSS2i-treated mice exhibited significantly higher social interaction scores and greater exploratory activity compared to vehicle-treated stressed controls following social defeat stress. Notably, these effects were observed exclusively in the stressed cohort, with no behavioral alterations detected in the handled or novel-cage-exposed control groups. Longitudinal tracking showed that these pro-resilient improvements were not only present immediately following the stressor but persisted after seven days. These findings demonstrate that mid-stress ACSS2 inhibition prevents social defeat-induced avoidance and exploratory deficits in male mice-potentially by promoting adaptive resilience or attenuating stressor memory-and position ACSS2 as a candidate target for mitigating the long-term behavioral consequences of chronic stress."
+     "texto": "Chronic exposure to repeated social stressors contributes to the development of anxiety and depressive-related behavioral phenotypes. Identifying molecular pathways that can be targeted during stress exposure to bias behavioral outcomes toward resilience is therefore a major goal of neuropsychiatric research. This study investigated the behavioral impact of inhibiting acetyl-CoA Synthetase Short Chain Family Member 2 (ACSS2), an enzyme that links cellular metabolism to epigenetic signaling, in a mouse model of chronic social defeat stress. To evaluate the therapeutic potential of ACSS2 inhibition, male mice were treated with either an ACSS2 inhibitor (ACSS2i) or vehicle starting at the midpoint of a 10-day defeat protocol. Behavioral assays revealed that ACSS2 inhibition exerted a potent, context-dependent pro-resilient effect. Specifically, ACSS2i-treated mice exhibited significantly higher social interaction scores and greater exploratory activity compared to vehicle-treated stressed controls following social defeat stress. Notably, these effects were observed exclusively in the stressed cohort, with no behavioral alterations detected in the handled or novel-cage-exposed control groups. Longitudinal tracking showed that these pro-resilient improvements were not only present immediately following the stressor but also persisted after seven days. These findings demonstrate that mid-stress ACSS2 inhibition prevents social defeat-induced avoidance and exploratory deficits in male mice-potentially by promoting adaptive resilience or attenuating stressor memory-and position ACSS2 as a candidate target for mitigating the long-term behavioral consequences of chronic stress."
     }
    ],
    "link": "https://pubmed.ncbi.nlm.nih.gov/43234087/",
@@ -1535,6 +1655,29 @@
     "estresse"
    ],
    "visto_em": "2026-12-24T17:05:35.161626+00:00"
+  },
+  {
+   "id": "pmid-43231550",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "A continuous cost-efficiency trade-off spectrum governs brain-wide communication and cognitive reconfiguration",
+   "revista": "Proc Natl Acad Sci U S A",
+   "autores": "Peng K, Luo Z, Zhuo Z et al.",
+   "tipo_estudo": "",
+   "destaque": "In major depressive disorder, this task-evoked shift was attenuated, suggesting reduced access to efficient communication regimes under cognitive demand. Together, these findings identify a continuous cost-efficiency spectrum underlying large-scale brain communication and advance the study of brain cost-efficiency trade-offs from static descriptions of single networks to dynamic positioning and reconfiguration along a common spectrum.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Flexible cognition requires the brain to balance efficient information transfer across distributed regions against communication cost, but how this balance is dynamically reconfigured as cognitive demand changes remains unclear. Here, we inferred whole-brain effective connectivity from fMRI within a framework that generates a family of data-consistent network solutions. This revealed a continuous cost-efficiency spectrum spanning distributed, high-efficiency regimes and localized, low-cost regimes. Resting-state effective connectivity lay near a knee of this spectrum and close to the best attainable cost-efficiency boundary, indicating an operating point with low cost and high efficiency while preserving additional communication properties that may be advantageous under complex functional demands. During cognitive tasks, brain networks shifted along the same spectrum toward higher-cost, higher-efficiency regimes, driven mainly by stronger between-network communication. In major depressive disorder, this task-evoked shift was attenuated, suggesting reduced access to efficient communication regimes under cognitive demand. Together, these findings identify a continuous cost-efficiency spectrum underlying large-scale brain communication and advance the study of brain cost-efficiency trade-offs from static descriptions of single networks to dynamic positioning and reconfiguration along a common spectrum."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43231550/",
+   "doi": "https://doi.org/10.1073/pnas.2612026123",
+   "data": "2026-12-23T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-12-26T16:04:14.397320+00:00"
   },
   {
    "id": "rss-https-www-sciencedaily-com-releases-2026-12-261221061308-htm",
@@ -4627,6 +4770,45 @@
    "visto_em": "2026-12-21T19:42:19.331614+00:00"
   },
   {
+   "id": "pmid-43213724",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Comparative effectiveness of glucagon-like peptide-1 receptor agonists and sodium-glucose transporter 2 inhibitors in the treatment of metabolic dysfunction-associated steatotic liver disease: a systematic review",
+   "revista": "Front Med (Lausanne)",
+   "autores": "Gu Z, Duan J, Shao Z et al.",
+   "tipo_estudo": "Revisão sistemática",
+   "destaque": "In patients with MASLD, GLP-1RA use may be associated with a lower risk of advanced hepatic complications, whereas SGLT2i use is associated with better renal preservation. Mortality and cardiovascular findings were less consistent, and tirzepatide findings should be considered agent-specific. Therapy should be individualized based on patients' organ-specific risk profiles.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "While glucagon-like peptide-1 receptor agonists (GLP-1RA) and sodium-glucose cotransporter-2 inhibitors (SGLT2i) are widely prescribed for type 2 diabetes, their comparative effectiveness in patients with metabolic dysfunction-associated steatotic liver disease (MASLD) remains poorly characterized."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "We systematically searched PubMed, Embase, Cochrane Library, and Web of Science from inception to February 22, 2026. Randomized controlled trials (RCTs) and cohort studies directly comparing GLP-1RA with SGLT2i in adults with MASLD were eligible. Outcomes included major adverse liver outcomes, hepatic decompensation events, hepatocellular carcinoma, all-cause mortality, cardiovascular events, and chronic kidney disease progression. Study quality was assessed using the Newcastle-Ottawa Scale. Given differences in populations, exposures, outcomes, and follow-up, we used structured narrative synthesis."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Nine cohort studies were included, and no eligible RCT was identified. Compared with SGLT2i, GLP-1RA use was associated with a lower risk of major adverse liver outcomes in three studies (hazard ratio [HR] range, 0.66-0.84), but one study evaluated tirzepatide rather than a conventional GLP-1RA. Findings for hepatic decompensation, cirrhosis, hepatocellular carcinoma, and all-cause mortality were mixed. Cardiovascular evidence was limited to two studies, with a favorable finding only for tirzepatide. GLP-1RA use was associated with higher risk of severe chronic kidney disease (CKD) or composite end-stage renal disease (HR range, 1.30-3.13), including both CKD and non-CKD subgroups."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "In patients with MASLD, GLP-1RA use may be associated with a lower risk of advanced hepatic complications, whereas SGLT2i use is associated with better renal preservation. Mortality and cardiovascular findings were less consistent, and tirzepatide findings should be considered agent-specific. Therapy should be individualized based on patients' organ-specific risk profiles."
+    },
+    {
+     "rotulo": "Systematic Review Registration",
+     "texto": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261425753, PROSPERO (CRD420261425753)."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43213724/",
+   "doi": "https://doi.org/10.3389/fmed.2026.1940741",
+   "data": "2026-12-20T00:00:00+00:00",
+   "temas": [
+    "tirzepatida"
+   ],
+   "visto_em": "2026-12-26T16:04:14.397320+00:00"
+  },
+  {
    "id": "rss-https-www-sciencedaily-com-releases-2026-12-261218015847-htm",
    "fonte": "ScienceDaily",
    "tipo_fonte": "noticia",
@@ -5587,6 +5769,41 @@
     "estresse"
    ],
    "visto_em": "2026-12-20T15:35:53.765133+00:00"
+  },
+  {
+   "id": "pmid-43208344",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Metabolic comorbidity burden and body-composition response to four standardized weight-management regimens in Chinese adults with obesity: a retrospective cohort study",
+   "revista": "Front Nutr",
+   "autores": "Lin Y, Du K, Tian J",
+   "tipo_estudo": "",
+   "destaque": "In Chinese adults with obesity, a higher number of concurrent metabolic comorbidities was associated with a slower rate of visceral fat reduction and with a different relative trajectory of the four weight-management regimens. The difference between pharmacotherapy and lifestyle intervention appeared larger in patients with the highest comorbidity burden, but this observation rests on a small number of patients and should be regarded as hypothesis-generating. Because inflammatory biomarkers were not measured, the hypothesis that comorbidity count acts as a marker of chronic low-grade inflammation remains unproven and requires direct testing with serial CRP, IL-6 and TNF-α measurements. Given the retrospective design and the short follow-up, these findings are exploratory and cannot support causal inference; confirmation in larger, prospectively followed cohorts is needed.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Obesity is frequently accompanied by multiple coexisting metabolic comorbidities such as type 2 diabetes/insulin resistance (T2DM/IR), non-alcoholic fatty liver disease (NAFLD), hyperuricemia and polycystic ovary syndrome (PCOS). Whether the cumulative number of these conditions, rather than any single diagnosis, is associated with the body-composition response to weight-management regimens is unknown. We examined whether the number of concurrent metabolic comorbidities was associated with longitudinal changes in visceral fat area (VFA) and skeletal muscle mass (SMM) across four standardized regimens, and whether it modified the relative response to pharmacotherapy."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "In this retrospective longitudinal cohort study, 173 unique patients contributing 634 clinical records were screened from a hospital weight-management database in Xiamen, China. Patients with at least two records were eligible (n = 170); 169 had complete disease and treatment coding and were classified into four mutually exclusive strata according to the number of concurrent metabolic comorbidities (T2DM/IR, PCOS, hyperuricemia and NAFLD), with any non-zero diagnosis code counted as positive. Four regimens were compared: (i) lifestyle intervention alone; (ii) lifestyle intervention plus once-weekly semaglutide (0.25 → 0.5 → 1.0 → 1.7-2.4 mg); (iii) lifestyle intervention plus once-weekly tirzepatide (2.5 → 5 → 7.5 → 10 mg); and (iv) lifestyle intervention plus once-weekly mazdutide (2 → 4 → 6 mg). All four groups received the identical structured, dietitian-led lifestyle intervention, so that the incremental contribution of each agent could be estimated against a common background. Linear mixed-effects models with patient-level random intercepts modeled changes in VFA and SMM as functions of time, regimen, comorbidity count and their interactions, adjusted for age, sex and baseline BMI. Analyses were performed on outcomes observed during actual follow-up; 12-month values were derived only as exploratory linear extrapolations and are not reported."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "The four strata comprised 45, 68, 46 and 11 patients with one, two, three and four comorbidities, respectively. Median follow-up was 3.17 months (IQR 2.05-4.34); five patients were followed for at least 365 days. The observed monthly reduction in VFA (all regimens combined) was 13.3 cm2/month in the one-comorbidity stratum and 7.9 cm2/month in the four-comorbidity stratum. In the adjusted model the comorbidity count × time interaction was significant (P < 0.0001), as was the treatment × count × time interaction (P = 0.0002); within-stratum treatment × time interactions were significant in all four strata (P = 0.033, 0.031, 0.006 and 0.007). The difference in the monthly VFA slope between any pharmacotherapy and lifestyle alone was largest in the four-comorbidity stratum (-13.3 cm2/month, 95% CI -18.5 to -8.1; n = 11) and smallest in the one- and two-comorbidity strata. In the age- and sex-adjusted model, the count × time interaction for SMM was significant (P = 0.003), but it attenuated after adjustment for baseline BMI and baseline SMM (P = 0.21-0.25); T2DM/IR status remained associated with greater SMM loss (P = 0.001). FPG, TG, LDL-C and SUA were analyzed descriptively because longitudinal records were sparse."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "In Chinese adults with obesity, a higher number of concurrent metabolic comorbidities was associated with a slower rate of visceral fat reduction and with a different relative trajectory of the four weight-management regimens. The difference between pharmacotherapy and lifestyle intervention appeared larger in patients with the highest comorbidity burden, but this observation rests on a small number of patients and should be regarded as hypothesis-generating. Because inflammatory biomarkers were not measured, the hypothesis that comorbidity count acts as a marker of chronic low-grade inflammation remains unproven and requires direct testing with serial CRP, IL-6 and TNF-α measurements. Given the retrospective design and the short follow-up, these findings are exploratory and cannot support causal inference; confirmation in larger, prospectively followed cohorts is needed."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43208344/",
+   "doi": "https://doi.org/10.3389/fnut.2026.2016589",
+   "data": "2026-12-18T00:00:00+00:00",
+   "temas": [
+    "tirzepatida"
+   ],
+   "visto_em": "2026-12-26T16:04:14.397320+00:00"
   },
   {
    "id": "pmid-43200037",
@@ -22560,72 +22777,6 @@
    "visto_em": "2026-12-03T12:14:15.786649+00:00"
   },
   {
-   "id": "pmid-43122964",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Implications of Cortisol in Cognitive Impairment Observed in Cancer Patients: A Systematic Review",
-   "revista": "Neuropsychobiology",
-   "autores": "Rodríguez-Ramos Á, Espejo-Siles R, Castillo-Miranda AB et al.",
-   "tipo_estudo": "Revisão sistemática",
-   "destaque": "Recent data suggest cortisol relates to CRCI; however, future research should standardize cognitive outcomes and cortisol assessment methods, and consider clinical, sociodemographic, and psychological factors that may modulate stress responses.",
-   "resumo": [
-    {
-     "rotulo": "Introduction",
-     "texto": "Cancer-related cognitive impairment (CRCI) is a frequent adverse effect observed in patients, but the underlying mechanisms are still unclear. Cortisol has been proposed as a potential contributor to CRCI, so the aim of this review was to systematically evaluate the evidence on the role of cortisol in CRCI."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "This review followed PRISMA guidelines and was registered in PROSPERO (CRD42024570561). The search was conducted in PubMed, Web of Science, SCOPUS, ProQuest, OSF PREPRINTS, OATD, NDLTD Global E-Theses and Dissertations, and EBSCO. Inclusion criteria were studies on adult cancer patients/survivors assessing cortisol and CRCI, published in English from inception to January 30, 2025. The risk of bias was analyzed with the Quality Assessment Tool for Observational Cohort and Cross-Sectional Studies, and a qualitative GRADE-like summary of the certainty of the evidence."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Twelve articles were finally included and analyzed using content analysis methods. Overall, findings suggest that altered diurnal cortisol rhythm (i.e., blunted cortisol secretion pattern) might be involved in CRCI; although results are inconsistent and the exact mechanisms remain unknown. Stress response associated to diagnosis, surgery, and life changes, as well as certain treatments, of cancer patients may contribute to dysregulated cortisol secretion, which in turn has been linked to CRCI. Additionally, personality traits and sociodemographic factors may act as mediators between cortisol release and CRCI."
-    },
-    {
-     "rotulo": "Conclusion",
-     "texto": "Recent data suggest cortisol relates to CRCI; however, future research should standardize cognitive outcomes and cortisol assessment methods, and consider clinical, sociodemographic, and psychological factors that may modulate stress responses."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43122964/",
-   "doi": "https://doi.org/10.1159/000553504",
-   "data": "2026-12-02T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-12-03T12:14:15.786649+00:00"
-  },
-  {
-   "id": "pmid-43122963",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Autonomic Nervous System Regulation in Women: Electrophysiological Signatures of Stress Reactivity across the Female Lifespan",
-   "revista": "Neuropsychobiology",
-   "autores": "Kazdağlı H, Altınoluk T",
-   "tipo_estudo": "Revisão",
-   "destaque": "By consolidating findings across key female life stages, this review highlights how hormonal modulation of ANS-brain interactions contributes to sex-specific stress profiles and psychiatric risk. We conclude that multimodal physiological assessment represents a promising research framework for characterizing women's stress physiology, while its translation into personalized prevention or intervention strategies requires further validation through standardized, longitudinal, and hormone-informed studies.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "Women exhibit distinct stress-response patterns shaped by dynamic interactions between ovarian hormones, the autonomic nervous system (ANS), and cortical stress-processing circuits. Across the female lifespan, hormonal transitions, including the menstrual cycle, pregnancy, postpartum period, perimenopause, and menopause, are associated with heightened vulnerability to mood and anxiety disorders, underscoring the need for sex-specific physiological frameworks. This narrative review synthesizes current evidence on how hormonal fluctuations modulate stress physiology in women, with a particular focus on noninvasive biomarkers derived from heart rate variability (HRV), electrodermal activity (EDA), and electroencephalography (EEG)."
-    },
-    {
-     "rotulo": "Summary",
-     "texto": "HRV emerges as a key marker of female stress reactivity, reflecting shifts in sympathetic-parasympathetic balance that vary across hormonal states and life stages. Estrogen is generally associated with enhanced vagal modulation and higher HRV, whereas progesterone and estrogen withdrawal are linked to reduced vagal modulation and relatively greater sympathetic activation, patterns that are especially pronounced during the luteal phase, pregnancy progression, postpartum, and menopause. Complementary measures provide additional insight: EDA indexes sympathetic arousal and captures hormonally driven changes in emotional reactivity, while EEG reflects cortical dynamics underlying affective style, cognitive control, and stress sensitivity. Current evidence suggests that multimodal HRV-EDA-EEG assessment may provide a more comprehensive physiological characterization of stress-related autonomic and cortical regulation by integrating complementary signals across central and peripheral systems. However, its clinical and predictive utility remains to be established in longitudinal, hormone-informed studies."
-    },
-    {
-     "rotulo": "Key Messages",
-     "texto": "By consolidating findings across key female life stages, this review highlights how hormonal modulation of ANS-brain interactions contributes to sex-specific stress profiles and psychiatric risk. We conclude that multimodal physiological assessment represents a promising research framework for characterizing women's stress physiology, while its translation into personalized prevention or intervention strategies requires further validation through standardized, longitudinal, and hormone-informed studies."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43122963/",
-   "doi": "https://doi.org/10.1159/000553294",
-   "data": "2026-12-02T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-12-03T12:14:15.786649+00:00"
-  },
-  {
    "id": "pmid-43122228",
    "fonte": "PubMed",
    "tipo_fonte": "artigo",
@@ -26492,24 +26643,6 @@
    "visto_em": "2026-11-26T10:54:57.560938+00:00"
   },
   {
-   "id": "rss-https-www-sciencedaily-com-releases-2026-11-261124055712-htm",
-   "fonte": "ScienceDaily",
-   "tipo_fonte": "noticia",
-   "titulo": "What is a thought made of? Why human consciousness may be beyond AI’s reach",
-   "revista": "",
-   "autores": "",
-   "tipo_estudo": "",
-   "destaque": "A new theory suggests that the brain may chemically encode and retrieve memories rather than relying solely on electrical signals. Researchers propose that interactions between brain cells and their molecular surroundings could help explain the intimate connection between memory, emotion, and thought. Their findings challenge the assumption that increasingly powerful computers could eventually develop human-like consciousness.",
-   "resumo": [],
-   "link": "https://www.sciencedaily.com/releases/2026/11/261124055712.htm",
-   "doi": "",
-   "data": "2026-11-25T04:30:54-05:00",
-   "temas": [
-    "cognicao"
-   ],
-   "visto_em": "2026-11-26T10:54:57.560938+00:00"
-  },
-  {
    "id": "pmid-43080012",
    "fonte": "PubMed",
    "tipo_fonte": "artigo",
@@ -26657,29 +26790,6 @@
    "data": "2026-11-25T00:00:00+00:00",
    "temas": [
     "tirzepatida"
-   ],
-   "visto_em": "2026-11-25T10:53:58.339822+00:00"
-  },
-  {
-   "id": "pmid-43080221",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Developmental Differences in False Belief Understanding: An ERP Study in Toddlers and Adults",
-   "revista": "Dev Sci",
-   "autores": "Li S, Grosso SS, Schuwerk T et al.",
-   "tipo_estudo": "",
-   "destaque": "Adults showed rapid neural differentiation when the protagonist's stated belief conflicted with reality, whereas toddlers showed later and more prolonged differentiation. These results suggest that neural processes supporting belief tracking may be functional early in development and may undergo protracted refinement, becoming more efficient and flexible with age and experience.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "False belief understanding is widely considered a reasonable way to test whether an individual has Theory of Mind, as it provides a robust measure of a child's ability to represent mental states that conflict with reality. However, the neural mechanisms supporting this ability and their maturation remain unclear. Here, we recorded event-related potentials (ERPs) to delineate real-time belief tracking in young toddlers (aged 33-36 months) compared with adults. Within a novel electrophysiological protocol, participants observed pictorial scenarios accompanied by spoken sentences detailing an agent's perspective, which was either concordant or discordant with reality. Brain responses were time-locked to the acoustic noun that specified the protagonist's belief. In adults, FB conditions elicited an early P300-like frontocentral and parieto-occipital modulation (300-500 ms), followed by an extended late positive component (800-1000 ms) indicative of sustained belief representation. Toddlers likewise demonstrated electrophysiological differentiation between true and false conditions, though this manifested as a delayed, prolonged response (600-1000 ms) spanning frontocentral and occipital sites. These findings reveal both developmental continuity and change in neural responses to explicitly stated belief information. Adults showed rapid neural differentiation when the protagonist's stated belief conflicted with reality, whereas toddlers showed later and more prolonged differentiation. These results suggest that neural processes supporting belief tracking may be functional early in development and may undergo protracted refinement, becoming more efficient and flexible with age and experience."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43080221/",
-   "doi": "https://doi.org/10.1111/desc.70315",
-   "data": "2026-11-25T00:00:00+00:00",
-   "temas": [
-    "cognicao"
    ],
    "visto_em": "2026-11-25T10:53:58.339822+00:00"
   },
@@ -30079,29 +30189,6 @@
    ],
    "link": "https://pubmed.ncbi.nlm.nih.gov/43043495/",
    "doi": "https://doi.org/10.1007/s00784-026-07271-2",
-   "data": "2026-11-17T00:00:00+00:00",
-   "temas": [
-    "sarcopenia"
-   ],
-   "visto_em": "2026-11-18T10:56:34.917001+00:00"
-  },
-  {
-   "id": "pmid-43042601",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Dietary inflammatory index and sarcopenia: a systematic review and meta-analysis",
-   "revista": "Crit Rev Food Sci Nutr",
-   "autores": "Vázquez-Lorente H, Gil-Vidal H, Calabuig-Montroy F et al.",
-   "tipo_estudo": "Revisão",
-   "destaque": "Greater dietary inflammatory potential was associated with confirmed sarcopenia, but predominantly cross-sectional evidence, heterogeneous longitudinal findings, and potential small-study effects limit causal interpretation. Clinical application is premature; prospective cohorts with repeated dietary assessment and standardized outcomes, and intervention trials, are needed.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Dietary inflammatory potential may be associated with sarcopenia, but evidence is heterogeneous. We systematically reviewed associations of the Dietary Inflammatory Index (DII) and energy-adjusted DII (E-DII) with sarcopenia-related outcomes in adults. PubMed, Embase, and Web of Science were searched through 31 August 2026. Random-effects meta-analyses prioritized confirmed sarcopenia. Forty-seven eligible studies were included; 16 contributed to quantitative syntheses and six were prospective. In eight cross-sectional studies, the highest versus lowest DII/E-DII category was associated with greater odds of confirmed sarcopenia (OR = 1.75, 95% CI 1.37-2.24; I2=38.5%; 95% prediction interval 1.03-2.99). Four studies contributed to per-unit analysis (OR = 1.37, 95% CI 1.25-1.51; I2=0%; prediction interval 1.12-1.68). Component-specific evidence extended to muscle strength and physical performance. Exploratory Egger regression indicated funnel-plot asymmetry; trim-and-fill attenuated the primary categorical OR to 1.48 (95% CI 1.24-1.77) and the broad categorical OR to 1.53 (95% CI 1.34-1.76). Certainty was very low. Greater dietary inflammatory potential was associated with confirmed sarcopenia, but predominantly cross-sectional evidence, heterogeneous longitudinal findings, and potential small-study effects limit causal interpretation. Clinical application is premature; prospective cohorts with repeated dietary assessment and standardized outcomes, and intervention trials, are needed."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43042601/",
-   "doi": "https://doi.org/10.1080/10408398.2026.2763295",
    "data": "2026-11-17T00:00:00+00:00",
    "temas": [
     "sarcopenia"
