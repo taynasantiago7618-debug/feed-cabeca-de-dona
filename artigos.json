@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-26T16:04:14.397320+00:00",
+ "atualizado_em": "2026-12-27T16:50:44.972509+00:00",
  "titulo": "Feed Científico Cabeça de Dona",
  "subtitulo": "Ciência nova, todo dia, sobre o que move a sua saúde",
  "temas": [
@@ -87,6 +87,196 @@
     "cognicao"
    ],
    "visto_em": "2026-12-26T16:04:14.397320+00:00"
+  },
+  {
+   "id": "pmid-43243313",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Real-world exploration of a digital model of care to manage excess weight (RENEW): protocol for a pragmatic non-randomised controlled trial in south-east London",
+   "revista": "BMJ Open",
+   "autores": "Canfell OJ, Dalrymple K, Buylova A et al.",
+   "tipo_estudo": "",
+   "destaque": "This study addresses UK National Institute for Health and Care Excellence (NICE) evidence gaps and will contribute real-world evidence to guide services for individuals living with obesity. ISRCTN - The UK's Clinical Study Registry (ISRCTN18398308); ClinicalTrials.gov (NCT07283978).",
+   "resumo": [
+    {
+     "rotulo": "Introduction",
+     "texto": "Obesity rates in the UK are among the highest globally, and access to specialist weight management services is limited and inequitable. Digital health interventions could improve care access, yet evidence demonstrating their real-world clinical and/or cost-effectiveness remains limited. This study aims to evaluate the clinical and cost-effectiveness of a digital weight management programme (Roczen) for adults accessing National Health Service (NHS) specialist care in south-east London."
+    },
+    {
+     "rotulo": "Methods And Analysis",
+     "texto": "This is a real-world, pragmatic, non-randomised controlled trial assessing the impact of a digital weight management programme on (a) weight loss and (b) weight maintenance. For weight loss, individuals eligible but waiting for specialist care will be offered Roczen access for 12 months and contemporaneous quasi-controls are individuals starting conventional specialist care. For weight maintenance, individuals completing specialist care will be offered Roczen access for 12 months and quasi-controls are per standard care (discharged to primary care and weight-related data routinely collected at 12 months). Historical patient data (n~4500) will provide additional control data for both weight loss and weight maintenance pathways. Co-primary outcomes at 12 months are percentage body weight change and health-related quality of life. For sufficient power to detect a 5% difference in body weight, recruitment of 967 patients in each study component will be required to achieve 290 individuals completing at 12 months. Secondary outcomes are feasibility (acceptability, uptake and retention) and predictors of success. Qualitative interviews will explore patient and clinician experience."
+    },
+    {
+     "rotulo": "Ethics And Dissemination",
+     "texto": "Approval was obtained from the East of England-Cambridge East Research Ethics Committee and the NHS Health Research Authority (reference: 25/EE/0191). Our findings will be disseminated through patient, NHS and public communication channels, the Health Innovation Network, media outlets and collaboration with advocacy groups including the Obesity Empowerment Network and Obesity Health Alliance. This study addresses UK National Institute for Health and Care Excellence (NICE) evidence gaps and will contribute real-world evidence to guide services for individuals living with obesity."
+    },
+    {
+     "rotulo": "Trial Registration Number",
+     "texto": "ISRCTN - The UK's Clinical Study Registry (ISRCTN18398308); ClinicalTrials.gov (NCT07283978)."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43243313/",
+   "doi": "https://doi.org/10.1136/bmjopen-2026-126753",
+   "data": "2026-12-26T00:00:00+00:00",
+   "temas": [
+    "obesidade"
+   ],
+   "visto_em": "2026-12-27T16:50:44.972509+00:00"
+  },
+  {
+   "id": "pmid-43242701",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "The emerging role of artificial intelligence in cardiac transplantation",
+   "revista": "Curr Opin Organ Transplant",
+   "autores": "Price SJ, LaGalbo SA, Topkara VK",
+   "tipo_estudo": "Revisão",
+   "destaque": "However, limitations including retrospective study designs, limited external validation, data heterogeneity, algorithmic bias, interpretability, and workflow integration remain important barriers. Prospective multicenter studies are needed to establish clinical utility and determine how AI can best complement multidisciplinary transplant expertise.",
+   "resumo": [
+    {
+     "rotulo": "Purpose Of Review",
+     "texto": "Artificial intelligence (AI) is increasingly being integrated into cardiovascular medicine and has the potential to transform heart transplantation by enabling more comprehensive analysis of complex, multimodal clinical data. This review summarizes emerging applications of AI across donor evaluation, recipient risk assessment, and posttransplant management."
+    },
+    {
+     "rotulo": "Recent Findings",
+     "texto": "Machine learning and deep learning approaches have demonstrated potential for automated assessment of donor cardiac function, coronary artery disease, donor-recipient size matching, and immunologic compatibility. In transplant recipients, AI models have been applied to predict mortality, graft failure, primary graft dysfunction, and outcomes associated with frailty and sarcopenia. Large language models may facilitate extraction of psychosocial risk factors from clinical documentation, while AI-enabled ECG, echocardiographic, and histopathologic analysis may improve detection and assessment of cardiac allograft rejection."
+    },
+    {
+     "rotulo": "Summary",
+     "texto": "AI has the potential to improve risk stratification, diagnostic accuracy, efficiency, and individualized decision-making throughout the transplantation process. However, limitations including retrospective study designs, limited external validation, data heterogeneity, algorithmic bias, interpretability, and workflow integration remain important barriers. Prospective multicenter studies are needed to establish clinical utility and determine how AI can best complement multidisciplinary transplant expertise."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43242701/",
+   "doi": "https://doi.org/10.1097/MOT.0000000000001326",
+   "data": "2026-12-26T00:00:00+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-12-27T16:50:44.972509+00:00"
+  },
+  {
+   "id": "pmid-43243265",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Net skeletal effects of GLP-1-based therapy: Direct action, indirect pathways and clinical context",
+   "revista": "Metabolism",
+   "autores": "Ma J, Liu H, Guo J et al.",
+   "tipo_estudo": "Revisão",
+   "destaque": "Current evidence does not establish uniform skeletal protection or toxicity across therapies. Osteoporosis assessment and treatment should follow established guidelines.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Therapies targeting glucagon-like peptide-1 (GLP-1) receptors improve metabolic health and reduce body weight, but skeletal effects vary across populations and outcomes. Evidence is assessed by distinguishing direct bone-cell receptor action, systemic mediation and the overall treatment effect in a defined clinical setting. Functional endogenous GLP-1 receptors remain insufficiently demonstrated in mature human bone cells. Animal receptor deletion, central administration and microbial rescue experiments address different causal questions and do not establish the corresponding mechanisms in humans. Clinical trials report bone-turnover and bone-density changes that differ with population, weight loss and exercise; bone fracture analyses remain inconsistent. Combination trials report less lean-mass loss without consistent preservation of bone density or improvement in strength. Muscle function, falls and bone fractures require separate assessment. The net skeletal effect is the overall treatment effect on a specified outcome, against a stated comparator and during a defined treatment period. Four priorities could resolve the main uncertainties: functional receptor validation in mature human bone cells, adult lineage-specific receptor perturbation, prospective studies separating drug effects from weight-loss mediation, and adequately powered fracture trials. Current evidence does not establish uniform skeletal protection or toxicity across therapies. Osteoporosis assessment and treatment should follow established guidelines."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43243265/",
+   "doi": "https://doi.org/10.1016/j.metabol.2026.156910",
+   "data": "2026-12-26T00:00:00+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-12-27T16:50:44.972509+00:00"
+  },
+  {
+   "id": "pmid-43243136",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Sarcopenia is associated with lower muscle power and greater power loss during knee-extensor dynamic contractions in older individuals",
+   "revista": "Exp Gerontol",
+   "autores": "Colosio M, Gatti M, Pastorio E et al.",
+   "tipo_estudo": "",
+   "destaque": "Pre-sarcopenia was already characterized by muscle weakness and slower torque development; sarcopenia was additionally characterized by lower work capacity and a greater loss of power during repeated high-velocity contractions. These exploratory findings suggest a progressive impairment of neuromuscular function along the sarcopenia continuum, potentially amplifying functional limitations in daily life.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Sarcopenia is characterized by an exacerbated age-related decline in muscle mass and muscle strength and represents a major burden for modern society, leading to increased risk of falls and loss of independence and impaired performance fatigability. Sixty-eight older individuals were divided into three groups: thirty-two non-sarcopenic (NS; 74 ± 4 years), twenty-two pre-sarcopenic (PS; 75 ± 4 years) and fourteen sarcopenic (S; 81 ± 5 years). With a knee extensor dynamometer, we evaluated the maximal voluntary isometric contraction (MVIC) and the rate of torque development (RTD). Additionally, 80 concentric knee-extensor contractions with a load of 20% of MVIC torque were performed at maximal-velocity. Absolute mechanical power output was measured during exercise. Before (PRE), at the start (initial), at the end (final), and immediately after (POST) the dynamic fatiguing exercise, MVIC torque, power, voluntary activation (VA), and contractile properties (Twpot) were assessed. Total work was estimated from concentric power output and contraction duration. The effect of sarcopenia stage on each outcome was tested with a separate univariate analysis of covariance (ANCOVA), including age and sex as covariates. The pre-to-post response to the dynamic fatiguing exercise was tested by ANCOVA with the natural logarithm of the POST value as dependent variable, the logarithm of the corresponding PRE value as covariate, sarcopenia stage as between-subject factor, and age and sex as additional covariates. S and PS showed significantly lower MVIC torque PRE and initial power compared to NS, and a lower RTD (50-100 ms). Total work performed during dynamic exercise was lower in S (1.9 ± 0.2 kJ) and PS (2.3 ± 0.1 kJ) than NS (2.7 ± 0.1 kJ; P ≤ 0.019). POST MVIC, VA and Twpot, adjusted for PRE values, did not differ among groups (all P > 0.7), whereas final power was 17% lower in S than in NS (P = 0.012) and 15% lower than in PS (P = 0.024). Pre-sarcopenia was already characterized by muscle weakness and slower torque development; sarcopenia was additionally characterized by lower work capacity and a greater loss of power during repeated high-velocity contractions. These exploratory findings suggest a progressive impairment of neuromuscular function along the sarcopenia continuum, potentially amplifying functional limitations in daily life."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43243136/",
+   "doi": "https://doi.org/10.1016/j.exger.2026.113435",
+   "data": "2026-12-26T00:00:00+00:00",
+   "temas": [
+    "sarcopenia"
+   ],
+   "visto_em": "2026-12-27T16:50:44.972509+00:00"
+  },
+  {
+   "id": "pmid-43243315",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Do QT-prolonging medications cause major adverse cardiac events (QTP-MACE)? Protocol for an electronic medical record platform observational study",
+   "revista": "BMJ Open",
+   "autores": "Holbrook A, Verma A, Ma J et al.",
+   "tipo_estudo": "Estudo observacional",
+   "destaque": "It will be disseminated through publications and presentations, through our network of hospital medication safety and clinical informatics committees, and through Epic Vendor Services portal. NCT07374263.",
+   "resumo": [
+    {
+     "rotulo": "Introduction",
+     "texto": "28 non-cardiology medications from multiple families costing more than $13 billion annually in Canada are categorised as 'Known' QT-prolonging medications (QTPmeds) based on low levels of evidence. The association between these and relevant major adverse cardiac events (MACE) is controversial. Meanwhile, QTPmeds-related warnings are ubiquitous in every healthcare setting, triggering 'hard stop' disruptive alerts to front line clinicians. Poor-quality medication safety alerts are increasingly recognised as a source of inferior patient care and provider burnout. Our objectives are to investigate whether exposure to one or more 'Known' QTPmed is associated with an increased risk of MACE after adjusting for confounders, and to identify predictors and their relative importance for QTPmeds-associated MACE."
+    },
+    {
+     "rotulo": "Methods And Analysis",
+     "texto": "We plan a cohort study using the Epic-Dovetale and GEMINI hospital electronic medical record data repository (N >1 million) comparing patients exposed to Known QTPmeds to those not exposed during a hospitalisation and their relative occurrence of QTP-related MACE. In addition, we will estimate the time-varying hazard of MACE for patients with periods of Known QTPmed exposure and non-exposure during the same hospitalisation. The MACE primary outcome is any of death, non-fatal cardiac arrest, ventricular arrhythmias or syncope. A second analysis will use machine learning algorithms to predict QTPmeds-associated MACE and determine the relative importance of each predictor."
+    },
+    {
+     "rotulo": "Ethics And Dissemination",
+     "texto": "The study has been approved by our research ethics committees. It will be disseminated through publications and presentations, through our network of hospital medication safety and clinical informatics committees, and through Epic Vendor Services portal."
+    },
+    {
+     "rotulo": "Trial Registration Number",
+     "texto": "NCT07374263."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43243315/",
+   "doi": "https://doi.org/10.1136/bmjopen-2026-124321",
+   "data": "2026-12-26T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-27T16:50:44.972509+00:00"
+  },
+  {
+   "id": "pmid-43242902",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Unseen Harm: The Lasting Impact of Microaggressions on OB/GYN Trainees",
+   "revista": "J Surg Educ",
+   "autores": "Jones Pullins ME, Young OM, Miller VE et al.",
+   "tipo_estudo": "",
+   "destaque": "Non-White fellows, residents, and medical students more commonly experienced microaggressions on an academic L&D unit compared to White colleagues, with specific patterns identified among different training levels. Interviews underscored lasting impacts on confidence, emotional well-being, and decisions to practice obstetrics. Targeted interventions are needed to foster an inclusive, psychologically safe learning environment on L&D units.",
+   "resumo": [
+    {
+     "rotulo": "Objective",
+     "texto": "To assess the prevalence of racial and ethnic microaggressions among OB/GYN trainees using a modified Revised 28-Item Racial and Ethnic Microaggressions Scale (R28REMS) and to explore trainees' broader experiences through qualitative interviews. Specifically, we sought to identify the most frequently reported microaggressions, examine their impact on trainee well-being, and explore experiences related to other dimensions of identity, including gender."
+    },
+    {
+     "rotulo": "Design",
+     "texto": "We conducted a mixed-methods study using the Revised 28-Item Racial and Ethnic Microaggressions Scale (R28REMS), a validated self-report instrument assessing the frequency and impact of racial and ethnic microaggressions, alongside semi-structured qualitative interviews. Quantitative data were analyzed descriptively, while qualitative data were analyzed using an iterative phenomenological approach for thematic analysis."
+    },
+    {
+     "rotulo": "Setting",
+     "texto": "Academic labor and delivery (L&D) unit from July 2024 to February 2025."
+    },
+    {
+     "rotulo": "Participants",
+     "texto": "73 OB/GYN trainees, including medical students, residents, and fellows, completed the R28REMS survey. 15 trainees participated in semi-structured interviews to further explore their experiences with racial and ethnic microaggressions in the clinical learning environment."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Of the 73 OB/GYN trainees who participated, 41 (56.2%) were residents/fellows and 32 (43.8%) were medical students. Among the 71 respondents with complete race data, 29 (40.8%) identified as non-White. Non-White trainees endorsed markedly more microaggressions than White trainees, with a mean of 4.86 endorsed items compared with 0.79 (mean difference 4.08, 95% CI 2.50, 5.65), and higher mean total R28REMS scores (0.49 vs 0.05; mean difference 0.44, 95% CI 0.21, 0.66).Among non-White medical students, the most frequently reported microaggressions were assumptions of similarity and microinvalidations. Among non-White residents/fellows, the most common were assumptions of inferiority and assumptions of similarity. Fifteen semi-structured interviews revealed microaggressions had emotional consequences for medical trainees, including feelings of inferiority and self-doubt. Participants described these experiences impacting confidence, influencing career trajectories, and reflecting missed opportunities for allyship/inclusion."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "Non-White fellows, residents, and medical students more commonly experienced microaggressions on an academic L&D unit compared to White colleagues, with specific patterns identified among different training levels. Interviews underscored lasting impacts on confidence, emotional well-being, and decisions to practice obstetrics. Targeted interventions are needed to foster an inclusive, psychologically safe learning environment on L&D units."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43242902/",
+   "doi": "https://doi.org/10.1016/j.jsurg.2026.104310",
+   "data": "2026-12-26T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-27T16:50:44.972509+00:00"
   },
   {
    "id": "pmid-43241279",
@@ -1678,6 +1868,53 @@
     "cognicao"
    ],
    "visto_em": "2026-12-26T16:04:14.397320+00:00"
+  },
+  {
+   "id": "pmid-43231482",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "GLP-1 RAs vs Medications for Alcohol Use Disorder and Alcohol-Related ED Visits and Hospitalizations",
+   "revista": "JAMA Netw Open",
+   "autores": "Wallach JD, Swarna KS, Correia LCL et al.",
+   "tipo_estudo": "",
+   "destaque": "In this comparative effectiveness study of adults with AUD and T2D, GLP-1 RA initiation was associated with a lower risk of ED visits or hospitalizations for acute effects of alcohol; however, these associations were likely due to confounding by indication.",
+   "resumo": [
+    {
+     "rotulo": "Importance",
+     "texto": "Glucagon-like peptide-1 receptor agonist (GLP-1 RA) therapies have emerged as a potential treatment for alcohol use disorder (AUD). However, it is unclear whether GLP-1 RAs are more effective than medications approved by the US Food and Drug Administration (FDA) for the treatment of AUD, particularly among individuals with type 2 diabetes (T2D), who are frequently prescribed GLP-1 RAs."
+    },
+    {
+     "rotulo": "Objective",
+     "texto": "To evaluate the comparative effectiveness of GLP-1 RAs vs FDA-approved medications for AUD (MAUD) on alcohol-related emergency department (ED) visits or hospitalizations."
+    },
+    {
+     "rotulo": "Design, Setting, And Participants",
+     "texto": "This comparative effectiveness study used target trial emulation methods and deidentified administrative data from the Optum Labs Data Warehouse from January 2017 through December 2024. The database includes medical and pharmacy claims for commercial insurance and Medicare Advantage enrollees. Participants were adults aged at least 18 years with diagnoses of AUD and T2D who initiated treatment with GLP-1 RAs or FDA-approved MAUD. Data were analyzed from November 3, 2025, through October 7, 2026."
+    },
+    {
+     "rotulo": "Exposures",
+     "texto": "GLP-1 RA-based treatment (dulaglutide, exenatide, liraglutide, lixisenatide, semaglutide, or tirzepatide) or MAUD (naltrexone, acamprosate, or disulfiram) with or without second-line T2D medications (dipeptidyl peptidase-4 inhibitors, sodium-glucose cotransporter 2 inhibitors, thiazolidinediones, sulfonylureas). As a sensitivity analysis, other second-line T2D medications were compared with MAUD. Randomization was emulated using overlap weighting to balance sociodemographic and clinical factors."
+    },
+    {
+     "rotulo": "Main Outcomes And Measures",
+     "texto": "The coprimary outcomes were ED visits or hospitalizations for acute effects of alcohol and for alcohol-attributable diseases. Risk ratios (RRs) at 2 years with 95% CIs were estimated using weighted Kaplan-Meier methods."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Among 2692 individuals (mean [SD] age, 59.1 [11.4] years; 1968 [73.1%] men) with AUD and comorbid T2D, 1076 initiated GLP-1 RAs (40.0%) and 1616 initiated FDA-approved MAUD (60.0%). Of MAUD initiators, 431 (26.7%) had filled a second-line T2D medication before the index date. In intention-to-treat analyses, GLP-1 RA initiation, compared with MAUD with second-line T2D medications, was associated with a lower risk of ED visits or hospitalizations for acute effects of alcohol (risk ratio [RR], 0.65 [95% CI, 0.42-0.96]; P = .04) but not alcohol-attributable diseases (RR, 0.56 [95% CI, 0.23-1.36]; P = .21). These findings were consistent when second-line T2D medications were not included. Sensitivity analyses showed similar risk reductions for second-line T2D medications compared with MAUD for acute effects of alcohol (RR, 0.53 [95% CI, 0.41-0.68]; P < .001) but not alcohol-attributable diseases (RR, 1.03 [95% CI, 0.62-1.70]; P = .91)."
+    },
+    {
+     "rotulo": "Conclusions And Relevance",
+     "texto": "In this comparative effectiveness study of adults with AUD and T2D, GLP-1 RA initiation was associated with a lower risk of ED visits or hospitalizations for acute effects of alcohol; however, these associations were likely due to confounding by indication."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43231482/",
+   "doi": "https://doi.org/10.1001/jamanetworkopen.2026.50639",
+   "data": "2026-12-23T00:00:00+00:00",
+   "temas": [
+    "tirzepatida"
+   ],
+   "visto_em": "2026-12-27T16:50:44.972509+00:00"
   },
   {
    "id": "rss-https-www-sciencedaily-com-releases-2026-12-261221061308-htm",
@@ -8547,6 +8784,29 @@
    "visto_em": "2026-12-19T15:24:04.890460+00:00"
   },
   {
+   "id": "pmid-43198421",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Acute doxycycline, alone or associated with cannabidiol or S-ketamine, exerts rapid and long-lasting antidepressant-like effects and counteracts S-ketamine psychomotor side effects",
+   "revista": "J Psychiatr Res",
+   "autores": "Sales AJ, Pedrazzi JFC, Silveira JR et al.",
+   "tipo_estudo": "",
+   "destaque": "Doxycycline (5 mg/kg), but not CBD, attenuated ketamine-induced locomotor sensitization when administered on ketamine treatment day 1 (p < 0.05). These findings support doxycycline as an adjunct to rapid-acting antidepressants, although its behavioral effects were not consistently accompanied by changes in the molecular markers investigated.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "Doxycycline, cannabidiol (CBD), and S-ketamine have shown antidepressant-like effects, although their combined effects and molecular correlates of doxycycline remain unclear. This study investigated rapid and sustained effects of doxycycline alone or combined with subeffective doses of CBD or S-ketamine in mice under chronic unpredictable stress (CUS). Assessments included the sucrose preference test (SPT), elevated plus maze (EPM), and forced swim test (FST). Synaptic plasticity-related proteins (BDNF, SYP, and PSD-95) and matrix metalloproteinase-9 (MMP-9) were assessed in the prefrontal cortex (PFC) and hippocampus (HIP). Doxycycline (50 mg/kg), CBD (20 mg/kg), and S-ketamine (10 mg/kg), administered on CUS days 8 and 21, attenuated stress-induced reductions in sucrose preference and increases in FST immobility (p < 0.05). Doxycycline (30 mg/kg) combined with S-ketamine (5 mg/kg) prevented and reversed the reduction in sucrose preference (p < 0.01) and improved behavioral scores (p < 0.05). Doxycycline (30 mg/kg) combined with CBD (10 mg/kg) reduced FST immobility and prevented, but did not reverse, the reduction in sucrose preference (p < 0.01). Doxycycline did not reverse CUS-induced reductions in PSD-95 expression in the PFC or SYP expression in the HIP. It attenuated the increase in conjugated MMP-9 in the PFC (p = 0.02), but did not significantly affect total MMP-9 enzymatic activity. Doxycycline (5 mg/kg), but not CBD, attenuated ketamine-induced locomotor sensitization when administered on ketamine treatment day 1 (p < 0.05). These findings support doxycycline as an adjunct to rapid-acting antidepressants, although its behavioral effects were not consistently accompanied by changes in the molecular markers investigated."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43198421/",
+   "doi": "https://doi.org/10.1016/j.jpsychires.2026.12.029",
+   "data": "2026-12-16T00:00:00+00:00",
+   "temas": [
+    "estresse"
+   ],
+   "visto_em": "2026-12-27T16:50:44.972509+00:00"
+  },
+  {
    "id": "pmid-43187853",
    "fonte": "PubMed",
    "tipo_fonte": "artigo",
@@ -9723,6 +9983,64 @@
     "estresse"
    ],
    "visto_em": "2026-12-23T17:05:05.847965+00:00"
+  },
+  {
+   "id": "pmid-43192485",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Design, synthesis, and biological evaluation of aromatic tertiary amine derivatives as selective BChE inhibitors",
+   "revista": "Eur J Med Chem",
+   "autores": "Jiang Y, Wang Q, Zhang A et al.",
+   "tipo_estudo": "",
+   "destaque": "Moreover, in mice, they were well tolerated at 500 mg/kg, penetrated the blood-brain barrier (BBB), alleviated cognitive deficits, and lowered brain Aβ1-42 and IFN-γ while restoring ACh. Overall, C08-1021 and C08-1024, especially C08-1024, are druggability-improved BChE inhibitor leads for AD.",
+   "resumo": [
+    {
+     "rotulo": "",
+     "texto": "In advanced Alzheimer's disease (AD), selective butyrylcholinesterase (BChE) inhibition helps elevate acetylcholine (ACh) and ameliorate cognitive decline. Although our prior lead 17c showed potent BChE inhibition, its poor fasted state simulated intestinal fluid (FaSSIF) solubility and high lipophilicity limited druggability. Systematic optimization of 17c yielded C08-1021 (hBChE IC50 = 31 ± 8 nM) and C08-1024 (hBChE IC50 = 34 ± 9 nM), which maintained nanomolar hBChE potency and high AChE selectivity while markedly improving FaSSIF solubility (64 and 206 μM) and tuning octanol-water partition coefficient (log P) (4.7 and 3.8). Both acted as reversible mixed-type inhibitors, showed favorable neural cytocompatibility, neuroprotection, and modest Aβ1-42 aggregation inhibition, and achieved acceptable oral bioavailability (F) in rats. Moreover, in mice, they were well tolerated at 500 mg/kg, penetrated the blood-brain barrier (BBB), alleviated cognitive deficits, and lowered brain Aβ1-42 and IFN-γ while restoring ACh. Overall, C08-1021 and C08-1024, especially C08-1024, are druggability-improved BChE inhibitor leads for AD."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43192485/",
+   "doi": "https://doi.org/10.1016/j.ejmech.2026.119624",
+   "data": "2026-12-15T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-12-27T16:50:44.972509+00:00"
+  },
+  {
+   "id": "pmid-43192448",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Objective and subjective cognitive dysfunction in outpatients with schizophrenia in a Latin-American middle-income country: Actionable associations with illness severity, poor insight, medical comorbidities and benzodiazepine use",
+   "revista": "J Psychiatr Res",
+   "autores": "Ramirez J, Tavella D, Corral R et al.",
+   "tipo_estudo": "",
+   "destaque": "Cognitive impairment was highly prevalent and associated with illness severity, medical comorbidity, older age, and benzodiazepine use. Subjective and objective measures were unrelated, supporting their complementary role in routine care.",
+   "resumo": [
+    {
+     "rotulo": "Objective",
+     "texto": "To estimate the prevalence of objective and subjective cognitive impairment in outpatients with schizophrenia in Argentina, a middle-income country, and identify clinical, sociodemographic, and treatment correlates."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "Cross-sectional study of adult outpatients with schizophrenia. Cognitive function was assessed using the Digit Symbol Substitution Test (DSST) and the Cognition Self-Assessment Rating Scale (C-SARS). Psychopathology was measured with the Positive and Negative Syndrome Scale (PANSS) and Calgary Depression Scale for Schizophrenia. Bivariate and multivariable backward elimination linear and logistic regression models examined correlates of cognitive performance, including severe objective impairment (DSST z-score ≤-4) and moderate-to-severe subjective impairment (C-SARS ≥13). Agreement was assessed using Bland-Altman analysis and Cohen's κ."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Among 175 outpatients (age 42.4 ± 13.5 years; 96.0% male), mean DSST score was 24.5 ± 11.5, with 62.9% showing severe impairment. Lower DSST performance was associated with unemployment (β = -6.40, 95%CI = -10.8,-2.0), benzodiazepine use (β = -3.22, 95%CI = -6.32,-0.12), poorer insight (β = -2.00, 95%CI = -2.40,-0.58, more psychiatric hospitalizations (β = -1.48, 95%CI = -2.45,-0.52, p = 0.003), and older age (β = -0.13, 95%CI = -0.025,-0.02), (R2 = 0.237). Severe objective impairment was associated with higher total PANSS score (OR = 1.05, 95%CI = 1.01-1.10, p = 0.008) and older age (OR = 1.04, 95%CI = 1.00-1.09, p = 0.036) (R2 = 0.143). Higher C-SARS scores were associated with medical comorbidities (β = 5.23, 95%CI = 0.72-9.97, p = 0.023) and benzodiazepine use (β = 5.51, 95%CI = 1.06-9.97, p = 0.016 (R2 = 0.07) (R2 = 0.07), while moderate-to-severe subjective impairment was associated with medical comorbidities (OR = 1.36, 95%CI = 1.07-1.72, p = 0.012). Agreement between measures was negligible (κ = -0.01)."
+    },
+    {
+     "rotulo": "Conclusions",
+     "texto": "Cognitive impairment was highly prevalent and associated with illness severity, medical comorbidity, older age, and benzodiazepine use. Subjective and objective measures were unrelated, supporting their complementary role in routine care."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43192448/",
+   "doi": "https://doi.org/10.1016/j.jpsychires.2026.12.032",
+   "data": "2026-12-15T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-12-27T16:50:44.972509+00:00"
   },
   {
    "id": "pmid-43186466",
@@ -11514,6 +11832,41 @@
     "cognicao"
    ],
    "visto_em": "2026-12-23T17:05:05.847965+00:00"
+  },
+  {
+   "id": "pmid-43179719",
+   "fonte": "PubMed",
+   "tipo_fonte": "artigo",
+   "titulo": "Metacognition in obsessive-compulsive disorder: Comparison of adolescents with obsessive-compulsive disorder and healthy controls in terms of maternal metacognitions and mental symptoms",
+   "revista": "J Psychiatr Res",
+   "autores": "Sarıbaş Akmehmet S, Ünver H",
+   "tipo_estudo": "",
+   "destaque": "Specific maladaptive metacognitive beliefs are elevated in adolescents with OCD, whereas significant intergenerational associations with maternal metacognition or symptoms were not observed in the present sample. Within-group findings highlight the direct link between subjective OCD experiences and metacognition, alongside the mediating role of depressive symptoms when OCD severity is rated by clinicians.",
+   "resumo": [
+    {
+     "rotulo": "Background",
+     "texto": "Maladaptive metacognitive beliefs play an important role in obsessive-compulsive disorder (OCD), yet their intergenerational correlates and structural links with depressive symptoms in youth remain insufficiently clarified. This cross-sectional study compared maternal and adolescent metacognitive beliefs and psychiatric symptoms between adolescents with OCD and healthy controls, and examined intergenerational and within-group structural associations."
+    },
+    {
+     "rotulo": "Methods",
+     "texto": "Fifty-three mother-adolescent dyads in the OCD group (adolescents aged 12-18 years) and 53 matched healthy control dyads were evaluated. Mothers completed the Metacognitions Questionnaire-30 and Symptom Assessment-45 Questionnaire. Adolescents completed the Metacognitions Questionnaire for Children, Maudsley Obsessive-Compulsive Questionnaire, and Children's Depression Inventory, while clinician-rated OCD severity was assessed via the Children's Yale-Brown Obsessive Compulsive Scale. Between-group comparisons, intergenerational correlation analyses, and within-group regression and path analyses were conducted."
+    },
+    {
+     "rotulo": "Results",
+     "texto": "Adolescents with OCD exhibited significantly higher depressive symptoms, negative meta-worry, and superstition, punishment, and responsibility beliefs than controls, while their mothers reported elevated overall psychiatric symptoms. No statistically significant intergenerational associations were observed between maternal metacognition or psychiatric symptoms and adolescent OCD symptoms, depression, or metacognition. Within the OCD group, path analyses revealed that self-reported OCD symptoms had a significant direct path to adolescent metacognition. Conversely, clinician-rated OCD severity showed no significant direct path to metacognition, but demonstrated an indirect association mediated by adolescent depressive symptoms."
+    },
+    {
+     "rotulo": "Conclusion",
+     "texto": "Specific maladaptive metacognitive beliefs are elevated in adolescents with OCD, whereas significant intergenerational associations with maternal metacognition or symptoms were not observed in the present sample. Within-group findings highlight the direct link between subjective OCD experiences and metacognition, alongside the mediating role of depressive symptoms when OCD severity is rated by clinicians."
+    }
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43179719/",
+   "doi": "https://doi.org/10.1016/j.jpsychires.2026.12.028",
+   "data": "2026-12-13T00:00:00+00:00",
+   "temas": [
+    "cognicao"
+   ],
+   "visto_em": "2026-12-27T16:50:44.972509+00:00"
   },
   {
    "id": "pmid-43175566",
@@ -22708,75 +23061,6 @@
    "visto_em": "2026-12-03T12:14:15.786649+00:00"
   },
   {
-   "id": "pmid-43125595",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "The relationship between acute mental stress reactivity and cardiovascular disease risk: revisiting the reactivity hypothesis",
-   "revista": "Am J Physiol Heart Circ Physiol",
-   "autores": "Liu H, Ding JH, Steinback C et al.",
-   "tipo_estudo": "Revisão",
-   "destaque": "Among patients with CVD, autonomic dysregulation, mental stress-induced myocardial dysfunction or ischemia, peripheral vasoconstriction, prefrontal cortex reactivity, and post-stress vascular dysfunction have been associated with adverse cardiovascular outcomes. These findings support a refined reactivity hypothesis that expands beyond cardiovascular responses to a multi-system framework, providing a more comprehensive understanding of how physiological reactivity to stress may contribute to CVD risk and disease progression.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "The reactivity hypothesis proposes that repeated exposure to exaggerated cardiovascular responses during stressful events encountered in daily life contributes to the development and progression of cardiovascular disease (CVD), and that assessing these responses under laboratory conditions may help identify individuals at greater CVD risk. This hypothesis is supported by numerous prospective studies linking greater blood pressure responses to laboratory mental stressors with long-term elevations in blood pressure and incident hypertension. More recently, emerging evidence suggests that physiological responses beyond blood pressure may also have prognostic value for adverse cardiovascular outcomes. Through a structured database search, we identified 74 relevant studies examining physiological responses to stress and subsequent cardiovascular outcomes in general populations (n=50) and patients with diagnosed CVD (n=24). Exaggerated blood pressure reactivity was consistently associated with higher future resting blood pressure, incident hypertension, and carotid artery remodeling in general populations. In contrast, findings among patients with CVD were more heterogeneous with recent studies showing that blunted blood pressure reactivity predicted adverse outcomes. Parasympathetic withdrawal, sympathetic activation, cortisol reactivity, and inflammatory responses have also been associated with future cardiovascular risk in general populations. Among patients with CVD, autonomic dysregulation, mental stress-induced myocardial dysfunction or ischemia, peripheral vasoconstriction, prefrontal cortex reactivity, and post-stress vascular dysfunction have been associated with adverse cardiovascular outcomes. These findings support a refined reactivity hypothesis that expands beyond cardiovascular responses to a multi-system framework, providing a more comprehensive understanding of how physiological reactivity to stress may contribute to CVD risk and disease progression."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43125595/",
-   "doi": "https://doi.org/10.1152/ajpheart.90440.2026",
-   "data": "2026-12-02T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-12-03T12:14:15.786649+00:00"
-  },
-  {
-   "id": "pmid-43123536",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "The Restored Physician: When Artificial Intelligence Serves Healing Instead of Throughput",
-   "revista": "Mayo Clin Proc",
-   "autores": "Sridhar S, Awdish RLA, Berry LL",
-   "tipo_estudo": "Revisão",
-   "destaque": "Whether AI enables restoration or completes the industrialization of medicine is not a property of the technology. It is a choice health care has yet to make.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Artificial intelligence (AI) enters medicine inside a familiar story: first it took the clerical work, now it is coming for the physician encounter. That story misreads the history. The human encounter was not intact and waiting to be taken; decades of administrative accretion buried it. This conceptual article argues that AI differs from earlier technologies of medicine's industrial era in one specific way: it can perform clerical and cognitive support work itself rather than reorganize that work for the physician to do. Aimed at throughput, AI can deliver greater efficiency and speed the assembly line, but it may deepen burnout and distance the physician from the patient. Aimed at the clinician's burden and implemented with rigor, it may free space for the relational work that industrialization is crowding out. We define that possibility as physician restoration, distinguish it from time savings, and treat it as conditional, not automatic. AI also creates burdens of its own: errors to find and correct, oversight to staff, skills that can atrophy with disuse, and accountability that no one has yet assigned. Health systems have agency, and AI will amplify whatever they reward. We propose 7 guardrails, spanning incentives, governance, the physician-machine division of cognitive labor, team-wide workload, professional trust, patient trust, and equity. Each guardrail is paired with an open research question. Whether AI enables restoration or completes the industrialization of medicine is not a property of the technology. It is a choice health care has yet to make."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43123536/",
-   "doi": "https://doi.org/10.1016/j.mayocp.2026.10.019",
-   "data": "2026-12-02T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-12-03T12:14:15.786649+00:00"
-  },
-  {
-   "id": "pmid-43123250",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Transactional Associations Among Stressful Life Events, Working Memory, and Externalizing Behaviors Across Adolescence",
-   "revista": "Res Child Adolesc Psychopathol",
-   "autores": "Rodrigo-Ramirez AL, Zhang Z, Baskin-Sommers A",
-   "tipo_estudo": "",
-   "destaque": "There was no evidence that cool or hot working memory mediated the stressful life events-externalizing behaviors relationship. These findings illuminate the intricate transactional web linking adolescents' environments, behavior, and neurocognition, challenging developmental models to conceptualize neurocognition and environmental influences as co-evolving drivers of adolescent psychopathology.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Stressful life events, neurocognition, and externalizing behaviors are theoretically linked, yet longitudinal studies examining their dynamic interplay remain scarce. Using six years of data from the Adolescent Brain Cognitive Development (ABCD Study®; N = 7,995; 47% female; 67% White; Mage = 10.94 at timepoint 1), we applied a Bayesian-estimated cross-lagged panel model to explore the bidirectional associations among cool working memory, hot working memory, stressful life events, and externalizing behaviors. We also explored the potential mediating roles of cool and hot working memory on the stressful life events-externalizing behaviors relationship. Results showed bidirectional influences between externalizing behaviors and cool working memory; elevated externalizing behaviors were associated with later deficits in cool working memory and vice versa. Results also showed multilevel relationships in which stressful life events and externalizing behaviors undermined cool working memory, which then influenced later stressful life events and externalizing behaviors (all effect sizes ranged from -.09 to .05). There was no evidence that cool or hot working memory mediated the stressful life events-externalizing behaviors relationship. These findings illuminate the intricate transactional web linking adolescents' environments, behavior, and neurocognition, challenging developmental models to conceptualize neurocognition and environmental influences as co-evolving drivers of adolescent psychopathology."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43123250/",
-   "doi": "https://doi.org/10.1007/s10802-026-01527-x",
-   "data": "2026-12-02T00:00:00+00:00",
-   "temas": [
-    "estresse"
-   ],
-   "visto_em": "2026-12-03T12:14:15.786649+00:00"
-  },
-  {
    "id": "pmid-43122228",
    "fonte": "PubMed",
    "tipo_fonte": "artigo",
@@ -26516,92 +26800,6 @@
    "visto_em": "2026-11-27T10:51:19.087319+00:00"
   },
   {
-   "id": "pmid-43097529",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "A Multilevel Investigation of the Antecedents of Employee Sleep Quality: The Effects of Role Stressors, Affective Rumination and Servant Leadership",
-   "revista": "Stress Health",
-   "autores": "Lin L, Hai S, Chen Q et al.",
-   "tipo_estudo": "",
-   "destaque": "Moreover, servant leadership was found to buffer the negative effects of role overload and role conflict on employees' affective rumination. The current findings help to illustrate the psychological mechanism underlying the association between role stressors and employee sleep quality and found servant leadership as a novel protective factor, and provide empirical evidence for designing targeted organizational interventions and management practices to promote employees' sleep and well-being.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Sleep, as a vital dimension of human well-being, is critical for the development of individuals, organisations and society. Existing literature has paid limited attention to role stressor as an antecedent of employee sleep quality. The present research explored the effects of role stressors (role overload and role conflict) on employee sleep quality and the potential mediator role of affective rumination and the potential moderating effect of servant leadership at both inter-individual level and intra-individual level by a daily dairy study (118 participants with 983 observations) and a time-lagged, three-wave study (284 employees). The results revealed that role overload and role conflict had an indirect effect on sleep quality through affective rumination both at the within-person and the between-person levels. Moreover, servant leadership was found to buffer the negative effects of role overload and role conflict on employees' affective rumination. The current findings help to illustrate the psychological mechanism underlying the association between role stressors and employee sleep quality and found servant leadership as a novel protective factor, and provide empirical evidence for designing targeted organizational interventions and management practices to promote employees' sleep and well-being."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43097529/",
-   "doi": "https://doi.org/10.1002/smi.70244",
-   "data": "2026-11-26T00:00:00+00:00",
-   "temas": [
-    "cognicao",
-    "estresse"
-   ],
-   "visto_em": "2026-11-27T10:51:19.087319+00:00"
-  },
-  {
-   "id": "pmid-43095743",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Patients' self-perceived awareness of drug-drug and drug-food interactions: A cross-sectional study in southern Saudi Arabia",
-   "revista": "Pak J Pharm Sci",
-   "autores": "Assiri AA",
-   "tipo_estudo": "",
-   "destaque": "Insufficient self-perceived awareness of DDIs/DFIs was substantial. Older age, rather than education, was the only independent correlate, suggesting the unadjusted education association may be age-confounded. Targeted, age-sensitive pharmacist-led counseling may improve medication safety. Findings are exploratory given reliance on a self-perceived measure.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "Patients' self-perceived awareness of drug-drug interactions (DDIs) and drug-food interactions (DFIs) is important for medication safety, yet interaction-related counseling remains limited."
-    },
-    {
-     "rotulo": "Objectives",
-     "texto": "To assess patients' self-perceived awareness of DDIs/DFIs and identify sociodemographic correlates of insufficient awareness in tertiary outpatient pharmacies of southern Saudi Arabia."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "A cross-sectional survey was conducted at two tertiary hospitals over six months. Adults ≥18 years attending outpatient pharmacies were recruited via consecutive sampling. A structured, self-administered questionnaire, refined by expert review, collected data on demographics, awareness, attitudes and behaviors. Insufficient self-perceived awareness was defined a priori as a moderate, weak, or very weak rating on a five-point Likert scale. Internal consistency was assessed via Cronbach's alpha. Associations were examined using χ² with Cramer's V and multivariable logistic regression estimated adjusted odds ratios (aORs) with 95% confidence intervals (CIs)."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Of 401 patients approached, 353 consented; after excluding 12 records aged <18 years, 341 participants (52.8% female) formed the analytic sample. Overall, 22.3% (95% CI 18.2-27.0) reported insufficient awareness. Counseling on DDIs (7.6%) and DFIs (6.2%) was uncommon; DDIs (54.0%) and DFIs (51.3%) were the most frequent unclear topics. A two-item attitudinal subscale showed acceptable internal consistency (α = 0.75). After adjustment, only older age remained an independent predictor (aOR ≥51 vs 18-40 = 8.33, 95% CI 3.10-22.40), while education was not (aOR 1.11, 0.57-2.16)."
-    },
-    {
-     "rotulo": "Conclusion",
-     "texto": "Insufficient self-perceived awareness of DDIs/DFIs was substantial. Older age, rather than education, was the only independent correlate, suggesting the unadjusted education association may be age-confounded. Targeted, age-sensitive pharmacist-led counseling may improve medication safety. Findings are exploratory given reliance on a self-perceived measure."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43095743/",
-   "doi": "https://doi.org/10.36721/PJPS/2026.40.15851.1",
-   "data": "2026-11-26T00:00:00+00:00",
-   "temas": [
-    "cognicao"
-   ],
-   "visto_em": "2026-11-27T10:51:19.087319+00:00"
-  },
-  {
-   "id": "pmid-43098587",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Mapping Amyloid Networks in Alzheimer's Disease: A High-Order Independent Component Analysis Approach to Gray and White Matter Pathology",
-   "revista": "Hum Brain Mapp",
-   "autores": "Khasayeva N, Jensen KM, Eierud C et al.",
-   "tipo_estudo": "",
-   "destaque": "GM networks, including the hippocampal-entorhinal complex and precuneus, and WM networks, including the retrolenticular internal capsule, demonstrated robust associations with cognitive performance. Our findings highlight the utility of high-order ICA in identifying reproducible Aβ networks and the contribution of WM networks, such as the posterior corpus callosum, in the early pathological landscape of AD.",
-   "resumo": [
-    {
-     "rotulo": "",
-     "texto": "Alzheimer's Disease (AD) is a neurodegenerative disorder marked by gray matter (GM) changes driven by amyloid-beta (Aβ) plaques and neurofibrillary tangles. While GM alterations are well documented, spatially distinct patterns of homogeneous Aβ uptake and white matter (WM) involvement remain underexplored. We applied high-order independent component analysis (ICA) to 716 [18F]Florbetapir PET scans, identifying 80 GM and 13 WM networks. Diagnostic and cognitive associations were evaluated via statistical modeling. Identified networks delineated a population-level gradient, wherein temporoparietal and frontal subdomains revealed early signs of transitions from mild cognitive impairment (MCI) toward AD. GM networks, including the hippocampal-entorhinal complex and precuneus, and WM networks, including the retrolenticular internal capsule, demonstrated robust associations with cognitive performance. Our findings highlight the utility of high-order ICA in identifying reproducible Aβ networks and the contribution of WM networks, such as the posterior corpus callosum, in the early pathological landscape of AD."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43098587/",
-   "doi": "https://doi.org/10.1002/hbm.70694",
-   "data": "2026-11-26T00:00:00+00:00",
-   "temas": [
-    "cognicao"
-   ],
-   "visto_em": "2026-11-27T10:51:19.087319+00:00"
-  },
-  {
    "id": "pmid-43095832",
    "fonte": "PubMed",
    "tipo_fonte": "artigo",
@@ -30080,115 +30278,6 @@
    ],
    "link": "https://pubmed.ncbi.nlm.nih.gov/43044201/",
    "doi": "https://doi.org/10.1016/j.jnha.2026.101029",
-   "data": "2026-11-17T00:00:00+00:00",
-   "temas": [
-    "sarcopenia"
-   ],
-   "visto_em": "2026-11-18T10:56:34.917001+00:00"
-  },
-  {
-   "id": "pmid-43043894",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Prevalence of sarcopenia among community-dwelling older adults in an urban district in Penang, Malaysia and its associated factors",
-   "revista": "PLoS One",
-   "autores": "Low SW, See ZH, Abdul Hamid N et al.",
-   "tipo_estudo": "",
-   "destaque": "Sarcopenia was identified in nearly one-third of participants among community-dwelling older adults in Seberang Perai Utara, Penang. Compared with HEPA active participants, minimally active participants were associated with higher odds of sarcopenia. Whereas higher BMI was associated with lower odds of the condition. These findings highlight key cross-sectional correlates of sarcopenia in community, emphasizing the importance of monitoring body weight, muscle health, and physical activity engagement among community-dwelling older adults.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "Sarcopenia refers to a progressive decline in skeletal muscle mass, strength, and physical performance that commonly occurs with ageing, and is associated with adverse outcomes such as frailty, disability, and mortality. Despite its growing public health importance in ageing populations, limited data are available on the prevalence of sarcopenia in Penang, Malaysia. This study aimed to determine the prevalence of sarcopenia and its associated factors among community-dwelling older adults in an urban district in Penang."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "A cross-sectional study was conducted among community-dwelling adults aged 60 years and above in the Seberang Perai Utara district, Penang. Participants were recruited using convenience sampling. Sarcopenia was diagnosed using the Asian Working Group for Sarcopenia (AWGS) 2019 criteria based on muscle mass, muscle strength, and physical performance. Data on sociodemographic characteristics, comorbidities, and physical activity levels were collected using a structured questionnaire and the International Physical Activity Questionnaire (IPAQ) short form. Logistic regression analysis was performed to identify factors associated with sarcopenia."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "A total of 226 participants were included in the study. The overall prevalence of sarcopenia was 32.7%, including 15.0% with severe sarcopenia and 17.7% with sarcopenia. In multivariate analysis, higher body mass index (adjusted OR 0.794, 95% CI 0.723-0.873, p < 0.001) was associated with lower odds of sarcopenia. Physical activity level was also significantly associated with sarcopenia (p = 0.013). Participants who were minimally active had higher odds of sarcopenia (adjusted OR = 4.393, 95% CI: 1.583-12.193, p = 0.004) compared with HEPA active participants."
-    },
-    {
-     "rotulo": "Conclusion",
-     "texto": "Sarcopenia was identified in nearly one-third of participants among community-dwelling older adults in Seberang Perai Utara, Penang. Compared with HEPA active participants, minimally active participants were associated with higher odds of sarcopenia. Whereas higher BMI was associated with lower odds of the condition. These findings highlight key cross-sectional correlates of sarcopenia in community, emphasizing the importance of monitoring body weight, muscle health, and physical activity engagement among community-dwelling older adults."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43043894/",
-   "doi": "https://doi.org/10.1371/journal.pone.0362968",
-   "data": "2026-11-17T00:00:00+00:00",
-   "temas": [
-    "sarcopenia"
-   ],
-   "visto_em": "2026-11-18T10:56:34.917001+00:00"
-  },
-  {
-   "id": "pmid-43043666",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Associations of body roundness index and its trajectories with sarcopenia in middle-aged and older adults: a prospective cohort study",
-   "revista": "Postgrad Med J",
-   "autores": "Xu K, Wang K, Peng J et al.",
-   "tipo_estudo": "",
-   "destaque": "Lower baseline BRI and persistently low BRI trajectories were associated with greater sarcopenia vulnerability, possibly reflecting a low-reserve body habitus. These findings suggest that BRI warrants further investigation as a potential marker of sarcopenia vulnerability in population-based research.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "Body roundness index (BRI) describes abdominal body shape, yet evidence linking its longitudinal patterns to sarcopenia remains limited. We examined associations of baseline levels and trajectories with prevalent and incident sarcopenia."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "We analyzed China Health and Retirement Longitudinal Study data from 2011 to 2015. The cross-sectional analysis included 12 671 middle-aged and older Chinese adults, and the longitudinal analysis included 5688 participants without baseline sarcopenia. Sarcopenia assessment combined anthropometrically estimated muscle mass with strength and physical performance, using the Asian Working Group for Sarcopenia 2019 framework. Multivariable logistic regression assessed associations, restricted cubic splines evaluated nonlinearity, and group-based trajectory modelling identified longitudinal patterns."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "At baseline, 2104 participants had sarcopenia. Higher BRI was inversely associated with prevalent sarcopenia in the fully adjusted model (OR = 0.25, 95% CI: 0.23-0.27). The association was nonlinear, with elevated odds concentrated at lower values. During follow-up, 490 participants developed sarcopenia. Three BRI trajectories were identified: low-stable, moderate-stable, and high-rising. Compared with low-stable, adjusted odds ratios (95% confidence intervals) for incident sarcopenia were 0.12 (0.09-0.16) for moderate-stable and 0.04 (0.02-0.07) for high-rising."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "Lower baseline BRI and persistently low BRI trajectories were associated with greater sarcopenia vulnerability, possibly reflecting a low-reserve body habitus. These findings suggest that BRI warrants further investigation as a potential marker of sarcopenia vulnerability in population-based research."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43043666/",
-   "doi": "https://doi.org/10.1093/postmj/qgag157",
-   "data": "2026-11-17T00:00:00+00:00",
-   "temas": [
-    "sarcopenia"
-   ],
-   "visto_em": "2026-11-18T10:56:34.917001+00:00"
-  },
-  {
-   "id": "pmid-43043495",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Impact of preoperative skeletal muscle mass and body mass index on the prognosis of patients with oral squamous cell carcinoma",
-   "revista": "Clin Oral Investig",
-   "autores": "Yamasaki E, Yamasaki S, Asada Y et al.",
-   "tipo_estudo": "",
-   "destaque": "Preoperative low SMM was independently associated with poorer OS in patients with OSCC and may provide additional prognostic information when assessed alongside BMI.",
-   "resumo": [
-    {
-     "rotulo": "Objectives",
-     "texto": "Skeletal muscle mass (SMM) and nutritional status influence cancer prognosis. Cancer-related systemic inflammation may drive muscle atrophy and loss of SMM. In this retrospective study, we evaluated the prognostic impact of preoperative SMM and body mass index (BMI) in patients with oral squamous cell carcinoma (OSCC)."
-    },
-    {
-     "rotulo": "Materials And Methods",
-     "texto": "Overall, 150 patients with OSCC (excluding carcinoma in situ) who underwent curative surgery at our department between 2010 and 2019 were included. SMM was quantified by the sternocleidomastoid muscle cross-sectional area at the third cervical vertebra (C3), using sex-specific cutoff values. BMI was categorized as underweight (<18.5), normal (18.5-<25), or obese (≥25). General condition was evaluated using the Geriatric Nutritional Risk Index (GNRI) and HALP score (Hemoglobin, Albumin, Lymphocyte, and Platelet), and their associations with overall survival (OS) were analyzed."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Overall, 32.6% of patients had low SMM. SMM was significantly correlated with BMI, GNRI, and HALP. SMM, reconstruction (present/absent), and a combined index of SMM and BMI were significantly associated with OS. Patients with low SMM and high BMI showed poorer survival. However, this subgroup comprised only five patients, and this finding should therefore be interpreted with caution. In univariable analysis, clinical stage, reconstruction, and SMM were significantly associated with OS. In multivariable analysis, SMM remained an independent prognostic factor."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "Preoperative low SMM was independently associated with poorer OS in patients with OSCC and may provide additional prognostic information when assessed alongside BMI."
-    },
-    {
-     "rotulo": "Clinical Relevance",
-     "texto": "Preoperative assessment of SMM using routine computed tomography may improve risk stratification in patients with OSCC and help identify low SMM that may not be apparent from BMI alone."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43043495/",
-   "doi": "https://doi.org/10.1007/s00784-026-07271-2",
    "data": "2026-11-17T00:00:00+00:00",
    "temas": [
     "sarcopenia"
@@ -33759,41 +33848,6 @@
    ],
    "link": "https://pubmed.ncbi.nlm.nih.gov/42961957/",
    "doi": "https://doi.org/10.1371/journal.pone.0360473",
-   "data": "2026-10-30T00:00:00+00:00",
-   "temas": [
-    "obesidade"
-   ],
-   "visto_em": "2026-11-05T21:02:06.788010+00:00"
-  },
-  {
-   "id": "pmid-42958525",
-   "fonte": "PubMed",
-   "tipo_fonte": "artigo",
-   "titulo": "Machine learning predicts weight change in a real-world digital health application",
-   "revista": "BMC Med",
-   "autores": "Glasbrenner C, Lehmann M, Höchsmann C et al.",
-   "tipo_estudo": "",
-   "destaque": "Predictive performance for weight-loss outcomes improved substantially when information from the first four weeks, particularly 4-week weight, was incorporated. Accordingly, the week 8 and week 12 models should be interpreted as predictions updated during treatment rather than predictions based solely on pretreatment characteristics. Weight-loss response and sustained intervention use were characterized by distinct predictive information and may require different forms of early, targeted support. These findings provide a basis for further research on the early identification of individuals at risk of suboptimal outcomes and the development of more personalized digital obesity care. External validation in independent, relevant cohorts is required before the models can be considered for clinical implementation.",
-   "resumo": [
-    {
-     "rotulo": "Background",
-     "texto": "Digital health applications offer scalable support for weight loss, but individual outcomes and retention vary substantially. It remains unclear how predictive information evolves during treatment, whether app engagement adds predictive information beyond early weight response, and whether the same factors predict weight loss and retention."
-    },
-    {
-     "rotulo": "Methods",
-     "texto": "Using real-world data from the 12-week digital health application Oviva Direkt for Obesity, we developed machine learning models to predict clinically meaningful weight loss, continuous relative weight change, and full app retention. Weight-change and full-retention analyses included 17,953 and 26,714 adults, respectively. Models evaluated baseline characteristics, 4-week weight, and weekly app engagement metrics separately and in combination to quantify their incremental predictive value and assess how performance changed when early-treatment information was added to pretreatment characteristics."
-    },
-    {
-     "rotulo": "Results",
-     "texto": "Baseline characteristics alone showed limited discrimination for clinically meaningful weight loss at weeks 8 and 12 (ROC AUC 0.54-0.58). Adding 4-week weight substantially improved performance (ROC AUC 0.86-0.92), whereas app engagement alone yielded modest improvements (ROC AUC 0.63-0.67). Adding app engagement to models including 4-week weight provided little further improvement (ROC AUC 0.87-0.92). A similar pattern was observed for continuous weight-change prediction. In contrast, full-retention prediction improved from ROC AUC 0.81 with baseline characteristics to 0.90 with app engagement, while 4-week weight provided no additional benefit. Weight-loss prediction was driven primarily by baseline weight, 4-week weight, and self-defined target weight, whereas engagement-related variables like goal setting and personalized logging recommendations were more influential for full retention."
-    },
-    {
-     "rotulo": "Conclusions",
-     "texto": "Predictive performance for weight-loss outcomes improved substantially when information from the first four weeks, particularly 4-week weight, was incorporated. Accordingly, the week 8 and week 12 models should be interpreted as predictions updated during treatment rather than predictions based solely on pretreatment characteristics. Weight-loss response and sustained intervention use were characterized by distinct predictive information and may require different forms of early, targeted support. These findings provide a basis for further research on the early identification of individuals at risk of suboptimal outcomes and the development of more personalized digital obesity care. External validation in independent, relevant cohorts is required before the models can be considered for clinical implementation."
-    }
-   ],
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42958525/",
-   "doi": "https://doi.org/10.1186/s12916-026-05320-x",
    "data": "2026-10-30T00:00:00+00:00",
    "temas": [
     "obesidade"
